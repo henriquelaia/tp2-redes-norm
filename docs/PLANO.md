@@ -31,7 +31,7 @@ métricas e a análise. Cada experiência responde a uma pergunta sobre um mecan
 | E3 | Supressão de NACK | Os NACK crescem com o n.º de receptores? Efeito do `--backoff`? | `campanha.sh mn-supressao` | 1.ª execução feita |
 | E4 | Controlo de congestionamento | A taxa adapta-se a um gargalo? | `campanha.sh mn-cc` | por correr no Mininet; *flush* lento por explicar |
 | E5 | Mensagens | Identificar no Wireshark INFO, DATA, CMD(CC), CMD(FLUSH), NACK, ACK | qualquer `cap.pcap` | por fazer |
-| E6 | Receptores heterogéneos | Um ramo mau atrasa os receptores do ramo bom? Quem envia os NACK? | `mininet.sh` (variar `--perda-mau`, `--atraso-mau`) | por fazer |
+| E6 | Receptores heterogéneos | Um ramo mau atrasa os receptores do ramo bom? Quem envia os NACK? | `campanha.sh mn-perdas` e `mn-atraso` | feito com 3 repetições |
 
 Extensão, se houver tempo: comparar com receptores silenciosos (`-silentReceiver`, só FEC, sem NACK).
 

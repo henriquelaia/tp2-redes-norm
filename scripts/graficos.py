@@ -4,7 +4,7 @@
 uso: graficos.py <campanha> <parametro_x> "<legenda do eixo x>"
 Lê /lab/<campanha>-*/resumo.json; escreve /lab/<campanha>.csv e /lab/<campanha>.png
 """
-import csv, glob, json, sys
+import csv, glob, json, re, sys
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -13,9 +13,15 @@ campanha, px, legenda = sys.argv[1:4]
 grupos = {}
 for f in glob.glob(f"/lab/{campanha}-*/resumo.json"):
     r = json.load(open(f))
-    grupos.setdefault(float(r["parametros"][px]), []).append(r)
+    # No Mininet sabe-se o ramo de cada receptor: tempo do pior receptor de cada ramo.
+    ramos = r["parametros"].get("ramos", "").split(",")
+    for ramo in ("bom", "mau"):
+        d = [x["duracao_s"] for x, rm in zip(r["por_receptor"], ramos) if rm == ramo and x["duracao_s"]]
+        r[f"duracao_{ramo}_s"] = max(d) if d else None
+    valor_x = float(re.match(r"[\d.]+", str(r["parametros"][px])).group())   # aceita "50ms"
+    grupos.setdefault(valor_x, []).append(r)
 
-METRICAS = ["duracao_max_s", "sobrecarga", "nacks_enviados_total", "data_paridade", "data_retransmitidos"]
+METRICAS = ["duracao_max_s", "duracao_bom_s", "duracao_mau_s", "sobrecarga", "nacks_enviados_total", "data_paridade", "data_retransmitidos"]
 linhas, intervalo = [], {}
 for x in sorted(grupos):
     rs = grupos[x]
@@ -34,21 +40,35 @@ with open(f"/lab/{campanha}.csv", "w", newline="") as fh:
 paineis = [("duracao_max_s", "Tempo até ao último receptor (s)"),
            ("sobrecarga", "Pacotes DATA enviados / mínimo necessário"),
            ("nacks_enviados_total", "NACK enviados (todos os receptores)")]
-COR, TINTA, GRELHA = "#2a6fb0", "#222222", "#dddddd"
+COR, COR2, TINTA, GRELHA = "#2a6fb0", "#d9730d", "#222222", "#dddddd"
 fig, eixos = plt.subplots(1, 3, figsize=(12, 3.6), dpi=200)
 x = [l[px] for l in linhas]
+por_ramo = linhas[0]["duracao_bom_s"] is not None
 for ax, (k, titulo) in zip(eixos, paineis):
-    y = [l[k] for l in linhas]
-    ax.plot(x, y, color=COR, linewidth=2, marker="o", markersize=6)
+    if k == "duracao_max_s" and por_ramo:
+        # mesma medida para os dois ramos -> duas séries no mesmo eixo, com legenda
+        titulo = "Tempo até ao último receptor do ramo (s)"
+        ax.plot(x, [l["duracao_bom_s"] for l in linhas], color=COR, linewidth=2, marker="o",
+                markersize=6, label="ramo bom")
+        k = "duracao_mau_s"
+        y = [l[k] for l in linhas]
+        ax.plot(x, y, color=COR2, linewidth=2, marker="s", markersize=6, label="ramo mau")
+        ax.legend(frameon=False, fontsize=8, loc="lower right", labelcolor=TINTA)
+        cor = COR2
+    else:
+        y = [l[k] for l in linhas]
+        ax.plot(x, y, color=COR, linewidth=2, marker="o", markersize=6)
+        cor = COR
     # barra vertical = mínimo e máximo observados nas repetições
-    ax.vlines(x, [intervalo[(xi, k)][0] for xi in x], [intervalo[(xi, k)][1] for xi in x], color=COR, linewidth=1)
+    ax.vlines(x, [intervalo[(xi, k)][0] for xi in x], [intervalo[(xi, k)][1] for xi in x], color=cor, linewidth=1)
     for xi, yi in zip(x, y):
-        ax.annotate(f"{yi:.3g}", (xi, yi), textcoords="offset points", xytext=(6, 6),
-                    ha="left", fontsize=8, color=TINTA)
+        ax.annotate(f"{yi:.3g}", (xi, yi), textcoords="offset points", xytext=(0, 9),
+                    ha="center", fontsize=8, color=TINTA,
+                    bbox=dict(facecolor="white", edgecolor="none", pad=0.6))
     ax.set_title(titulo, fontsize=10, loc="left", color=TINTA)
     ax.set_xlabel(legenda, fontsize=9, color=TINTA)
     ax.set_xticks(x)
-    ax.set_ylim(0, max(intervalo[(xi, k)][1] for xi in x) * 1.2 or 1)
+    ax.set_ylim(0, max(intervalo[(xi, k)][1] for xi in x) * 1.25 or 1)
     ax.grid(axis="y", color=GRELHA, linewidth=0.8); ax.set_axisbelow(True)
     for s in ("top", "right"): ax.spines[s].set_visible(False)
     for s in ("left", "bottom"): ax.spines[s].set_color(GRELHA)

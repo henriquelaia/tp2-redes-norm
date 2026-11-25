@@ -28,7 +28,7 @@ Só é preciso **Docker** (Docker Desktop em macOS/Windows; em Windows correr os
 ```bash
 docker compose build                           # ~2 min na primeira vez
 scripts/mininet.sh teste --perda-mau 10        # uma experiência no Mininet
-REP=3 scripts/campanha.sh mn-fec               # ou: mn-perdas | mn-supressao | mn-cc | mn-todas
+REP=3 scripts/campanha.sh mn-fec               # ou: mn-perdas | mn-supressao | mn-atraso | mn-cc | mn-todas
 scripts/experiencia.sh teste2 --perda 10       # uma experiência na rede única (Docker)
 REP=3 scripts/campanha.sh perdas               # ou: fec | supressao | cc | todas
 ```
@@ -80,16 +80,36 @@ Toda a reparação foi feita com segmentos de paridade (FEC), nunca reenviando o
 
 ### Cenário B (Mininet)
 
-**Fiabilidade com perdas** (`mn-perdas`, 2+2 receptores, 3 repetições por ponto) — [gráfico](resultados/mn-perdas.png)
+**Fiabilidade com perdas** (`mn-perdas`, 2+2 receptores, 3 repetições por ponto)
 
-| Perda no ramo mau | Íntegros | Tempo médio do ramo mau (s) | Pacotes DATA / mínimo | NACK (total) |
-|---|---|---|---|---|
-| 0 % | 12/12 | 8,3 | 1,00 | 0 |
-| 2 % | 12/12 | 10,6 | 1,02 | 6 |
-| 5 % | 12/12 | 11,4 | 1,06 | 6 |
-| 10 % | 12/12 | 14,5 | 1,12 | 8 |
-| 20 % | 12/12 | 16,5 | 1,27 | 10 |
-| 30 % | 12/12 | 23,8 | 1,48 | 14 |
+![mn-perdas](resultados/mn-perdas.png)
+
+| Perda no ramo mau | Íntegros | Tempo ramo bom (s) | Tempo ramo mau (s) | Pacotes DATA / mínimo | NACK (total) |
+|---|---|---|---|---|---|
+| 0 % | 12/12 | 8,3 | 8,3 | 1,00 | 0 |
+| 2 % | 12/12 | 8,4 | 10,6 | 1,02 | 6 |
+| 5 % | 12/12 | 8,6 | 11,4 | 1,06 | 6 |
+| 10 % | 12/12 | 8,9 | 14,5 | 1,12 | 8 |
+| 20 % | 12/12 | 9,7 | 16,5 | 1,27 | 10 |
+| 30 % | 12/12 | 10,5 | 23,8 | 1,48 | 14 |
+
+O ramo bom nunca perde pacotes, mas demora mais 2,2 s com 30 % de perdas no outro ramo.
+A causa está nos `tx.log`: o emissor tem taxa fixa (2 Mbit/s) e intercala as reparações com os
+dados novos, por isso o último segmento original sai aos 8,1 s sem perdas e aos 10,1–10,6 s
+com 30 %; o ramo bom termina cerca de 0,15 s depois disso.
+
+**Atraso do ramo mau** (`mn-atraso`, 10 % de perdas no ramo mau, 3 repetições por ponto)
+
+![mn-atraso](resultados/mn-atraso.png)
+
+| Atraso da ligação do ramo mau | Íntegros | Tempo ramo bom (s) | Tempo ramo mau (s) | Pacotes DATA / mínimo | NACK (total) |
+|---|---|---|---|---|---|
+| 10 ms | 12/12 | 9,0 | 13,0 | 1,11 | 7,3 |
+| 50 ms | 12/12 | 8,9 | 12,9 | 1,12 | 7,3 |
+| 100 ms | 12/12 | 8,9 | 15,4 | 1,11 | 7,7 |
+| 200 ms | 12/12 | 8,6 | 19,0 | 1,11 | 5,3 |
+
+O atraso só penaliza o ramo que o tem: o custo em pacotes mantém-se e o ramo bom não é afectado.
 
 As duas campanhas seguintes têm só uma execução por ponto; falta repetir.
 
