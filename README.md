@@ -26,11 +26,11 @@ Grupo: Henrique Laia, Alexandre Santos, Daniel Basílio.
 Só é preciso **Docker** (Docker Desktop em macOS/Windows; em Windows correr os scripts no WSL ou Git Bash).
 
 ```bash
-docker compose build                                    # ~2 min na primeira vez
-scripts/experiencia.sh teste --receptores 3 --perda 10  # cenário A, uma experiência
-REP=3 scripts/campanha.sh perdas                        # ou: fec | supressao | cc | todas
-scripts/mininet.sh teste-mn --perda-mau 10              # cenário B (Mininet)
-docker compose down                                     # no fim
+docker compose build                           # ~2 min na primeira vez
+scripts/mininet.sh teste --perda-mau 10        # uma experiência no Mininet
+REP=3 scripts/campanha.sh mn-fec               # ou: mn-perdas | mn-supressao | mn-cc | mn-todas
+scripts/experiencia.sh teste2 --perda 10       # uma experiência na rede única (Docker)
+REP=3 scripts/campanha.sh perdas               # ou: fec | supressao | cc | todas
 ```
 
 `scripts/experiencia.sh` sem argumentos e `scripts/mininet.sh x --help` mostram as opções.
@@ -42,6 +42,8 @@ Na linha de comandos: `tshark -r cap.pcap -d udp.port==6003,norm`.
 A captura é feita no receptor 1 e guarda só os primeiros 128 bytes de cada pacote (cabeçalhos).
 
 ## Os dois cenários
+
+O cenário principal é o **B (Mininet)**; o A serve de controlo.
 
 **A — rede única (Docker).** Todos os nós na mesma rede. Serve para variar um parâmetro de
 cada vez: a perda **independente** por receptor é feita com `iptables` (módulo `statistic`)
@@ -76,12 +78,25 @@ receptor. As métricas vêm do *trace* do próprio `norm` (cada mensagem enviada
 
 Toda a reparação foi feita com segmentos de paridade (FEC), nunca reenviando os originais.
 
-### Cenário B — 10 % de perdas no ramo mau, uma execução cada
+### Cenário B (Mininet) — uma execução por ponto, falta repetir
 
-| Experiência | rx1, rx2 (ramo bom) | rx3, rx4 (ramo mau) | NACK (total) |
+**FEC proactivo** (`mn-fec`, 10 % de perdas no ramo mau, 2+2 receptores) — [gráfico](resultados/mn-fec.png)
+
+| Paridade proactiva por bloco | Tempo do ramo mau (s) | Pacotes DATA / mínimo | NACK (total) |
 |---|---|---|---|
-| `mn-base` (FEC só a pedido) | 9,0 s, 0 NACK | 14,6 s | 8 |
-| `mn-auto8` (8 de paridade proactiva por bloco) | 9,3 s, 0 NACK | 11,7 s | 5 |
+| 0 | 10,7 | 1,10 | 6 |
+| 4 | 10,2 | 1,11 | 5 |
+| 8 | 14,9 | 1,14 | 8 |
+| 12 | 9,9 | 1,19 | 0 |
+| 16 | 10,4 | 1,25 | 0 |
+
+**Supressão de NACK** (`mn-supressao`, 5 % de perdas na ligação partilhada pelo ramo mau) — [gráfico](resultados/mn-supressao.png)
+
+| Receptores no ramo mau | 1 | 2 | 4 | 6 | 8 |
+|---|---|---|---|---|---|
+| NACK enviados (total) | 5 | 6 | 7 | 7 | 8 |
+
+Os receptores do ramo bom nunca enviaram NACK e terminaram sempre em cerca de 8,6 s.
 
 ## Limitações conhecidas
 

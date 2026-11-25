@@ -1,12 +1,39 @@
 #!/usr/bin/env bash
 # Corre uma série de experiências que varia UM parâmetro e gera os gráficos.
+#
+# Cenário principal (Mininet, topologia com ramo bom e ramo mau):
+#   scripts/campanha.sh mn-perdas | mn-fec | mn-supressao | mn-cc | mn-todas
+# Cenário de controlo (rede única em Docker):
 #   scripts/campanha.sh perdas | fec | supressao | cc | todas
-#   REP=5 scripts/campanha.sh perdas     -> 5 repetições por ponto (média e mín–máx no gráfico)
+#
+#   REP=5 scripts/campanha.sh mn-fec     -> 5 repetições por ponto (média e mín–máx no gráfico)
 set -euo pipefail
 cd "$(dirname "$0")/.."
 REP=${REP:-1}
 E() { local nome=$1; shift; for r in $(seq "$REP"); do scripts/experiencia.sh "$nome-r$r" "$@"; done; }
-G() { docker compose exec -T emissor python3 /scripts/graficos.py "$@"; }
+M() { local nome=$1; shift; for r in $(seq "$REP"); do scripts/mininet.sh "$nome-r$r" "$@"; done; }
+G() { docker run --rm -v "$PWD/resultados:/lab" -v "$PWD/scripts:/scripts:ro" norm-lab:latest \
+        python3 /scripts/graficos.py "$@"; }
+
+# ---- Mininet ----------------------------------------------------------------
+mn_perdas() {     # Fiabilidade: perdas crescentes na ligação do ramo mau
+  for p in 0 2 5 10 20 30; do M mn-perdas-$p --perda-mau $p; done
+  G mn-perdas perda_mau "Perda no ramo mau (%)"
+}
+mn_fec() {        # FEC proactivo com 10 % de perdas no ramo mau
+  for a in 0 4 8 12 16; do M mn-fec-$a --perda-mau 10 --auto $a; done
+  G mn-fec auto "Paridade proactiva por bloco (segmentos)"
+}
+mn_supressao() {  # Mais receptores atrás da mesma ligação com perdas -> mais NACK?
+  for n in 1 2 4 6 8; do M mn-supressao-$n --perda-mau 5 --por-ramo $n; done
+  G mn-supressao por_ramo "Receptores em cada ramo"
+}
+mn_cc() {         # Controlo de congestionamento com ligações de largura de banda diferente
+  for l in 0.5 1 2; do M mn-cc-$l --perda-mau 0 --cc on --largura $l --tamanho 1000000; done
+  G mn-cc largura "Largura de banda das ligações (Mbit/s)"
+}
+
+# ---- Docker, rede única -----------------------------------------------------
 
 perdas() {     # Fiabilidade: o que custa recuperar de perdas independentes?
   for p in 0 2 5 10 20 30; do E perdas-$p --receptores 3 --perda $p; done
@@ -26,7 +53,9 @@ cc() {         # Controlo de congestionamento: a taxa adapta-se ao gargalo?
 }
 
 case "${1:-}" in
+  mn-perdas|mn-fec|mn-supressao|mn-cc) "${1//-/_}";;
+  mn-todas) mn_perdas; mn_fec; mn_supressao; mn_cc;;
   perdas|fec|supressao|cc) "$1";;
   todas) perdas; fec; supressao; cc;;
-  *) echo "uso: $0 perdas|fec|supressao|cc|todas"; exit 1;;
+  *) sed -n '2,9p' "$0"; exit 1;;
 esac

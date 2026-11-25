@@ -18,20 +18,20 @@ A confirmar com o docente: o NORM tem de estar registado em nosso nome na aula p
 
 Implementação de referência do NRL (`norm`, RFC 5740), em dois cenários:
 
-- **A — rede única (Docker):** 1 emissor e N receptores; serve para variar um parâmetro de cada vez.
-- **B — topologia (Mininet):** três switches, um ramo bom e um ramo com perdas e atraso; é o cenário «próximo do real» e o da demonstração.
+- **B — topologia (Mininet), o cenário principal:** três switches, um ramo bom e um ramo com perdas e atraso. O docente indicou Mininet ou GNS3 como boa opção; o GNS3 emula routers e não acrescenta nada a um protocolo de transporte.
+- **A — rede única (Docker), de controlo:** 1 emissor e N receptores com perdas independentes; serve para confirmar os resultados num caso mais simples.
 
 O nosso contributo é o cenário reprodutível, a automação das experiências, a extracção de
 métricas e a análise. Cada experiência responde a uma pergunta sobre um mecanismo.
 
 | # | Mecanismo | Pergunta | Como correr | Estado |
 |---|---|---|---|---|
-| E1 | Fiabilidade por NACK | O ficheiro chega íntegro com perdas? Quanto custa em tempo e pacotes? | `campanha.sh perdas` | feito com 3 repetições |
-| E2 | FEC (Reed-Solomon) | Enviar paridade à partida (`--auto`) reduz NACK e tempo? A que custo? | `campanha.sh fec` | script pronto |
-| E3 | Supressão de NACK | Os NACK crescem com o n.º de receptores? Efeito do `--backoff`? | `campanha.sh supressao` | script pronto |
-| E4 | Controlo de congestionamento | A taxa adapta-se a um gargalo? | `campanha.sh cc` | script pronto; *flush* lento por explicar |
+| E1 | Fiabilidade por NACK | O ficheiro chega íntegro com perdas? Quanto custa em tempo e pacotes? | `campanha.sh mn-perdas` (e `perdas`) | feito no cenário A com 3 repetições; falta no Mininet |
+| E2 | FEC (Reed-Solomon) | Enviar paridade à partida (`--auto`) reduz NACK e tempo? A que custo? | `campanha.sh mn-fec` | 1.ª execução feita |
+| E3 | Supressão de NACK | Os NACK crescem com o n.º de receptores? Efeito do `--backoff`? | `campanha.sh mn-supressao` | 1.ª execução feita |
+| E4 | Controlo de congestionamento | A taxa adapta-se a um gargalo? | `campanha.sh mn-cc` | por correr no Mininet; *flush* lento por explicar |
 | E5 | Mensagens | Identificar no Wireshark INFO, DATA, CMD(CC), CMD(FLUSH), NACK, ACK | qualquer `cap.pcap` | por fazer |
-| E6 | Receptores heterogéneos | Um ramo mau atrasa os receptores do ramo bom? Quem envia os NACK? | `mininet.sh` | 2 execuções feitas |
+| E6 | Receptores heterogéneos | Um ramo mau atrasa os receptores do ramo bom? Quem envia os NACK? | `mininet.sh` (variar `--perda-mau`, `--atraso-mau`) | por fazer |
 
 Extensão, se houver tempo: comparar com receptores silenciosos (`-silentReceiver`, só FEC, sem NACK).
 
@@ -67,7 +67,7 @@ própria máquina e saber explicar qualquer parte na apresentação.
 | Datas | Marco |
 |---|---|
 | 25–30 nov | Todos com o laboratório a correr; leitura do RFC; primeira execução de cada experiência |
-| 1–6 dez | Experiências finais com 5 repetições por ponto (`REP=5`); capturas e gráficos fechados |
+| 1–6 dez | Experiências finais no Mininet com 5 repetições por ponto (`REP=5`); capturas e gráficos fechados |
 | 7–10 dez | Rascunho completo do póster |
 | 11–13 dez | Revisão cruzada; ensaio da apresentação e da demonstração |
 | **14 dez** | **Entrega** |
@@ -80,7 +80,7 @@ captura no Wireshark. Plano B, se o portátil falhar: as evidências já guardad
 
 ## Por decidir ou confirmar
 
-- Com o docente: registo do tema, formato e tamanho do póster, e se quer Mininet em particular.
+- Com o docente: registo do tema. O formato do póster (científico) será indicado por ele mais tarde.
 - Testar o laboratório num dos outros portáteis antes de 30 nov (até agora só correu num Mac com Apple Silicon).
 
 ## Fontes de partida

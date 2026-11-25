@@ -1,0 +1,6 @@
+por_ramo,repeticoes,integros,duracao_max_s,sobrecarga,nacks_enviados_total,data_paridade,data_retransmitidos
+1.0,1,2/2,9.845,1.0445,5.0,87.0,0.0
+2.0,1,4/4,11.136,1.0491,6.0,96.0,0.0
+4.0,1,8/8,10.372,1.0563,7.0,110.0,0.0
+6.0,1,12/12,12.272,1.0583,7.0,114.0,0.0
+8.0,1,16/16,13.005,1.0481,8.0,94.0,0.0
