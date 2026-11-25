@@ -1,2 +1,13 @@
 .DS_Store
 __pycache__/
+
+# Ficheiros locais de ferramentas — nunca vão para o repositório
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+GEMINI.md
+.claude/
+.team/
+.cursor/
+.codex/
+.agents/
