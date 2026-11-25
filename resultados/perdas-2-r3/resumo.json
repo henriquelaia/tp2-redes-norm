@@ -1,0 +1,64 @@
+{
+  "parametros": {
+    "nome": "perdas-2-r3",
+    "receptores": "3",
+    "tamanho": "2000000",
+    "taxa": "2000000",
+    "perda": "2",
+    "perda_comum": "0",
+    "atraso": "0",
+    "largura": "",
+    "cc": "off",
+    "bloco": "64",
+    "paridade": "32",
+    "auto": "0",
+    "backoff": "4",
+    "extra": "",
+    "sha256": "2cde4889542e119a9969bdc2f85200daa9c6bfa053378d4e37f28d24fb68d48d"
+  },
+  "segmentos_do_ficheiro": 1954,
+  "data_enviados": 2025,
+  "data_originais": 1954,
+  "data_retransmitidos": 0,
+  "data_paridade": 71,
+  "sobrecarga": 1.0363,
+  "nacks_enviados_total": 13,
+  "nacks_recebidos_emissor": 13,
+  "duracao_media_s": 9.643,
+  "duracao_max_s": 9.649,
+  "receptores_integros": 3,
+  "receptores": 3,
+  "mensagens_enviadas_emissor": {
+    "CMD(CC)": 6,
+    "INFO": 2,
+    "DATA": 2025,
+    "CMD(FLUSH)": 21
+  },
+  "mensagens_recebidas_emissor": {
+    "ACK(CC)": 5,
+    "NACK": 13
+  },
+  "por_receptor": [
+    {
+      "nome": "rx1",
+      "nacks": 4,
+      "duracao_s": 9.636,
+      "integro": true,
+      "descartados": 43
+    },
+    {
+      "nome": "rx2",
+      "nacks": 4,
+      "duracao_s": 9.649,
+      "integro": true,
+      "descartados": 50
+    },
+    {
+      "nome": "rx3",
+      "nacks": 5,
+      "duracao_s": 9.645,
+      "integro": true,
+      "descartados": 52
+    }
+  ]
+}

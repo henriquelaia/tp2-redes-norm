@@ -1,0 +1,15 @@
+nome=perdas-5-r1
+receptores=3
+tamanho=2000000
+taxa=2000000
+perda=5
+perda_comum=0
+atraso=0
+largura=
+cc=off
+bloco=64
+paridade=32
+auto=0
+backoff=4
+extra=
+sha256=3b7e55e9cb2652430b2c39edd86f041aa045c0cd839be0601439592576e79a8d

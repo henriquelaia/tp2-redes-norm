@@ -1,0 +1,15 @@
+nome=perdas-2-r2
+receptores=3
+tamanho=2000000
+taxa=2000000
+perda=2
+perda_comum=0
+atraso=0
+largura=
+cc=off
+bloco=64
+paridade=32
+auto=0
+backoff=4
+extra=
+sha256=00114461d290323b4c4105ad4120e3204300f7ff591331492ae284f082bc8006

@@ -1,0 +1,15 @@
+nome=perdas-20-r3
+receptores=3
+tamanho=2000000
+taxa=2000000
+perda=20
+perda_comum=0
+atraso=0
+largura=
+cc=off
+bloco=64
+paridade=32
+auto=0
+backoff=4
+extra=
+sha256=1b13b1fbd050188c456b26e31f25026d91e880a62ce3f7d0f494b540e7550561

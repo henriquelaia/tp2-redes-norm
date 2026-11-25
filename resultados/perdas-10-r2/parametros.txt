@@ -1,0 +1,15 @@
+nome=perdas-10-r2
+receptores=3
+tamanho=2000000
+taxa=2000000
+perda=10
+perda_comum=0
+atraso=0
+largura=
+cc=off
+bloco=64
+paridade=32
+auto=0
+backoff=4
+extra=
+sha256=acbd86bf7f13971c50b49d6eb3594699a116ed6259b7f82837c1690eab422edd
