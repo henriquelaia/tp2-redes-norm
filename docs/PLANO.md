@@ -62,6 +62,6 @@ própria máquina e saber explicar qualquer parte na apresentação.
 
 ## Fontes de partida
 
-- RFC 5740 — NORM Transport Protocol; RFC 5401 — NORM Building Blocks; RFC 5510 — Reed-Solomon FEC
+- RFC 5740 — NORM Transport Protocol; RFC 5401 — Multicast NACK Building Blocks; RFC 5510 — Reed-Solomon FEC
 - Código e guia: https://github.com/USNavalResearchLaboratory/norm (`doc/` tem o *NORM User Guide* e o *Developer's Guide*)
 - Página do NRL: https://www.nrl.navy.mil/Our-Work/Areas-of-Research/Information-Technology/NCS/NORM/
