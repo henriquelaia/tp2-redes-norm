@@ -14,6 +14,18 @@
 A confirmar com o docente: o NORM tem de estar registado em nosso nome na aula prática
 (dois grupos não podem ter o mesmo) e não pode ter sido o nosso tema no TP1.
 
+## Ponto de situação (25 nov 2026)
+
+- Laboratório a funcionar em Mininet e em Docker; repositório partilhado com os três elementos.
+- Proposta de divisão enviada ao grupo; falta a confirmação do Alexandre e do Daniel.
+- **Henrique:** E1 e E6 feitas com 3 repetições. Falta subir para 5, a secção de Metodologia do póster e ensaiar a demonstração.
+- **Alexandre:** E2 e E3 com uma execução por ponto (já mostram o efeito). Faltam as repetições, o efeito do `--backoff` e a interpretação.
+- **Daniel:** E4 por correr no Mininet e com o *flush* lento por explicar; E5 por fazer.
+- **Póster:** por começar; o docente ainda vai indicar o formato.
+- **Por testar:** o laboratório só correu num Mac com Apple Silicon.
+
+Resultados e gráficos: ver o [README](../README.md#resultados-até-agora).
+
 ## Abordagem
 
 Implementação de referência do NRL (`norm`, RFC 5740), em dois cenários:
@@ -35,11 +47,11 @@ métricas e a análise. Cada experiência responde a uma pergunta sobre um mecan
 
 Extensão, se houver tempo: comparar com receptores silenciosos (`-silentReceiver`, só FEC, sem NACK).
 
-## Divisão de tarefas (proposta)
+## Divisão de tarefas (proposta, enviada ao grupo a 25 nov)
 
 **Henrique Laia — infra-estrutura, fiabilidade e topologia (E1, E6)**
 - Manter o laboratório (Docker, Mininet, scripts) e o README de reprodução.
-- E1 com 5 repetições; E6 no Mininet (variar perda e atraso do ramo mau, com e sem `--auto`).
+- E1 e E6 no Mininet (perda e atraso do ramo mau); subir de 3 para 5 repetições.
 - Póster: *Metodologia* (os dois cenários) e resultados de E1/E6. Prepara a demonstração.
 
 **Alexandre Santos — FEC e escalabilidade (E2, E3)**

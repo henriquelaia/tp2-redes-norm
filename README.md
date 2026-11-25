@@ -7,6 +7,13 @@ Grupo: Henrique Laia, Alexandre Santos, Daniel Basílio.
 - **Apresentação:** 16 de dezembro de 2026
 - Enunciado: [`docs/Enunciado_TP2.pdf`](docs/Enunciado_TP2.pdf) · Plano e divisão de tarefas: [`docs/PLANO.md`](docs/PLANO.md)
 
+## Estado
+
+Laboratório a funcionar. Feitas com 3 repetições: fiabilidade com perdas e receptores em
+condições diferentes. Com uma execução por ponto: FEC e supressão de NACK. Por fazer:
+controlo de congestionamento no Mininet, análise das mensagens no Wireshark e o póster.
+Detalhe e divisão de tarefas em [`docs/PLANO.md`](docs/PLANO.md).
+
 ## O que está aqui
 
 | Pasta | Conteúdo |
