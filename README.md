@@ -78,7 +78,20 @@ receptor. As métricas vêm do *trace* do próprio `norm` (cada mensagem enviada
 
 Toda a reparação foi feita com segmentos de paridade (FEC), nunca reenviando os originais.
 
-### Cenário B (Mininet) — uma execução por ponto, falta repetir
+### Cenário B (Mininet)
+
+**Fiabilidade com perdas** (`mn-perdas`, 2+2 receptores, 3 repetições por ponto) — [gráfico](resultados/mn-perdas.png)
+
+| Perda no ramo mau | Íntegros | Tempo médio do ramo mau (s) | Pacotes DATA / mínimo | NACK (total) |
+|---|---|---|---|---|
+| 0 % | 12/12 | 8,3 | 1,00 | 0 |
+| 2 % | 12/12 | 10,6 | 1,02 | 6 |
+| 5 % | 12/12 | 11,4 | 1,06 | 6 |
+| 10 % | 12/12 | 14,5 | 1,12 | 8 |
+| 20 % | 12/12 | 16,5 | 1,27 | 10 |
+| 30 % | 12/12 | 23,8 | 1,48 | 14 |
+
+As duas campanhas seguintes têm só uma execução por ponto; falta repetir.
 
 **FEC proactivo** (`mn-fec`, 10 % de perdas no ramo mau, 2+2 receptores) — [gráfico](resultados/mn-fec.png)
 

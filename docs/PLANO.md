@@ -26,7 +26,7 @@ métricas e a análise. Cada experiência responde a uma pergunta sobre um mecan
 
 | # | Mecanismo | Pergunta | Como correr | Estado |
 |---|---|---|---|---|
-| E1 | Fiabilidade por NACK | O ficheiro chega íntegro com perdas? Quanto custa em tempo e pacotes? | `campanha.sh mn-perdas` (e `perdas`) | feito no cenário A com 3 repetições; falta no Mininet |
+| E1 | Fiabilidade por NACK | O ficheiro chega íntegro com perdas? Quanto custa em tempo e pacotes? | `campanha.sh mn-perdas` (e `perdas`) | feito nos dois cenários com 3 repetições |
 | E2 | FEC (Reed-Solomon) | Enviar paridade à partida (`--auto`) reduz NACK e tempo? A que custo? | `campanha.sh mn-fec` | 1.ª execução feita |
 | E3 | Supressão de NACK | Os NACK crescem com o n.º de receptores? Efeito do `--backoff`? | `campanha.sh mn-supressao` | 1.ª execução feita |
 | E4 | Controlo de congestionamento | A taxa adapta-se a um gargalo? | `campanha.sh mn-cc` | por correr no Mininet; *flush* lento por explicar |
