@@ -1,0 +1,28 @@
+# Cenário: 1 emissor e N receptores na mesma rede, a falar NORM em multicast.
+# Os contentores ficam parados (sleep) e é o scripts/experiencia.sh que lança o `norm`.
+name: normlab
+
+x-no: &no
+  build:
+    context: ./docker
+  image: norm-lab:latest
+  cap_add: [NET_ADMIN, NET_RAW]   # tc/netem, iptables e tcpdump
+  networks: [normnet]
+  volumes:
+    - ./resultados:/lab
+    - ./scripts:/scripts:ro
+
+services:
+  emissor:
+    <<: *no
+    hostname: emissor
+  receptor:
+    <<: *no
+    # número de receptores: docker compose up --scale receptor=N
+
+networks:
+  normnet:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.28.0.0/24
