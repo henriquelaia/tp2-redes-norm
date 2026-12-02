@@ -18,6 +18,9 @@ def segundos(hms):
 TRACE = re.compile(r"^trace>(\S+) node>\d+ (dst|src)>\S+ .*?\b(DATA|INFO|NACK|ACK\(\w+\)|ACK|CMD\(\w+\))")
 SEG = re.compile(r"blk>(\d+) seg>(\d+)")
 EVENTO = re.compile(r"(\d\d:\d\d:\d\d\.\d+) (start|completed) rx object")
+# Relatório periódico do receptor: NACK que enviou e NACK que deixou de enviar porque ouviu
+# um NACK igual de outro receptor (supressão). Conta o último relatório de cada receptor.
+RELATORIO = re.compile(r"nacks>(\d+) suppressed>(\d+)")
 
 
 def tamanho_bloco(blk, total, bloco):
@@ -54,15 +57,18 @@ def analisar(d):
 
     rx = []
     for f in sorted(glob.glob(os.path.join(d, "rx*.log")), key=lambda x: int(re.findall(r"rx(\d+)", x)[-1])):
-        nacks, fim = 0, None
+        nacks, fim, suprimidos = 0, None, 0
         for linha in open(f, errors="replace"):
+            rel = RELATORIO.search(linha)
+            if rel:
+                suprimidos = int(rel.group(2))
             m = TRACE.match(linha)
             if m and m.group(2) == "dst" and m.group(3) == "NACK":
                 nacks += 1
             e = EVENTO.search(linha)
             if e and e.group(2) == "completed":
                 fim = segundos(e.group(1))
-        rx.append({"nome": os.path.basename(f)[:-4], "nacks": nacks,
+        rx.append({"nome": os.path.basename(f)[:-4], "nacks": nacks, "nacks_suprimidos": suprimidos,
                    "duracao_s": round(fim - t_ini, 3) if fim and t_ini else None})
 
     integ = {}
@@ -87,6 +93,7 @@ def analisar(d):
         "data_paridade": paridade,
         "sobrecarga": round(dados / total, 4) if total else None,   # 1.0 = nada a mais
         "nacks_enviados_total": sum(r["nacks"] for r in rx),
+        "nacks_suprimidos_total": sum(r["nacks_suprimidos"] for r in rx),
         "nacks_recebidos_emissor": recebidos["NACK"],
         "duracao_media_s": round(sum(dur) / len(dur), 3) if dur else None,
         "duracao_max_s": max(dur) if dur else None,
@@ -99,7 +106,7 @@ def analisar(d):
     json.dump(resumo, open(os.path.join(d, "resumo.json"), "w"), indent=2, ensure_ascii=False)
     print("   íntegros {receptores_integros}/{receptores} | duração máx {duracao_max_s}s | DATA {data_enviados} "
           "(orig {data_originais}, retx {data_retransmitidos}, paridade {data_paridade}) | "
-          "sobrecarga {sobrecarga} | NACK {nacks_enviados_total}".format(**resumo))
+          "sobrecarga {sobrecarga} | NACK {nacks_enviados_total} (suprimidos {nacks_suprimidos_total})".format(**resumo))
     return resumo
 
 

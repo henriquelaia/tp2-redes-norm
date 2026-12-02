@@ -26,6 +26,7 @@
   "data_paridade": 87,
   "sobrecarga": 1.0445,
   "nacks_enviados_total": 5,
+  "nacks_suprimidos_total": 0,
   "nacks_recebidos_emissor": 5,
   "duracao_media_s": 9.206,
   "duracao_max_s": 9.845,
@@ -45,6 +46,7 @@
     {
       "nome": "rx1",
       "nacks": 0,
+      "nacks_suprimidos": 0,
       "duracao_s": 8.566,
       "integro": true,
       "descartados": 0
@@ -52,6 +54,7 @@
     {
       "nome": "rx2",
       "nacks": 5,
+      "nacks_suprimidos": 0,
       "duracao_s": 9.845,
       "integro": true,
       "descartados": 0

@@ -26,6 +26,7 @@
   "data_paridade": 110,
   "sobrecarga": 1.0563,
   "nacks_enviados_total": 7,
+  "nacks_suprimidos_total": 17,
   "nacks_recebidos_emissor": 7,
   "duracao_media_s": 9.454,
   "duracao_max_s": 10.372,
@@ -45,6 +46,7 @@
     {
       "nome": "rx1",
       "nacks": 0,
+      "nacks_suprimidos": 0,
       "duracao_s": 8.537,
       "integro": true,
       "descartados": 0
@@ -52,6 +54,7 @@
     {
       "nome": "rx2",
       "nacks": 0,
+      "nacks_suprimidos": 0,
       "duracao_s": 8.537,
       "integro": true,
       "descartados": 0
@@ -59,6 +62,7 @@
     {
       "nome": "rx3",
       "nacks": 0,
+      "nacks_suprimidos": 0,
       "duracao_s": 8.537,
       "integro": true,
       "descartados": 0
@@ -66,6 +70,7 @@
     {
       "nome": "rx4",
       "nacks": 0,
+      "nacks_suprimidos": 0,
       "duracao_s": 8.537,
       "integro": true,
       "descartados": 0
@@ -73,6 +78,7 @@
     {
       "nome": "rx5",
       "nacks": 2,
+      "nacks_suprimidos": 4,
       "duracao_s": 10.372,
       "integro": true,
       "descartados": 0
@@ -80,6 +86,7 @@
     {
       "nome": "rx6",
       "nacks": 1,
+      "nacks_suprimidos": 5,
       "duracao_s": 10.371,
       "integro": true,
       "descartados": 0
@@ -87,6 +94,7 @@
     {
       "nome": "rx7",
       "nacks": 1,
+      "nacks_suprimidos": 5,
       "duracao_s": 10.371,
       "integro": true,
       "descartados": 0
@@ -94,6 +102,7 @@
     {
       "nome": "rx8",
       "nacks": 3,
+      "nacks_suprimidos": 3,
       "duracao_s": 10.371,
       "integro": true,
       "descartados": 0
