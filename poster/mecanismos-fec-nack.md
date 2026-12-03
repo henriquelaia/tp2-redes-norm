@@ -107,6 +107,15 @@ ligação partilhada s1–s3)}; ficheiro de 2 MB a 2 Mbit/s; integridade por SHA
 
 ![backoff](../resultados/mn-backoff.png)
 
+**Evidência na captura** (`cap.pcap` num receptor do ramo mau, filtro Wireshark `norm.type == 4`):
+
+![captura](../resultados/supressao-captura.png)
+
+- Com k = 4 cada ciclo de reparação tem **um só NACK**, e de um receptor diferente de cada vez:
+  quem sorteou o temporizador mais curto. Os outros 7 ouviram-no e calaram-se.
+- Com k = 0 os 8 receptores enviam o NACK **no mesmo milissegundo**, 23 vezes cada (184 na captura).
+- Gerada com `python3 scripts/figura_supressao.py <exp k=4> <exp k=0> <saida.png>` (usa o `tshark`).
+
 - **k = 0 desliga a supressão** (o `norm` não sorteia espera): 187 NACK, **29× mais** que com
   k = 4. É a comparação directa "com vs. sem supressão". O número é maior do que as 54 ocasiões de
   (a) porque, sem espera, cada receptor volta a pedir antes de a reparação chegar.
