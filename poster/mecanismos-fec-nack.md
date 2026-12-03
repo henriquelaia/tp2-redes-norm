@@ -1,6 +1,7 @@
 # Póster — Mecanismos (FEC e NACK) e resultados de E2/E3
 
-*Rascunho do Alexandre. Números provisórios (1 execução por ponto); actualizar com `REP=5`.*
+*Rascunho do Alexandre. Números: média de 5 repetições por ponto (campanhas de 2 dez, Mac M-series).
+Integridade SHA-256 em 100 % dos receptores em todas as execuções.*
 
 ---
 
@@ -49,47 +50,68 @@ envia 1 segmento de paridade que serve aos três.
 **Cenário:** Mininet, emissor → s1 → {ramo bom (5 ms, 0 %), ramo mau (50 ms, perdas na
 ligação partilhada s1–s3)}; ficheiro de 2 MB a 2 Mbit/s; integridade por SHA-256.
 
-### E2 — FEC proactivo (10 % de perdas no ramo mau, 2 + 2 receptores)
+### E2 — FEC proactivo (10 % de perdas no ramo mau, 2 + 2 receptores, 5 repetições)
 
 | Paridade proactiva por bloco (a) | 0 | 4 | 8 | 12 | 16 |
 |---|---|---|---|---|---|
-| NACK enviados | 6 | 5 | 8 | 0 | 0 |
-| Tempo do ramo mau (s) | 10,7 | 10,2 | 14,9 | 9,9 | 10,4 |
-| Pacotes DATA / mínimo | 1,10 | 1,11 | 1,14 | 1,19 | 1,25 |
+| NACK enviados | 7,6 | 6,8 | 5,6 | 1,0 | 0 |
+| Tempo do ramo mau (s) | 13,4 | 12,2 | 11,3 | **9,9** | 10,4 |
+| Tempo do ramo bom (s) | 8,9 | 9,1 | 9,3 | 9,8 | 10,3 |
+| Pacotes DATA / mínimo | 1,11 | 1,12 | 1,14 | 1,19 | 1,25 |
 
-- Com a ≥ 12 os NACK desaparecem, mas o tráfego extra passa a ser **fixo** e cresce
-  linearmente com a (+25 % com a = 16), mesmo para o ramo bom, que não precisava dele.
-- **Modelo simples:** com perda p = 10 % independente, um bloco de 64 + a segmentos dispensa
-  NACK se perder ≤ a. P = 0,18 (a = 4); 0,71 (a = 8); 0,96 (a = 12); 0,998 (a = 16).
-  Com 31 blocos, a probabilidade de *nenhum* NACK no ficheiro é 0,30 com a = 12 e 0,94 com
-  a = 16 — os 0 NACK com a = 12 numa só execução foram em parte sorte (→ repetições).
-- O ponto a = 8 (14,9 s, 8 NACK) é pior que sem FEC: com 1 execução não se distingue de
-  variação aleatória. *A confirmar com 5 repetições.*
-- **Leitura:** o FEC proactivo compensa quando há muitos receptores com perdas ou RTT alto
-  (cada NACK custa ≥ 1 RTT + backoff); com perdas raras é largura de banda desperdiçada.
-  O FEC reactivo do NORM já é eficiente: só 1,10× sem paridade proactiva.
+![E2](../resultados/mn-fec.png)
 
-### E3 — Supressão de NACK (5 % de perdas na ligação partilhada pelo ramo mau)
+- Mais paridade proactiva → **menos NACK** (7,6 → 0) e o ramo mau termina **3,5 s mais cedo**
+  (13,4 → 9,9 s com a = 12), porque deixa de esperar pelo ciclo NACK → reparação (≥ 1 RTT + backoff).
+- O custo é **fixo e pago por todos**: +25 % de pacotes com a = 16, e o **ramo bom, que não perde
+  nada, fica mais lento** (8,9 → 10,3 s), porque a paridade ocupa a taxa fixa de 2 Mbit/s.
+- Óptimo perto de a = 12 (≈ p · k + 2σ): a partir daí o tempo volta a subir, só se paga paridade.
+- **Modelo binomial:** com p = 10 %, um bloco de 64 + a segmentos dispensa NACK se perder ≤ a.
+  P = 0,18 (a = 4); 0,71 (a = 8); 0,96 (a = 12); 0,998 (a = 16). Em 31 blocos, P(nenhum NACK no
+  ficheiro) = 0,30 com a = 12 e 0,94 com a = 16 — de acordo com a média medida (1,0 e 0 NACK).
+- **Leitura:** o FEC proactivo troca largura de banda (sempre gasta) por latência. Compensa com
+  perdas previsíveis e RTT alto; com perdas raras, o FEC **reactivo** do NORM já basta
+  (1,11× sem paridade proactiva, 0 retransmissões de originais).
+
+### E3 — Supressão de NACK (5 % de perdas na ligação partilhada pelo ramo mau, 5 repetições)
+
+**a) Mais receptores atrás da mesma ligação com perdas**
 
 | Receptores no ramo mau | 1 | 2 | 4 | 6 | 8 |
 |---|---|---|---|---|---|
-| NACK enviados | 5 | 6 | 7 | 7 | 8 |
-| NACK suprimidos | 0 | 6 | 17 | 35 | 48 |
-| Sem supressão (enviados + suprimidos) | 5 | 12 | 24 | 42 | 56 |
-| Redução | — | 50 % | 71 % | 83 % | 86 % |
+| NACK enviados | 5,8 | 6,0 | 6,2 | 7,4 | 7,0 |
+| NACK suprimidos | 0 | 5,6 | 18,6 | 33,4 | 47,4 |
+| Ocasiões de NACK (enviados + suprimidos) | 5,8 | 11,6 | 24,8 | 40,8 | 54,4 |
+| Redução | — | 48 % | 75 % | 82 % | **87 %** |
 
 ![E3](../resultados/mn-supressao.png)
 
-- Os números de "suprimidos" vêm do relatório de cada receptor (`nacks>… suppressed>…`).
-  Com 8 receptores: cada um teve 7 ocasiões para enviar NACK (8 × 7 = 56); só 8 NACK
-  saíram, os outros 48 foram cancelados por terem ouvido o NACK de outro.
-- Os NACK enviados crescem de forma quase **constante** (5 → 8) com 8× mais receptores,
-  enquanto sem supressão cresceriam **linearmente**. É isto que deixa o NORM escalar.
-- Os receptores do ramo bom não enviaram nenhum NACK e terminaram sempre em ≈ 8,6 s.
-- *Por correr:* `campanha.sh mn-backoff` (k = 0, 1, 2, 4, 8 com 8 + 8 receptores) para
-  mostrar a troca: k pequeno → mais NACK mas reparação mais rápida; k grande → menos NACK,
-  mais espera. Com k = 0 o `norm` não sorteia espera nenhuma (supressão praticamente
-  desligada).
+- Os "suprimidos" vêm do relatório de cada receptor (`nacks>… suppressed>…`): NACK que o receptor
+  ia enviar e cancelou por ter ouvido o de outro.
+- Com 8× mais receptores os NACK enviados quase não mudam (5,8 → 7,0), enquanto as ocasiões de
+  NACK crescem **linearmente**. É isto que deixa o NORM escalar para grupos grandes.
+- Os receptores do ramo bom nunca enviaram NACK e terminaram sempre em ≈ 8,6 s.
+
+**b) Factor de backoff k (8 + 8 receptores)** — `campanha.sh mn-backoff`
+
+| k (T_max = k · GRTT) | 0 | 1 | 2 | 4 (omissão) | 8 |
+|---|---|---|---|---|---|
+| NACK enviados | **187,2** | 14,4 | 10,2 | 6,4 | 4,4 |
+| NACK suprimidos | 0 | 88,4 | 69,8 | 43,2 | 30,8 |
+| Tempo do ramo mau (s) | 9,5 | 9,8 | 10,2 | 11,1 | **14,6** |
+| Pacotes DATA / mínimo | 1,04 | 1,06 | 1,05 | 1,05 | 1,05 |
+
+![backoff](../resultados/mn-backoff.png)
+
+- **k = 0 desliga a supressão** (o `norm` não sorteia espera): 187 NACK, **29× mais** que com
+  k = 4. É a comparação directa "com vs. sem supressão". O número é maior do que as 54 ocasiões de
+  (a) porque, sem espera, cada receptor volta a pedir antes de a reparação chegar.
+- k maior → menos NACK, mas **mais tempo**: de k = 4 para k = 8 o ramo mau demora mais 3,5 s,
+  só para poupar 2 NACK. De k = 0 para k = 4 poupa-se 97 % dos NACK por +1,6 s.
+- O tráfego de dados quase não muda (1,04–1,06×): graças à paridade RS, NACK redundantes não geram
+  reparações redundantes. O custo de não suprimir é sobretudo **tráfego de retorno e carga no
+  emissor**, que com grupos grandes leva à *implosão* de NACK.
+- O valor por omissão k = 4 está no "cotovelo" da curva: quase toda a supressão, pouca espera.
 
 ---
 
@@ -102,4 +124,4 @@ ligação partilhada s1–s3)}; ficheiro de 2 MB a 2 Mbit/s; integridade por SHA
   (RFC 5401; Nonnenmacher & Biersack, *Scalable feedback for large groups*).
 - *Limitação do cenário:* as perdas são numa ligação partilhada, por isso rx3…rxN perdem
   os mesmos pacotes — o melhor caso para a supressão. Com perdas independentes por
-  receptor (cenário A, `campanha.sh supressao`) a supressão ajuda menos.
+  receptor (cenário A, `campanha.sh supressao`) a supressão deverá ajudar menos (não medido no Mininet).
