@@ -65,6 +65,8 @@ ligação partilhada s1–s3)}; ficheiro de 2 MB a 2 Mbit/s; integridade por SHA
   (13,4 → 9,9 s com a = 12), porque deixa de esperar pelo ciclo NACK → reparação (≥ 1 RTT + backoff).
 - O custo é **fixo e pago por todos**: +25 % de pacotes com a = 16, e o **ramo bom, que não perde
   nada, fica mais lento** (8,9 → 10,3 s), porque a paridade ocupa a taxa fixa de 2 Mbit/s.
+- A FEC também torna a entrega **previsível**: sem paridade proactiva as 5 repetições do ramo mau
+  vão de 11,5 a 15,0 s; com a = 12 ficam entre 9,8 e 10,1 s.
 - Óptimo perto de a = 12 (≈ p · k + 2σ): a partir daí o tempo volta a subir, só se paga paridade.
 - **Modelo binomial:** com p = 10 %, um bloco de 64 + a segmentos dispensa NACK se perder ≤ a.
   P = 0,18 (a = 4); 0,71 (a = 8); 0,96 (a = 12); 0,998 (a = 16). Em 31 blocos, P(nenhum NACK no
@@ -91,6 +93,8 @@ ligação partilhada s1–s3)}; ficheiro de 2 MB a 2 Mbit/s; integridade por SHA
 - Com 8× mais receptores os NACK enviados quase não mudam (5,8 → 7,0), enquanto as ocasiões de
   NACK crescem **linearmente**. É isto que deixa o NORM escalar para grupos grandes.
 - Os receptores do ramo bom nunca enviaram NACK e terminaram sempre em ≈ 8,6 s.
+- As durações do ramo mau (10,7–12,2 s) não mostram tendência: as diferenças estão dentro da
+  variação entre repetições (≈ ±1,5 s). Aqui só os NACK são conclusivos.
 
 **b) Factor de backoff k (8 + 8 receptores)** — `campanha.sh mn-backoff`
 
@@ -116,6 +120,9 @@ ligação partilhada s1–s3)}; ficheiro de 2 MB a 2 Mbit/s; integridade por SHA
 ---
 
 ## Para a apresentação (perguntas prováveis)
+
+- *Porque é que `data_retransmitidos` é sempre 0?* Não é um erro: o NORM repara com segmentos de
+  paridade novos (contados em `data_paridade`), nunca reenvia os originais.
 
 - *Porque nunca há retransmissões dos originais?* Porque a paridade RS serve a todos os
   receptores ao mesmo tempo, mesmo que tenham perdido segmentos diferentes.
