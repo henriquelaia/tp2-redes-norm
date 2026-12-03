@@ -4,7 +4,7 @@
     "ambiente": "mininet",
     "receptores": "2",
     "ramos": "bom,mau",
-    "sha256": "211393cf5a2c7c7014f1e361047da7ae75f84bc2a52bdb2786fc35f828b7dce2",
+    "sha256": "fb7be804d1c5f4bed203fc6857d5590ab5f1f2d92b73f3d5462ddc657b21cbc8",
     "por_ramo": "1",
     "perda_bom": "0",
     "perda_mau": "5.0",
@@ -20,26 +20,26 @@
     "backoff": "4"
   },
   "segmentos_do_ficheiro": 1954,
-  "data_enviados": 2041,
+  "data_enviados": 2050,
   "data_originais": 1954,
   "data_retransmitidos": 0,
-  "data_paridade": 87,
-  "sobrecarga": 1.0445,
+  "data_paridade": 96,
+  "sobrecarga": 1.0491,
   "nacks_enviados_total": 5,
   "nacks_suprimidos_total": 0,
   "nacks_recebidos_emissor": 5,
-  "duracao_media_s": 9.206,
-  "duracao_max_s": 9.845,
+  "duracao_media_s": 9.264,
+  "duracao_max_s": 9.931,
   "receptores_integros": 2,
   "receptores": 2,
   "mensagens_enviadas_emissor": {
     "CMD(CC)": 6,
     "INFO": 1,
-    "DATA": 2041,
+    "DATA": 2050,
     "CMD(FLUSH)": 21
   },
   "mensagens_recebidas_emissor": {
-    "ACK(CC)": 6,
+    "ACK(CC)": 8,
     "NACK": 5
   },
   "por_receptor": [
@@ -47,7 +47,7 @@
       "nome": "rx1",
       "nacks": 0,
       "nacks_suprimidos": 0,
-      "duracao_s": 8.566,
+      "duracao_s": 8.596,
       "integro": true,
       "descartados": 0
     },
@@ -55,7 +55,7 @@
       "nome": "rx2",
       "nacks": 5,
       "nacks_suprimidos": 0,
-      "duracao_s": 9.845,
+      "duracao_s": 9.931,
       "integro": true,
       "descartados": 0
     }
