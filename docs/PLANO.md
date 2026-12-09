@@ -14,15 +14,13 @@
 A confirmar com o docente: o NORM tem de estar registado em nosso nome na aula prática
 (dois grupos não podem ter o mesmo) e não pode ter sido o nosso tema no TP1.
 
-## Ponto de situação (25 nov 2026)
+## Ponto de situação (9 dez 2026)
 
-- Laboratório a funcionar em Mininet e em Docker; repositório partilhado com os três elementos.
-- Proposta de divisão enviada ao grupo; falta a confirmação do Alexandre e do Daniel.
-- **Henrique:** E1 e E6 feitas com 3 repetições. Falta subir para 5, a secção de Metodologia do póster e ensaiar a demonstração.
-- **Alexandre:** E2 e E3 com uma execução por ponto (já mostram o efeito). Faltam as repetições, o efeito do `--backoff` e a interpretação.
-- **Daniel:** E4 por correr no Mininet e com o *flush* lento por explicar; E5 por fazer.
-- **Póster:** por começar; o docente ainda vai indicar o formato.
-- **Por testar:** o laboratório só correu num Mac com Apple Silicon.
+- **Henrique:** E1 e E6 feitas com 3 repetições; rascunho da Metodologia em `poster/metodologia.md`. Falta subir para 5 repetições e ensaiar a demonstração.
+- **Alexandre:** E2 e E3 fechadas com 5 repetições, mais a campanha `mn-backoff`; secção Mecanismos em `poster/mecanismos-fec-nack.md`.
+- **Daniel:** E4 por correr no Mininet, com o *flush* lento por explicar; E5 por fazer. Faltam a Introdução, as Mensagens, as Conclusões e as referências.
+- **Póster:** há rascunhos de duas secções em `poster/`; falta montar o PDF.
+- **Máquinas:** corre em Macs com Apple Silicon. Em Windows com o núcleo 5.15 do WSL2 o cenário B não corre (falta `netem`).
 
 Resultados e gráficos: ver o [README](../README.md#resultados-até-agora).
 
@@ -39,8 +37,8 @@ métricas e a análise. Cada experiência responde a uma pergunta sobre um mecan
 | # | Mecanismo | Pergunta | Como correr | Estado |
 |---|---|---|---|---|
 | E1 | Fiabilidade por NACK | O ficheiro chega íntegro com perdas? Quanto custa em tempo e pacotes? | `campanha.sh mn-perdas` (e `perdas`) | feito nos dois cenários com 3 repetições |
-| E2 | FEC (Reed-Solomon) | Enviar paridade à partida (`--auto`) reduz NACK e tempo? A que custo? | `campanha.sh mn-fec` | 1.ª execução feita |
-| E3 | Supressão de NACK | Os NACK crescem com o n.º de receptores? Efeito do `--backoff`? | `campanha.sh mn-supressao` | 1.ª execução feita |
+| E2 | FEC (Reed-Solomon) | Enviar paridade à partida (`--auto`) reduz NACK e tempo? A que custo? | `campanha.sh mn-fec` | feito com 5 repetições |
+| E3 | Supressão de NACK | Os NACK crescem com o n.º de receptores? Efeito do `--backoff`? | `campanha.sh mn-supressao` e `mn-backoff` | feito com 5 repetições |
 | E4 | Controlo de congestionamento | A taxa adapta-se a um gargalo? | `campanha.sh mn-cc` | por correr no Mininet; *flush* lento por explicar |
 | E5 | Mensagens | Identificar no Wireshark INFO, DATA, CMD(CC), CMD(FLUSH), NACK, ACK | qualquer `cap.pcap` | por fazer |
 | E6 | Receptores heterogéneos | Um ramo mau atrasa os receptores do ramo bom? Quem envia os NACK? | `campanha.sh mn-perdas` e `mn-atraso` | feito com 3 repetições |

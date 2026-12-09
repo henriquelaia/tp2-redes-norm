@@ -9,8 +9,8 @@ Grupo: Henrique Laia, Alexandre Santos, Daniel Basílio.
 
 ## Estado
 
-Laboratório a funcionar. Feitas com 3 repetições: fiabilidade com perdas e receptores em
-condições diferentes. Com uma execução por ponto: FEC e supressão de NACK. Por fazer:
+Laboratório a funcionar. Feitas com 5 repetições: FEC, supressão de NACK e factor de backoff.
+Feitas com 3 repetições: fiabilidade com perdas e receptores em condições diferentes. Por fazer:
 controlo de congestionamento no Mininet, análise das mensagens no Wireshark e o póster.
 Detalhe e divisão de tarefas em [`docs/PLANO.md`](docs/PLANO.md).
 
@@ -25,22 +25,29 @@ Detalhe e divisão de tarefas em [`docs/PLANO.md`](docs/PLANO.md).
 | `scripts/mininet.sh` | Corre uma experiência no cenário B (Mininet dentro de um contentor) |
 | `scripts/campanha.sh` | Séries de experiências (perdas, FEC, supressão de NACK, congestionamento) + gráficos |
 | `scripts/analisar.py`, `graficos.py` | Extraem métricas dos registos e desenham os gráficos (correm dentro do contentor) |
+| `scripts/figura_supressao.py` | Figura feita a partir das capturas (NACK por receptor) |
 | `resultados/` | Evidências: por experiência, `tx.log`, `rxN.log`, `cap.pcap`, `resumo.json` |
-| `poster/` | Póster científico |
+| `poster/` | Póster científico: rascunhos das secções (Metodologia, Mecanismos) |
+| `docs/GUIA-E2-E3.md` | Guia de estudo da FEC e da supressão de NACK |
 
 ## Como correr
 
-Só é preciso **Docker** (Docker Desktop em macOS/Windows; em Windows correr os scripts no WSL ou Git Bash).
+Só é preciso **Docker** (Docker Desktop em macOS/Windows; em Windows correr os scripts no Git Bash ou no WSL).
 
 ```bash
 docker compose build                           # ~2 min na primeira vez
 scripts/mininet.sh teste --perda-mau 10        # uma experiência no Mininet
-REP=3 scripts/campanha.sh mn-fec               # ou: mn-perdas | mn-supressao | mn-atraso | mn-cc | mn-todas
+REP=5 scripts/campanha.sh mn-fec               # ou: mn-perdas | mn-supressao | mn-backoff | mn-atraso | mn-cc | mn-todas
 scripts/experiencia.sh teste2 --perda 10       # uma experiência na rede única (Docker)
 REP=3 scripts/campanha.sh perdas               # ou: fec | supressao | cc | todas
 ```
 
 `scripts/experiencia.sh` sem argumentos e `scripts/mininet.sh x --help` mostram as opções.
+
+**Windows.** As perdas, o atraso e a largura de banda são emulados com `tc` (`htb` e `netem`), que
+têm de existir no núcleo Linux usado pelo Docker. O núcleo 5.15 do WSL2 não os tem: nesse caso o
+`scripts/mininet.sh` pára com uma mensagem de erro, em vez de correr sem perdas. Testado em macOS
+(Apple Silicon); em Windows os scripts arrancam, mas o cenário B precisa de um núcleo com `netem`.
 
 ### Ver o tráfego no Wireshark
 
@@ -118,29 +125,49 @@ com 30 %; o ramo bom termina cerca de 0,15 s depois disso.
 
 O atraso só penaliza o ramo que o tem: o custo em pacotes mantém-se e o ramo bom não é afectado.
 
-As duas campanhas seguintes têm só uma execução por ponto; falta repetir.
+**FEC proactivo** (`mn-fec`, 10 % de perdas no ramo mau, 2+2 receptores, 5 repetições por ponto)
 
-**FEC proactivo** (`mn-fec`, 10 % de perdas no ramo mau, 2+2 receptores) — [gráfico](resultados/mn-fec.png)
+![mn-fec](resultados/mn-fec.png)
 
-| Paridade proactiva por bloco | Tempo do ramo mau (s) | Pacotes DATA / mínimo | NACK (total) |
-|---|---|---|---|
-| 0 | 10,7 | 1,10 | 6 |
-| 4 | 10,2 | 1,11 | 5 |
-| 8 | 14,9 | 1,14 | 8 |
-| 12 | 9,9 | 1,19 | 0 |
-| 16 | 10,4 | 1,25 | 0 |
+| Paridade proactiva por bloco | Tempo ramo bom (s) | Tempo ramo mau (s) | Pacotes DATA / mínimo | NACK (total) |
+|---|---|---|---|---|
+| 0 | 8,9 | 13,4 | 1,11 | 7,6 |
+| 4 | 9,1 | 12,2 | 1,12 | 6,8 |
+| 8 | 9,3 | 11,3 | 1,14 | 5,6 |
+| 12 | 9,8 | 9,9 | 1,19 | 1,0 |
+| 16 | 10,3 | 10,4 | 1,25 | 0 |
 
-**Supressão de NACK** (`mn-supressao`, 5 % de perdas na ligação partilhada pelo ramo mau) — [gráfico](resultados/mn-supressao.png)
+Mais paridade à partida dá menos NACK e um ramo mau mais rápido, mas todos pagam os pacotes a mais.
+
+**Supressão de NACK** (`mn-supressao`, 5 % de perdas na ligação partilhada pelo ramo mau, 5 repetições por ponto)
+
+![mn-supressao](resultados/mn-supressao.png)
 
 | Receptores no ramo mau | 1 | 2 | 4 | 6 | 8 |
 |---|---|---|---|---|---|
-| NACK enviados (total) | 5 | 6 | 7 | 7 | 8 |
+| NACK enviados | 5,8 | 6,0 | 6,2 | 7,4 | 7,0 |
+| NACK suprimidos | 0 | 5,6 | 18,6 | 33,4 | 47,4 |
 
-Os receptores do ramo bom nunca enviaram NACK e terminaram sempre em cerca de 8,6 s.
+**Factor de backoff** (`mn-backoff`, 8+8 receptores, 5 % de perdas, 5 repetições por ponto)
+
+![mn-backoff](resultados/mn-backoff.png)
+
+| Factor de backoff | 0 | 1 | 2 | 4 | 8 |
+|---|---|---|---|---|---|
+| NACK enviados | 187,2 | 14,4 | 10,2 | 6,4 | 4,4 |
+| Tempo ramo mau (s) | 9,5 | 9,8 | 10,2 | 11,1 | 14,6 |
+
+Sem backoff não há supressão: todos os receptores pedem ao mesmo tempo
+([figura feita a partir das capturas](resultados/supressao-captura.png)).
+Análise completa em [`poster/mecanismos-fec-nack.md`](poster/mecanismos-fec-nack.md).
 
 ## Limitações conhecidas
 
 - Nos dois cenários o multicast é inundado ao nível 2 (bridges); não há routers nem encaminhamento multicast (IGMP *snooping*, PIM).
 - O Mininet corre dentro de um contentor privilegiado, com *Linux bridges* em vez de Open vSwitch.
+- As perdas e o atraso de uma ligação aplicam-se nos dois sentidos: os NACK também se perdem.
+- As perdas são independentes por pacote; não se testaram perdas em rajada.
+- Com 10 ms ou 50 ms de atraso o resultado é igual, porque o GRTT anunciado pelo emissor
+  (0,17–0,23 s) é maior do que o RTT real e é ele que fixa o backoff dos NACK.
 - Com `--cc on`, os dados chegam em poucos segundos mas o emissor demora ~1,5 min a terminar a
   fase de *flush* (a taxa cai para ~8 kbit/s). Ainda por explicar.
