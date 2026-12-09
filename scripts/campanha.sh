@@ -7,14 +7,16 @@
 #   scripts/campanha.sh perdas | fec | supressao | cc | todas
 #
 #   REP=5 scripts/campanha.sh mn-fec     -> 5 repetições por ponto (média e mín–máx no gráfico)
+#   INI=4 REP=5 scripts/campanha.sh mn-perdas  -> só as repetições 4 e 5 (mantém as que já existem)
 set -euo pipefail
 cd "$(dirname "$0")/.."
 # Git Bash (Windows): não converter os caminhos dos contentores; RAIZ fica no formato C:/...
 export MSYS_NO_PATHCONV=1
 RAIZ=$(pwd -W 2>/dev/null || pwd)
 REP=${REP:-1}
-E() { local nome=$1; shift; for r in $(seq "$REP"); do scripts/experiencia.sh "$nome-r$r" "$@"; done; }
-M() { local nome=$1; shift; for r in $(seq "$REP"); do scripts/mininet.sh "$nome-r$r" "$@"; done; }
+INI=${INI:-1}
+E() { local nome=$1; shift; for r in $(seq "$INI" "$REP"); do scripts/experiencia.sh "$nome-r$r" "$@"; done; }
+M() { local nome=$1; shift; for r in $(seq "$INI" "$REP"); do scripts/mininet.sh "$nome-r$r" "$@"; done; }
 G() { docker run --rm -v "$RAIZ/resultados:/lab" -v "$RAIZ/scripts:/scripts:ro" norm-lab:latest \
         python3 /scripts/graficos.py "$@"; }
 
@@ -68,5 +70,5 @@ case "${1:-}" in
   mn-todas) mn_perdas; mn_fec; mn_supressao; mn_backoff; mn_atraso; mn_cc;;
   perdas|fec|supressao|cc) "$1";;
   todas) perdas; fec; supressao; cc;;
-  *) sed -n '2,9p' "$0"; exit 1;;
+  *) sed -n '2,10p' "$0"; exit 1;;
 esac
