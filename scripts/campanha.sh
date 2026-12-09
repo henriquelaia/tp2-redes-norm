@@ -2,7 +2,7 @@
 # Corre uma série de experiências que varia UM parâmetro e gera os gráficos.
 #
 # Cenário principal (Mininet, topologia com ramo bom e ramo mau):
-#   scripts/campanha.sh mn-perdas | mn-fec | mn-supressao | mn-atraso | mn-cc | mn-todas
+#   scripts/campanha.sh mn-perdas | mn-fec | mn-supressao | mn-backoff | mn-atraso | mn-cc | mn-todas
 # Cenário de controlo (rede única em Docker):
 #   scripts/campanha.sh perdas | fec | supressao | cc | todas
 #
@@ -27,6 +27,10 @@ mn_fec() {        # FEC proactivo com 10 % de perdas no ramo mau
 mn_supressao() {  # Mais receptores atrás da mesma ligação com perdas -> mais NACK?
   for n in 1 2 4 6 8; do M mn-supressao-$n --perda-mau 5 --por-ramo $n; done
   G mn-supressao por_ramo "Receptores em cada ramo"
+}
+mn_backoff() {    # Supressão de NACK: efeito do factor de backoff, com 8 receptores atrás da ligação com perdas
+  for k in 0 1 2 4 8; do M mn-backoff-$k --perda-mau 5 --por-ramo 8 --backoff $k; done
+  G mn-backoff backoff "Factor de backoff dos NACK (k)"
 }
 mn_atraso() {     # Receptores heterogéneos: o atraso do ramo mau prejudica o ramo bom?
   for d in 10 50 100 200; do M mn-atraso-$d --perda-mau 10 --atraso-mau ${d}ms; done
@@ -57,8 +61,8 @@ cc() {         # Controlo de congestionamento: a taxa adapta-se ao gargalo?
 }
 
 case "${1:-}" in
-  mn-perdas|mn-fec|mn-supressao|mn-atraso|mn-cc) "${1//-/_}";;
-  mn-todas) mn_perdas; mn_fec; mn_supressao; mn_atraso; mn_cc;;
+  mn-perdas|mn-fec|mn-supressao|mn-backoff|mn-atraso|mn-cc) "${1//-/_}";;
+  mn-todas) mn_perdas; mn_fec; mn_supressao; mn_backoff; mn_atraso; mn_cc;;
   perdas|fec|supressao|cc) "$1";;
   todas) perdas; fec; supressao; cc;;
   *) sed -n '2,9p' "$0"; exit 1;;

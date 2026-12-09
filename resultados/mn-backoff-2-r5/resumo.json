@@ -1,0 +1,175 @@
+{
+  "parametros": {
+    "nome": "mn-backoff-2-r5",
+    "ambiente": "mininet",
+    "receptores": "16",
+    "ramos": "bom,bom,bom,bom,bom,bom,bom,bom,mau,mau,mau,mau,mau,mau,mau,mau",
+    "sha256": "4300b6d7d149a4ad32ec08bccafee5912b2cc99d8af396a94ea463d5a1fdae40",
+    "por_ramo": "8",
+    "perda_bom": "0",
+    "perda_mau": "5.0",
+    "atraso_bom": "5ms",
+    "atraso_mau": "50ms",
+    "largura": "10",
+    "tamanho": "2000000",
+    "taxa": "2000000",
+    "cc": "off",
+    "bloco": "64",
+    "paridade": "32",
+    "auto": "0",
+    "backoff": "2.0"
+  },
+  "segmentos_do_ficheiro": 1954,
+  "data_enviados": 2059,
+  "data_originais": 1954,
+  "data_retransmitidos": 0,
+  "data_paridade": 105,
+  "sobrecarga": 1.0537,
+  "nacks_enviados_total": 10,
+  "nacks_suprimidos_total": 70,
+  "nacks_recebidos_emissor": 10,
+  "duracao_media_s": 9.418,
+  "duracao_max_s": 10.211,
+  "receptores_integros": 16,
+  "receptores": 16,
+  "mensagens_enviadas_emissor": {
+    "CMD(CC)": 6,
+    "INFO": 2,
+    "DATA": 2059,
+    "CMD(FLUSH)": 22
+  },
+  "mensagens_recebidas_emissor": {
+    "NACK": 10,
+    "ACK(CC)": 4
+  },
+  "por_receptor": [
+    {
+      "nome": "rx1",
+      "nacks": 0,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.626,
+      "integro": true,
+      "descartados": 0
+    },
+    {
+      "nome": "rx2",
+      "nacks": 0,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.626,
+      "integro": true,
+      "descartados": 0
+    },
+    {
+      "nome": "rx3",
+      "nacks": 0,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.626,
+      "integro": true,
+      "descartados": 0
+    },
+    {
+      "nome": "rx4",
+      "nacks": 0,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.626,
+      "integro": true,
+      "descartados": 0
+    },
+    {
+      "nome": "rx5",
+      "nacks": 0,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.626,
+      "integro": true,
+      "descartados": 0
+    },
+    {
+      "nome": "rx6",
+      "nacks": 0,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.626,
+      "integro": true,
+      "descartados": 0
+    },
+    {
+      "nome": "rx7",
+      "nacks": 0,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.626,
+      "integro": true,
+      "descartados": 0
+    },
+    {
+      "nome": "rx8",
+      "nacks": 0,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.626,
+      "integro": true,
+      "descartados": 0
+    },
+    {
+      "nome": "rx9",
+      "nacks": 1,
+      "nacks_suprimidos": 9,
+      "duracao_s": 10.211,
+      "integro": true,
+      "descartados": 0
+    },
+    {
+      "nome": "rx10",
+      "nacks": 0,
+      "nacks_suprimidos": 10,
+      "duracao_s": 10.211,
+      "integro": true,
+      "descartados": 0
+    },
+    {
+      "nome": "rx11",
+      "nacks": 2,
+      "nacks_suprimidos": 8,
+      "duracao_s": 10.211,
+      "integro": true,
+      "descartados": 0
+    },
+    {
+      "nome": "rx12",
+      "nacks": 2,
+      "nacks_suprimidos": 8,
+      "duracao_s": 10.21,
+      "integro": true,
+      "descartados": 0
+    },
+    {
+      "nome": "rx13",
+      "nacks": 0,
+      "nacks_suprimidos": 10,
+      "duracao_s": 10.21,
+      "integro": true,
+      "descartados": 0
+    },
+    {
+      "nome": "rx14",
+      "nacks": 0,
+      "nacks_suprimidos": 10,
+      "duracao_s": 10.211,
+      "integro": true,
+      "descartados": 0
+    },
+    {
+      "nome": "rx15",
+      "nacks": 3,
+      "nacks_suprimidos": 7,
+      "duracao_s": 10.21,
+      "integro": true,
+      "descartados": 0
+    },
+    {
+      "nome": "rx16",
+      "nacks": 2,
+      "nacks_suprimidos": 8,
+      "duracao_s": 10.21,
+      "integro": true,
+      "descartados": 0
+    }
+  ]
+}

@@ -4,7 +4,7 @@
     "ambiente": "mininet",
     "receptores": "16",
     "ramos": "bom,bom,bom,bom,bom,bom,bom,bom,mau,mau,mau,mau,mau,mau,mau,mau",
-    "sha256": "d4c1c1dffb3f3050ac90890b543e7f17e4b3274ed260ff7b0c932b706c976a66",
+    "sha256": "09e6f34015be5412ef9dc5c5c680bfbde54ebf60b1039ceb7898d7d1e1e048bb",
     "por_ramo": "8",
     "perda_bom": "0",
     "perda_mau": "5.0",
@@ -20,137 +20,154 @@
     "backoff": "4"
   },
   "segmentos_do_ficheiro": 1954,
-  "data_enviados": 2048,
+  "data_enviados": 2057,
   "data_originais": 1954,
   "data_retransmitidos": 0,
-  "data_paridade": 94,
-  "sobrecarga": 1.0481,
-  "nacks_enviados_total": 8,
-  "nacks_recebidos_emissor": 7,
-  "duracao_media_s": 10.787,
-  "duracao_max_s": 13.005,
+  "data_paridade": 103,
+  "sobrecarga": 1.0527,
+  "nacks_enviados_total": 7,
+  "nacks_suprimidos_total": 49,
+  "nacks_recebidos_emissor": 6,
+  "duracao_media_s": 10.223,
+  "duracao_max_s": 11.895,
   "receptores_integros": 16,
   "receptores": 16,
   "mensagens_enviadas_emissor": {
     "CMD(CC)": 6,
     "INFO": 1,
-    "DATA": 2048,
-    "CMD(FLUSH)": 27
+    "DATA": 2057,
+    "CMD(FLUSH)": 24
   },
   "mensagens_recebidas_emissor": {
     "ACK(CC)": 5,
-    "NACK": 7
+    "NACK": 6
   },
   "por_receptor": [
     {
       "nome": "rx1",
       "nacks": 0,
-      "duracao_s": 8.57,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.55,
       "integro": true,
       "descartados": 0
     },
     {
       "nome": "rx2",
       "nacks": 0,
-      "duracao_s": 8.57,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.55,
       "integro": true,
       "descartados": 0
     },
     {
       "nome": "rx3",
       "nacks": 0,
-      "duracao_s": 8.57,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.55,
       "integro": true,
       "descartados": 0
     },
     {
       "nome": "rx4",
       "nacks": 0,
-      "duracao_s": 8.57,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.55,
       "integro": true,
       "descartados": 0
     },
     {
       "nome": "rx5",
       "nacks": 0,
-      "duracao_s": 8.57,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.55,
       "integro": true,
       "descartados": 0
     },
     {
       "nome": "rx6",
       "nacks": 0,
-      "duracao_s": 8.57,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.55,
       "integro": true,
       "descartados": 0
     },
     {
       "nome": "rx7",
       "nacks": 0,
-      "duracao_s": 8.57,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.55,
       "integro": true,
       "descartados": 0
     },
     {
       "nome": "rx8",
       "nacks": 0,
-      "duracao_s": 8.57,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.55,
       "integro": true,
       "descartados": 0
     },
     {
       "nome": "rx9",
-      "nacks": 0,
-      "duracao_s": 13.005,
+      "nacks": 2,
+      "nacks_suprimidos": 5,
+      "duracao_s": 11.895,
       "integro": true,
       "descartados": 0
     },
     {
       "nome": "rx10",
-      "nacks": 1,
-      "duracao_s": 13.005,
+      "nacks": 0,
+      "nacks_suprimidos": 7,
+      "duracao_s": 11.895,
       "integro": true,
       "descartados": 0
     },
     {
       "nome": "rx11",
       "nacks": 0,
-      "duracao_s": 13.005,
+      "nacks_suprimidos": 7,
+      "duracao_s": 11.895,
       "integro": true,
       "descartados": 0
     },
     {
       "nome": "rx12",
-      "nacks": 2,
-      "duracao_s": 13.005,
+      "nacks": 1,
+      "nacks_suprimidos": 6,
+      "duracao_s": 11.895,
       "integro": true,
       "descartados": 0
     },
     {
       "nome": "rx13",
       "nacks": 1,
-      "duracao_s": 13.005,
+      "nacks_suprimidos": 6,
+      "duracao_s": 11.895,
       "integro": true,
       "descartados": 0
     },
     {
       "nome": "rx14",
       "nacks": 1,
-      "duracao_s": 13.005,
+      "nacks_suprimidos": 6,
+      "duracao_s": 11.895,
       "integro": true,
       "descartados": 0
     },
     {
       "nome": "rx15",
       "nacks": 1,
-      "duracao_s": 13.005,
+      "nacks_suprimidos": 6,
+      "duracao_s": 11.895,
       "integro": true,
       "descartados": 0
     },
     {
       "nome": "rx16",
-      "nacks": 2,
-      "duracao_s": 13.005,
+      "nacks": 1,
+      "nacks_suprimidos": 6,
+      "duracao_s": 11.895,
       "integro": true,
       "descartados": 0
     }
