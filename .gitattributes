@@ -1,0 +1,8 @@
+# Scripts e código correm em Linux (contentores): fim de linha LF também em Windows
+*.sh text eol=lf
+*.py text eol=lf
+Dockerfile text eol=lf
+*.yml text eol=lf
+*.pcap binary
+*.png binary
+*.pdf binary

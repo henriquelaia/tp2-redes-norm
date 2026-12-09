@@ -9,10 +9,13 @@
 #   REP=5 scripts/campanha.sh mn-fec     -> 5 repetições por ponto (média e mín–máx no gráfico)
 set -euo pipefail
 cd "$(dirname "$0")/.."
+# Git Bash (Windows): não converter os caminhos dos contentores; RAIZ fica no formato C:/...
+export MSYS_NO_PATHCONV=1
+RAIZ=$(pwd -W 2>/dev/null || pwd)
 REP=${REP:-1}
 E() { local nome=$1; shift; for r in $(seq "$REP"); do scripts/experiencia.sh "$nome-r$r" "$@"; done; }
 M() { local nome=$1; shift; for r in $(seq "$REP"); do scripts/mininet.sh "$nome-r$r" "$@"; done; }
-G() { docker run --rm -v "$PWD/resultados:/lab" -v "$PWD/scripts:/scripts:ro" norm-lab:latest \
+G() { docker run --rm -v "$RAIZ/resultados:/lab" -v "$RAIZ/scripts:/scripts:ro" norm-lab:latest \
         python3 /scripts/graficos.py "$@"; }
 
 # ---- Mininet ----------------------------------------------------------------

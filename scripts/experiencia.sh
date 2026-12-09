@@ -5,6 +5,9 @@
 # Exemplo:  scripts/experiencia.sh perda10 --receptores 3 --perda 10
 set -euo pipefail
 cd "$(dirname "$0")/.."
+# Git Bash (Windows): não converter os caminhos dos contentores; RAIZ fica no formato C:/...
+export MSYS_NO_PATHCONV=1
+RAIZ=$(pwd -W 2>/dev/null || pwd)
 
 uso() { cat <<'U'
 uso: scripts/experiencia.sh <nome> [opções]

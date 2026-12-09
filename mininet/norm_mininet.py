@@ -38,6 +38,14 @@ LAB = f"/lab/{a.nome}"
 shutil.rmtree(LAB, ignore_errors=True); os.makedirs(LAB)
 setLogLevel("warning")
 
+# Sem os módulos htb/netem no núcleo (caso do WSL2 antigo no Docker Desktop para Windows) as
+# ligações ficariam sem perdas nem atraso e a experiência daria resultados errados sem avisar.
+for qdisc in ("htb default 1", "netem delay 1ms"):
+    if subprocess.run(f"tc qdisc add dev lo root {qdisc} && tc qdisc del dev lo root", shell=True,
+                      capture_output=True).returncode:
+        sys.exit(f"ERRO: o núcleo desta máquina não suporta 'tc {qdisc.split()[0]}', por isso não é "
+                 "possível emular perdas, atraso ou largura de banda. Ver o README (Windows).")
+
 net = Mininet(switch=LinuxBridge, controller=None, link=TCLink, autoSetMacs=True)
 s1, s2, s3 = (net.addSwitch(n) for n in ("s1", "s2", "s3"))
 emissor = net.addHost("emissor")
