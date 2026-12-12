@@ -33,9 +33,9 @@
   {\legenda\color{cinza}#3\par}\vspace{3mm}}
 \newcommand{\destaque}[1]{\textbf{\color{ubi}#1}}
 % parte ainda por fazer: caixa tracejada com o que falta
-\newcommand{\porfazer}[2]{\par\vspace{4mm}\noindent\begin{tikzpicture}
+\newcommand{\porfazer}[3][Daniel]{\par\vspace{4mm}\noindent\begin{tikzpicture}
   \node[draw=cinza,dashed,line width=1.2pt,inner sep=6mm,text width=\dimexpr\linewidth-12mm-2.4pt\relax,
-        minimum height=#1,align=left,text=cinza]{\textbf{Por fazer (Daniel).} #2};
+        minimum height=#2,align=left,text=cinza]{\textbf{Por fazer (#1).} #3};
 \end{tikzpicture}\par}
 
 \setlist{leftmargin=1.1em,itemsep=4mm,topsep=3mm,parsep=0pt,label={\color{ubi}\textbullet}}
@@ -87,35 +87,9 @@ perguntas do trabalho (Q1–Q4).}
 \hspace{\inter}%
 \begin{minipage}[t]{\trescol}
 \seccao{2}{Arquitetura e mecanismos}
-O emissor parte cada objeto (ficheiro, bloco de memória ou fluxo) em \textbf{blocos} de $k$
-segmentos e calcula até $n-k$ segmentos de paridade por bloco. Recebendo \emph{quaisquer} $k$
-dos $n$, o bloco recupera-se.
-
-\par\vspace{6mm}
-\begin{tikzpicture}[x=10.4mm,y=10mm,
-    seg/.style={draw=white,line width=1.2pt,minimum width=10.4mm,minimum height=13mm,inner sep=0}]
-  \foreach \i in {0,...,9} \node[seg,fill=azul] at (\i,0) {};
-  \node at (10.6,0) {\large$\cdots$};
-  \foreach \i in {12,...,15} \node[seg,fill=laranja] at (\i,0) {};
-  \node at (16.6,0) {\large$\cdots$};
-  \draw[ubi,line width=1.5pt] (-0.5,-1.2) -- (11.3,-1.2) node[midway,below=1mm,text=tinta]
-     {\pequeno $k=64$ segmentos do ficheiro (1024\,B)};
-  \draw[laranja,line width=1.5pt] (11.5,1.2) -- (17.2,1.2) node[midway,above=1mm,text=tinta]
-     {\pequeno até 32 de paridade};
-\end{tikzpicture}
-
-\sub{Um ciclo de reparação}
-\begin{enumerate}[label={\color{ubi}\textbf{\arabic*}},leftmargin=1.3em]
-  \item No fim de um bloco ou ao receber \texttt{CMD(FLUSH)}, o receptor vê o que lhe falta.
-  \item Espera um tempo aleatório (exponencial truncada) até $K\cdot\mathrm{GRTT}$, com $K=4$;
-        se ouvir um NACK que cubra a falta, não envia o seu.
-  \item O emissor junta os NACK durante $(K+1)\cdot\mathrm{GRTT}$ e responde com paridade
-        ainda não enviada. Só reenvia originais se a paridade não chegar ou faltar um bloco inteiro.
-  \item No fim dos dados repete \texttt{CMD(FLUSH)} a cada $2\cdot\mathrm{GRTT}$, 20 vezes,
-        para revelar perdas na cauda.
-\end{enumerate}
-O \textbf{GRTT} (maior RTT do grupo) mede-se com \texttt{CMD(CC)}/\texttt{ACK(CC)} e vai em todas
-as mensagens do emissor, com o $K$ e o tamanho do grupo: o receptor não precisa de configuração.
+\porfazer[Alexandre]{220mm}{Como o NORM organiza os dados (objetos, blocos de $k$ segmentos,
+paridade Reed–Solomon) e um ciclo de reparação: NACK, espera aleatória até $K\cdot$GRTT,
+supressão, resposta do emissor e \texttt{CMD(FLUSH)}.}
 
 \sub{Mensagens}
 \porfazer{70mm}{Tabela dos tipos de mensagem (INFO, DATA, CMD, NACK, ACK): quem envia e para quê,
@@ -178,44 +152,15 @@ crescem com a perda (1,11× com 10\,\%, 1,47× com 30\,\%). O ramo bom só atras
 \figura{mn-perdas.png}{Fig.~1. Ramo mau com perda $p$; média de 5 execuções, barra = mínimo–máximo.
 Sem supressão = NACK enviados + suprimidos.}
 
-\sub{E2 — Paridade contra reenvio de originais (Q2)}
-Para cada bloco contámos os originais perdidos por receptor. Reenviar originais em multicast
-custa a \emph{união} das perdas; com paridade basta o \emph{máximo}. Com perdas independentes a
-paridade poupa \destaque{quase metade}; com perdas partilhadas as duas coincidem.
-\figura{fec-vs-retx.png}{Fig.~2. Mínimo teórico de cada estratégia, calculado das perdas
-registadas, e paridade que o emissor enviou de facto.}
-{\pequeno
-\begin{tabular}{@{}l r r r r@{}}
-\toprule
-Paridade proativa por bloco        & 0     & 8     & 12    & 16\\
-\midrule
-Tempo no ramo mau (s)              & 13,4  & 11,3  & 9,9   & 10,4\\
-NACK enviados                      & 7,6   & 5,6   & 1,0   & 0\\
-DATA enviados / mínimo             & 1,11  & 1,14  & 1,19  & 1,25\\
-\bottomrule
-\end{tabular}\par}
-\vspace{2mm}{\legenda\color{cinza}Tab.~1. Paridade enviada sem esperar por NACK (\texttt{auto}), 10\,\% de perda. Menos espera, mais tráfego para todos.\par}
+\sub{E2 — FEC: paridade proativa (Q2)}
+\porfazer[Alexandre]{240mm}{Resultados da campanha \texttt{mn-fec}: figura e tabela com o tempo,
+os NACK e o tráfego para cada valor de paridade proativa (\texttt{auto}), e o que se conclui.}
 \end{minipage}%
 \hspace{\inter}%
 \begin{minipage}[t]{\duascol}
 \sub{E3 — Supressão de NACK (Q3)}
-De 1 para 8 receptores atrás da mesma ligação, os NACK enviados ficam entre
-\destaque{5,8 e 7,4}; os suprimidos sobem de 0 para 47. Sem a espera aleatória ($K=0$),
-os 8 pedem ao mesmo tempo: 187 NACK.
-\figura{supressao-captura-v2.png}{Fig.~3. NACK capturados num receptor do ramo mau
-(8 receptores, 5\,\% de perda). Esquerda: $K=4$; direita: $K=0$.}
-
-
-{\pequeno
-\begin{tabular}{@{}l r r r r r@{}}
-\toprule
-Factor de espera $K$                & 0     & 1     & 2     & 4     & 8\\
-\midrule
-NACK enviados                      & 187   & 14,4  & 10,2  & 6,4   & 4,4\\
-Tempo no ramo mau (s)              & 9,5   & 9,8   & 10,2  & 11,1  & 14,6\\
-\bottomrule
-\end{tabular}\par}
-\vspace{2mm}{\legenda\color{cinza}Tab.~2. A supressão custa tempo: cada pedido espera até $K\cdot$GRTT.\par}
+\porfazer[Alexandre]{220mm}{Resultados das campanhas \texttt{mn-supressao} e \texttt{mn-backoff}:
+NACK enviados e suprimidos com 1 a 8 receptores, efeito do factor $K$, e a figura da captura.}
 
 \sub{E4 — Controlo de congestionamento (Q4)}
 \porfazer{150mm}{Correr \texttt{scripts/campanha.sh mn-cc}, fazer a figura da taxa de envio e
