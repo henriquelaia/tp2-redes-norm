@@ -2,6 +2,7 @@
 % Compilar: poster/latex/construir.sh  (copia as figuras de resultados/poster/ e corre o tectonic)
 \documentclass{article}
 \usepackage[paperwidth=841mm,paperheight=1189mm,margin=0mm]{geometry}
+\usepackage[portuguese]{babel}
 \usepackage{libertinus}
 \usepackage{graphicx,xcolor,tikz,array,booktabs,enumitem,ragged2e}
 \usetikzlibrary{positioning,arrows.meta,calc}
@@ -99,7 +100,7 @@ confirmada numa captura no Wireshark (E5).}
 \begin{minipage}[t]{\trescol}
 \seccao{3}{Metodologia}
 Implementação de referência do NRL (\texttt{norm}, \emph{commit} \texttt{ddad2f1}), sem mudar o
-protocolo. Nosso: o cenário, a automação, as métricas e a análise.
+protocolo. Da nossa autoria: o cenário, a automação, as métricas e a análise.
 
 \par\vspace{6mm}
 \begin{tikzpicture}[x=10mm,y=8mm,
@@ -123,7 +124,7 @@ protocolo. Nosso: o cenário, a automação, as métricas e a análise.
 \toprule
 Rede       & Mininet em Docker; 10\,Mbit/s (\texttt{tc htb}), atraso e perda com \texttt{netem}\\
 Perdas     & na ligação s1–s3: \textbf{as mesmas} para todo o ramo mau\\
-Controlo   & Docker, 3 receptores com perdas \textbf{independentes} (\texttt{iptables})\\
+Controlo   & Docker, 3 recetores com perdas \textbf{independentes} (\texttt{iptables})\\
 Ficheiro   & 2\,MB = 1954 segmentos; emissor a 2\,Mbit/s (NORM-CC só no E4)\\
 FEC        & Reed–Solomon, 64 + até 32 por bloco\\
 Repetições & 5 por ponto (E6: 10; controlo: 3)\\
@@ -132,7 +133,7 @@ Repetições & 5 por ponto (E6: 10; controlo: 3)\\
 
 \sub{O que se mede}
 \begin{itemize}
-  \item \textbf{Integridade}: SHA-256 em cada receptor.
+  \item \textbf{Integridade}: SHA-256 em cada recetor.
   \item \textbf{Tempo}: do 1.º DATA ao ficheiro completo.
   \item \textbf{Custo}: DATA enviados ÷ 1954; NACK (\emph{trace} do \texttt{norm}).
   \item \textbf{Mensagens}: \texttt{tcpdump} no ramo mau, lido no Wireshark.
@@ -152,11 +153,11 @@ crescem com a perda (1,11× com 10\,\%, 1,47× com 30\,\%). O ramo bom só atras
 \figura{mn-perdas.png}{Fig.~1. Ramo mau com perda $p$; média de 5 execuções, barra = mínimo–máximo.
 Sem supressão = NACK enviados + suprimidos.}
 
-\sub{E6 — Receptores com atrasos diferentes}
+\sub{E6 — Recetores com atrasos diferentes}
 Ramo mau com 10\,\% de perda e atraso de 10 a 200\,ms; média de 10 execuções. O ramo bom não
-sofre (8,6–8,9\,s). No ramo mau, até 100\,ms as diferenças ficam dentro do ruído: o GRTT
-anunciado (0,17–0,23\,s) é maior do que o RTT real e é ele que fixa a espera dos NACK. Só com
-\destaque{200\,ms} o ramo mau fica claramente mais lento.
+sofre (8,6–8,9\,s). Os NACK esperam até $K\cdot$GRTT, e o GRTT é o que o emissor anuncia, não o
+RTT real: com 10 e 50\,ms fica em 0,17–0,23\,s, acima do RTT, e o tempo quase não muda. Com
+200\,ms o GRTT sobe para cerca de 0,42\,s e o ramo mau fica \destaque{cerca de 6\,s mais lento}.
 \par\vspace{3mm}
 {\pequeno
 \begin{tabular}{@{}l r r r r@{}}
@@ -178,7 +179,7 @@ os NACK e o tráfego para cada valor de paridade proativa (\texttt{auto}), e o q
 \begin{minipage}[t]{\duascol}
 \sub{E3 — Supressão de NACK (Q3)}
 \porfazer[Alexandre]{220mm}{Resultados das campanhas \texttt{mn-supressao} e \texttt{mn-backoff}:
-NACK enviados e suprimidos com 1 a 8 receptores, efeito do factor $K$, e a figura da captura.}
+NACK enviados e suprimidos com 1 a 8 recetores, efeito do fator $K$, e a figura da captura.}
 
 \sub{E4 — Controlo de congestionamento (Q4)}
 \porfazer{150mm}{Correr \texttt{scripts/campanha.sh mn-cc}, fazer a figura da taxa de envio e
@@ -197,7 +198,7 @@ explicar o resultado, incluindo a fase de \emph{flush} no fim da transferência.
 \seccao{6}{Limitações}
 \begin{itemize}
   \item Multicast inundado na camada 2: sem routers nem IGMP/PIM.
-  \item Perdas aleatórias, sem rajadas; até 16 receptores; um emissor.
+  \item Perdas aleatórias, sem rajadas; até 16 recetores; um emissor.
   \item Tempos absolutos dependem da máquina (tudo num portátil).
 \end{itemize}
 \end{minipage}%

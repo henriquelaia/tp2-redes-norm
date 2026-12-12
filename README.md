@@ -191,6 +191,7 @@ receptores perdem os mesmos pacotes e as duas estratégias custam o mesmo.
 - O Mininet corre dentro de um contentor privilegiado, com *Linux bridges* em vez de Open vSwitch.
 - As perdas e o atraso de uma ligação aplicam-se nos dois sentidos: os NACK também se perdem.
 - As perdas são independentes por pacote; não se testaram perdas em rajada.
-- Entre 10 e 100 ms de atraso as diferenças ficam dentro da variação entre repetições
-  (11,0–17,6 s no ramo mau, 10 repetições), porque o GRTT anunciado pelo emissor (0,17–0,23 s) é maior do que
-  o RTT real e é ele que fixa o backoff dos NACK. Só com 200 ms o ramo mau fica claramente mais lento.
+- Com 10 e 50 ms de atraso o GRTT anunciado pelo emissor fica em 0,17–0,23 s, acima do RTT real, e é
+  ele que fixa a espera dos NACK (até K·GRTT): o tempo no ramo mau quase não muda (13,0 e 13,2 s,
+  10 repetições; 11,0–17,6 s entre repetições). Com 100 ms o GRTT sobe pouco (≈0,23 s) e com 200 ms
+  passa a ≈0,42 s: só aí o ramo mau fica claramente mais lento (19,5 s).
