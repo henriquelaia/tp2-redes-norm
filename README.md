@@ -7,13 +7,30 @@ Grupo: Henrique Laia, Alexandre Santos, Daniel Basílio.
 - **Apresentação:** 16 de dezembro de 2026
 - Enunciado: [`docs/Enunciado_TP2.pdf`](docs/Enunciado_TP2.pdf) · Plano e divisão de tarefas: [`docs/PLANO.md`](docs/PLANO.md)
 
-## Estado
+## Estado (12 dez 2026)
 
-Laboratório a funcionar. Feitas com 5 repetições no Mininet: fiabilidade com perdas, receptores
-em condições diferentes, FEC, supressão de NACK e factor de backoff. Feita a
-comparação entre FEC e reenvio de originais. Por fazer: E4 (controlo de congestionamento) e E5
-(mensagens no Wireshark). Póster A0 em LaTeX em [`poster/latex/`](poster/latex/).
-Detalhe e divisão de tarefas em [`docs/PLANO.md`](docs/PLANO.md).
+O laboratório funciona e o póster A0 está montado em LaTeX em [`poster/latex/`](poster/latex/).
+Cada um escreve agora as suas secções no póster; as que faltam estão marcadas com caixas
+«Por fazer» em `poster/latex/poster.tex`.
+
+| Quem | Feito | Por fazer |
+|---|---|---|
+| Henrique | Laboratório e scripts; E1 (5 repetições) e E6 (10 repetições) no Mininet; Metodologia, Limitações e grafismo do póster | — |
+| Alexandre | Campanhas E2 (`mn-fec`) e E3 (`mn-supressao`, `mn-backoff`) com 5 repetições; figuras da supressão | No póster: Arquitetura e mecanismos, resultados de E2 e de E3 |
+| Daniel | — | E4 (`mn-cc`) e E5 (mensagens no Wireshark); no póster: Introdução, Mensagens, E4, Conclusões e Referências |
+
+Detalhe e calendário em [`docs/PLANO.md`](docs/PLANO.md).
+
+### Como contribuir para o póster
+
+```bash
+git checkout main && git pull
+git checkout -b poster-<nome>          # um ramo por pessoa
+# escrever só nas próprias secções de poster/latex/poster.tex
+poster/latex/construir.sh              # compila; o póster tem de caber numa página A0
+```
+
+Depois abrir um *pull request* para o `main`. Não mexer no cabeçalho nem na grelha das colunas.
 
 ## O que está aqui
 
@@ -30,7 +47,7 @@ Detalhe e divisão de tarefas em [`docs/PLANO.md`](docs/PLANO.md).
 | `resultados/` | Evidências: por experiência, `tx.log`, `rxN.log`, `cap.pcap`, `resumo.json` |
 | `scripts/fec_vs_retx.py`, `figura_fec_retx.py` | Por bloco, quantos segmentos custaria reparar reenviando originais e com paridade |
 | `scripts/figuras_poster.sh` | Gera as figuras com letra maior para o póster, em `resultados/poster/` |
-| `poster/` | Póster científico: rascunhos das secções e o póster final em `poster/latex/` |
+| `poster/` | Póster: `poster/latex/poster.tex` (fonte) e `poster.pdf`; rascunhos em Markdown de Mecanismos e Metodologia |
 | `docs/GUIA-E2-E3.md` | Guia de estudo da FEC e da supressão de NACK |
 
 ## Como correr
