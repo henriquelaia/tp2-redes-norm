@@ -55,11 +55,10 @@
   % marca do Departamento de Informática: assinatura oficial da Faculdade de Engenharia
   % (manual de identidade da UBI) com o nome do departamento por baixo, como no site do DI
   \node[anchor=east,inner sep=0,text=white] at ([xshift=-\margem,yshift=-65mm]current page.north east)
-    {\begin{tabular}{@{}l@{}}
-       \includegraphics[height=50mm]{fe-ubi-branco.pdf}\\[3.5mm]
-       {\fontsize{25}{28}\selectfont\textbf{Departamento de}}\\
-       {\fontsize{25}{28}\selectfont\textbf{Informática}}
-     \end{tabular}};
+    {\begin{minipage}{74mm}
+       \includegraphics[height=58mm]{fe-ubi-branco.pdf}\par\vspace{5mm}
+       {\leftskip=3mm\fontsize{21.5}{24}\selectfont\textbf{Departamento de\\Informática}\par}
+     \end{minipage}};
   \node[anchor=west,inner sep=0,text width=\dimexpr 841mm-\margem-40mm-\margem-171mm\relax,align=left,text=white]
     at ([xshift=28mm,yshift=-4mm]logo.east) {%
     {\fontsize{84}{92}\selectfont\textbf{NORM: multicast fiável por NACK}\par}
