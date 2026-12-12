@@ -126,7 +126,7 @@ Perdas     & na ligação s1–s3: \textbf{as mesmas} para todo o ramo mau\\
 Controlo   & Docker, 3 receptores com perdas \textbf{independentes} (\texttt{iptables})\\
 Ficheiro   & 2\,MB = 1954 segmentos; emissor a 2\,Mbit/s (NORM-CC só no E4)\\
 FEC        & Reed–Solomon, 64 + até 32 por bloco\\
-Repetições & 5 por ponto (controlo: 3)\\
+Repetições & 5 por ponto (E6: 10; controlo: 3)\\
 \bottomrule
 \end{tabular}\par}
 
@@ -146,14 +146,32 @@ Repetições & 5 por ponto (controlo: 3)\\
 \hspace*{\margem}%
 \begin{minipage}[t]{\duascol}
 \sub{E1 — Fiabilidade e custo com perdas (Q1)}
-\destaque{1140 de 1140} receções íntegras em 187 execuções, até 30\,\% de perdas. Os pacotes a mais
+\destaque{120 de 120} receções íntegras em 30 execuções, até 30\,\% de perdas. Os pacotes a mais
 crescem com a perda (1,11× com 10\,\%, 1,47× com 30\,\%). O ramo bom só atrasa
 2,2\,s com 30\,\% no outro ramo: as reparações ocupam a taxa fixa do emissor.
 \figura{mn-perdas.png}{Fig.~1. Ramo mau com perda $p$; média de 5 execuções, barra = mínimo–máximo.
 Sem supressão = NACK enviados + suprimidos.}
 
+\sub{E6 — Receptores com atrasos diferentes}
+Ramo mau com 10\,\% de perda e atraso de 10 a 200\,ms; média de 10 execuções. O ramo bom não
+sofre (8,6–8,9\,s). No ramo mau, até 100\,ms as diferenças ficam dentro do ruído: o GRTT
+anunciado (0,17–0,23\,s) é maior do que o RTT real e é ele que fixa a espera dos NACK. Só com
+\destaque{200\,ms} o ramo mau fica claramente mais lento.
+\par\vspace{3mm}
+{\pequeno
+\begin{tabular}{@{}l r r r r@{}}
+\toprule
+Atraso no ramo mau (ms)            & 10    & 50    & 100   & 200\\
+\midrule
+Tempo no ramo bom (s)              & 8,9   & 8,9   & 8,9   & 8,6\\
+Tempo no ramo mau (s)              & 13,0  & 13,2  & 13,4  & 19,5\\
+NACK enviados                      & 7,6   & 7,4   & 6,8   & 5,1\\
+\bottomrule
+\end{tabular}\par}
+\vspace{2mm}{\legenda\color{cinza}Tab.~1. 160 de 160 receções íntegras (40 por atraso); sobrecarga 1,11–1,12× em todos os atrasos.\par}
+
 \sub{E2 — FEC: paridade proativa (Q2)}
-\porfazer[Alexandre]{240mm}{Resultados da campanha \texttt{mn-fec}: figura e tabela com o tempo,
+\porfazer[Alexandre]{130mm}{Resultados da campanha \texttt{mn-fec}: figura e tabela com o tempo,
 os NACK e o tráfego para cada valor de paridade proativa (\texttt{auto}), e o que se conclui.}
 \end{minipage}%
 \hspace{\inter}%
