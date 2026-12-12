@@ -14,13 +14,31 @@
 A confirmar com o docente: o NORM tem de estar registado em nosso nome na aula prática
 (dois grupos não podem ter o mesmo) e não pode ter sido o nosso tema no TP1.
 
-## Ponto de situação (9 dez 2026)
+## Ponto de situação (12 dez 2026)
 
-- **Henrique:** E1 e E6 feitas com 5 repetições (repetições 4 e 5 corridas a 12 dez num Mac M5); rascunho da Metodologia em `poster/metodologia.md`. Demonstração testada a 12 dez (4/4 íntegros).
-- **Alexandre:** E2 e E3 fechadas com 5 repetições, mais a campanha `mn-backoff`; secção Mecanismos em `poster/mecanismos-fec-nack.md`.
-- **Daniel:** por fazer a E4 (correr no Mininet e explicar o *flush* lento), a E5 (mensagens no Wireshark), a Introdução, as Mensagens, as Conclusões e as referências do póster (caixas «Por fazer» em `poster/latex/poster.tex`).
-- **Póster:** há rascunhos de três secções em `poster/`; falta montar o PDF.
-- **Máquinas:** corre em Macs com Apple Silicon. Em Windows com o núcleo 5.15 do WSL2 o cenário B não corre (falta `netem`).
+- **Henrique:** feito. E1 com 5 repetições e E6 com 10 (`mn-atraso`); laboratório e scripts; no
+  póster, Metodologia, Limitações, resultados de E1 e E6, e o grafismo (A0, LaTeX, marca da UBI e do DI).
+- **Alexandre:** campanhas E2 e E3 fechadas com 5 repetições, mais `mn-backoff`. Por fazer no
+  póster: Arquitetura e mecanismos, resultados de E2 e de E3. Corrigir em
+  `poster/mecanismos-fec-nack.md` a frase «nunca reenvia os originais» (RFC 5740, §5.4.2: reenvia
+  quando a paridade não chega ou se perde um bloco inteiro). O ramo `poster-mecanismos-curto-v2`
+  fica por juntar até ele rever.
+- **Daniel:** por fazer a E4 (correr `mn-cc` e explicar o *flush* lento), a E5 (mensagens no
+  Wireshark) e, no póster, a Introdução, as Mensagens, a E4, as Conclusões e as Referências.
+- **Póster:** montado em `poster/latex/poster.tex`; as secções em falta têm caixas «Por fazer».
+  Prazo para as partes de cada um: 13 dez à noite.
+- **Máquinas:** corre em Macs com Apple Silicon. Em Windows com o núcleo 5.15 do WSL2 o cenário B
+  não corre (falta `netem`).
+
+### Apresentação (16 dez)
+
+| Quem | Partes |
+|---|---|
+| Henrique | Laboratório, Metodologia, E1 e E6 |
+| Alexandre | Mecanismos (FEC e NACK), E2 e E3 |
+| Daniel | Introdução, Mensagens (E5) com a demonstração no Wireshark, E4 e Conclusões |
+
+Todos têm de saber explicar o póster inteiro.
 
 Resultados e gráficos: ver o [README](../README.md#resultados-até-agora).
 
@@ -41,7 +59,7 @@ métricas e a análise. Cada experiência responde a uma pergunta sobre um mecan
 | E3 | Supressão de NACK | Os NACK crescem com o n.º de receptores? Efeito do `--backoff`? | `campanha.sh mn-supressao` e `mn-backoff` | feito com 5 repetições |
 | E4 | Controlo de congestionamento | A taxa adapta-se a um gargalo? | `campanha.sh mn-cc` | por fazer (Daniel) |
 | E5 | Mensagens | Identificar no Wireshark INFO, DATA, CMD(CC), CMD(FLUSH), NACK, ACK | captura `cap.pcap` aberta no Wireshark | por fazer (Daniel) |
-| E6 | Receptores heterogéneos | Um ramo mau atrasa os receptores do ramo bom? Quem envia os NACK? | `campanha.sh mn-perdas` e `mn-atraso` | feito com 5 repetições |
+| E6 | Receptores heterogéneos | Um ramo mau atrasa os receptores do ramo bom? Quem envia os NACK? | `campanha.sh mn-perdas` e `mn-atraso` | feito com 5 repetições (`mn-atraso` com 10) |
 
 Extensão, se houver tempo: comparar com receptores silenciosos (`-silentReceiver`, só FEC, sem NACK).
 
@@ -85,7 +103,7 @@ própria máquina e saber explicar qualquer parte na apresentação.
 
 ## Demonstração no dia 16
 
-Ao vivo, cenário B: `scripts/mininet.sh demo --perda-mau 10` (cerca de 30 s) e abrir a
+Ao vivo, cenário B (Daniel): `scripts/mininet.sh demo --perda-mau 10` (cerca de 30 s) e abrir a
 captura no Wireshark. Plano B, se o portátil falhar: as evidências já guardadas em `resultados/`.
 
 ## Por decidir ou confirmar
