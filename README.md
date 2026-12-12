@@ -9,8 +9,8 @@ Grupo: Henrique Laia, Alexandre Santos, Daniel Basílio.
 
 ## Estado
 
-Laboratório a funcionar. Feitas com 5 repetições: FEC, supressão de NACK e factor de backoff.
-Feitas com 3 repetições: fiabilidade com perdas e receptores em condições diferentes. Por fazer:
+Laboratório a funcionar. Feitas com 5 repetições no Mininet: fiabilidade com perdas, receptores
+em condições diferentes, FEC, supressão de NACK e factor de backoff. Por fazer:
 controlo de congestionamento no Mininet, análise das mensagens no Wireshark e o póster.
 Detalhe e divisão de tarefas em [`docs/PLANO.md`](docs/PLANO.md).
 
@@ -94,34 +94,34 @@ Toda a reparação foi feita com segmentos de paridade (FEC), nunca reenviando o
 
 ### Cenário B (Mininet)
 
-**Fiabilidade com perdas** (`mn-perdas`, 2+2 receptores, 3 repetições por ponto)
+**Fiabilidade com perdas** (`mn-perdas`, 2+2 receptores, 5 repetições por ponto)
 
 ![mn-perdas](resultados/mn-perdas.png)
 
 | Perda no ramo mau | Íntegros | Tempo ramo bom (s) | Tempo ramo mau (s) | Pacotes DATA / mínimo | NACK (total) |
 |---|---|---|---|---|---|
-| 0 % | 12/12 | 8,3 | 8,3 | 1,00 | 0 |
-| 2 % | 12/12 | 8,4 | 10,6 | 1,02 | 6 |
-| 5 % | 12/12 | 8,6 | 11,4 | 1,06 | 6 |
-| 10 % | 12/12 | 8,9 | 14,5 | 1,12 | 8 |
-| 20 % | 12/12 | 9,7 | 16,5 | 1,27 | 10 |
-| 30 % | 12/12 | 10,5 | 23,8 | 1,48 | 14 |
+| 0 % | 20/20 | 8,3 | 8,3 | 1,00 | 0 |
+| 2 % | 20/20 | 8,4 | 10,6 | 1,02 | 6,0 |
+| 5 % | 20/20 | 8,6 | 11,7 | 1,05 | 6,4 |
+| 10 % | 20/20 | 8,9 | 13,9 | 1,11 | 7,6 |
+| 20 % | 20/20 | 9,7 | 16,8 | 1,27 | 10,0 |
+| 30 % | 20/20 | 10,5 | 22,1 | 1,47 | 13,2 |
 
 O ramo bom nunca perde pacotes, mas demora mais 2,2 s com 30 % de perdas no outro ramo.
 A causa está nos `tx.log`: o emissor tem taxa fixa (2 Mbit/s) e intercala as reparações com os
-dados novos, por isso o último segmento original sai aos 8,1 s sem perdas e aos 10,1–10,6 s
-com 30 %; o ramo bom termina cerca de 0,15 s depois disso.
+dados novos, por isso o último segmento original sai aos 8,1 s sem perdas e muito mais tarde
+com 30 %; o ramo bom termina cerca de 0,15 s depois disso (entre 10,1 e 10,9 s nas 5 repetições).
 
-**Atraso do ramo mau** (`mn-atraso`, 10 % de perdas no ramo mau, 3 repetições por ponto)
+**Atraso do ramo mau** (`mn-atraso`, 10 % de perdas no ramo mau, 5 repetições por ponto)
 
 ![mn-atraso](resultados/mn-atraso.png)
 
 | Atraso da ligação do ramo mau | Íntegros | Tempo ramo bom (s) | Tempo ramo mau (s) | Pacotes DATA / mínimo | NACK (total) |
 |---|---|---|---|---|---|
-| 10 ms | 12/12 | 9,0 | 13,0 | 1,11 | 7,3 |
-| 50 ms | 12/12 | 8,9 | 12,9 | 1,12 | 7,3 |
-| 100 ms | 12/12 | 8,9 | 15,4 | 1,11 | 7,7 |
-| 200 ms | 12/12 | 8,6 | 19,0 | 1,11 | 5,3 |
+| 10 ms | 20/20 | 9,0 | 12,7 | 1,11 | 7,2 |
+| 50 ms | 20/20 | 8,9 | 13,4 | 1,12 | 7,6 |
+| 100 ms | 20/20 | 8,9 | 14,0 | 1,11 | 7,0 |
+| 200 ms | 20/20 | 8,5 | 17,8 | 1,11 | 4,8 |
 
 O atraso só penaliza o ramo que o tem: o custo em pacotes mantém-se e o ramo bom não é afectado.
 
@@ -167,7 +167,8 @@ Análise completa em [`poster/mecanismos-fec-nack.md`](poster/mecanismos-fec-nac
 - O Mininet corre dentro de um contentor privilegiado, com *Linux bridges* em vez de Open vSwitch.
 - As perdas e o atraso de uma ligação aplicam-se nos dois sentidos: os NACK também se perdem.
 - As perdas são independentes por pacote; não se testaram perdas em rajada.
-- Com 10 ms ou 50 ms de atraso o resultado é igual, porque o GRTT anunciado pelo emissor
-  (0,17–0,23 s) é maior do que o RTT real e é ele que fixa o backoff dos NACK.
+- Entre 10 e 100 ms de atraso as diferenças ficam dentro da variação entre repetições
+  (11,3–16,5 s no ramo mau), porque o GRTT anunciado pelo emissor (0,17–0,23 s) é maior do que
+  o RTT real e é ele que fixa o backoff dos NACK. Só com 200 ms o ramo mau fica claramente mais lento.
 - Com `--cc on`, os dados chegam em poucos segundos mas o emissor demora ~1,5 min a terminar a
   fase de *flush* (a taxa cai para ~8 kbit/s). Ainda por explicar.
