@@ -49,19 +49,24 @@
 \corpo
 % ------------------------------------------------------------------ cabeçalho
 \noindent\begin{tikzpicture}[remember picture,overlay]
+  % faixa azul de 130 mm, com um filete mais claro por baixo
   \fill[ubi] (current page.north west) rectangle ([yshift=-130mm]current page.north east);
-  \node[anchor=north west,inner sep=0] at ([xshift=\margem,yshift=-29mm]current page.north west)
-    {\includegraphics[height=72mm]{logo-ubi-branco.pdf}};
-  \node[anchor=north west,inner sep=0,text width=560mm,align=left,text=white]
-    at ([xshift=250mm,yshift=-19mm]current page.north west) {%
-    {\fontsize{82}{90}\selectfont\textbf{NORM: multicast fiável por NACK}\par}
-    \vspace{5mm}
-    {\fontsize{38}{46}\selectfont FEC, supressão de NACK e controlo de congestionamento\\
+  \fill[azul] ([yshift=-130mm]current page.north west) rectangle ([yshift=-133mm]current page.north east);
+  % logótipo e texto centrados na vertical da faixa
+  \node[anchor=west,inner sep=0] (logo) at ([xshift=\margem,yshift=-65mm]current page.north west)
+    {\includegraphics[height=60mm]{logo-ubi-branco.pdf}};
+  \draw[white,opacity=.55,line width=1.4pt]
+    ([xshift=4mm,yshift=-24mm]logo.east |- current page.north) -- ([xshift=4mm,yshift=-106mm]logo.east |- current page.north);
+  \node[anchor=west,inner sep=0,text width=\dimexpr 841mm-\margem-40mm-\margem-171mm\relax,align=left,text=white]
+    at ([xshift=28mm,yshift=-4mm]logo.east) {%
+    {\fontsize{84}{92}\selectfont\textbf{NORM: multicast fiável por NACK}\par}
+    \vspace{7mm}
+    {\fontsize{36}{45}\selectfont FEC, supressão de NACK e controlo de congestionamento\\
      medidos na implementação de referência (RFC~5740)\par}
-    \vspace{9mm}
+    \vspace{10mm}
     {\fontsize{30}{36}\selectfont\textbf{Henrique Laia\quad·\quad Alexandre Santos\quad·\quad Daniel Basílio}\par}
     \vspace{3mm}
-    {\fontsize{24}{30}\selectfont Departamento de Informática, Universidade da Beira Interior\quad—\quad Trabalho Prático~2, dezembro de 2026\par}};
+    {\fontsize{24}{30}\selectfont Departamento de Informática, Universidade da Beira Interior\quad·\quad Trabalho Prático~2, dezembro de 2026\par}};
 \end{tikzpicture}
 \vspace*{121mm}
 
