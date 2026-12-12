@@ -4,7 +4,7 @@
 uso: graficos.py <campanha> <parametro_x> "<legenda do eixo x>"
 Lê /lab/<campanha>-*/resumo.json; escreve /lab/<campanha>.csv e /lab/<campanha>.png
 """
-import csv, glob, json, re, sys
+import csv, glob, json, os, re, sys
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -40,6 +40,11 @@ with open(f"/lab/{campanha}.csv", "w", newline="") as fh:
 paineis = [("duracao_max_s", "Tempo até ao último receptor (s)"),
            ("sobrecarga", "Pacotes DATA enviados / mínimo necessário"),
            ("nacks_enviados_total", "NACK enviados (todos os receptores)")]
+# TITULOS=curtos (póster): títulos que cabem num painel estreito
+CURTO = os.environ.get("TITULOS") == "curtos"
+if CURTO:
+    paineis = [(k, t) for (k, _), t in zip(paineis, ["Tempo até ao último receptor (s)",
+                                                    "DATA enviados / mínimo", "NACK enviados"])]
 COR, COR2, TINTA, GRELHA = "#2a6fb0", "#d9730d", "#222222", "#dddddd"
 fig, eixos = plt.subplots(1, 3, figsize=(12, 3.6), dpi=200)
 x = [l[px] for l in linhas]
@@ -48,7 +53,7 @@ for ax, (k, titulo) in zip(eixos, paineis):
     topo_extra = 0
     if k == "duracao_max_s" and por_ramo:
         # mesma medida para os dois ramos -> duas séries no mesmo eixo, com legenda
-        titulo = "Tempo até ao último receptor do ramo (s)"
+        titulo = "Tempo de entrega por ramo (s)" if CURTO else "Tempo até ao último receptor do ramo (s)"
         ax.plot(x, [l["duracao_bom_s"] for l in linhas], color=COR, linewidth=2, marker="o",
                 markersize=6, label="ramo bom")
         k = "duracao_mau_s"
@@ -60,7 +65,7 @@ for ax, (k, titulo) in zip(eixos, paineis):
         # E3: o que seria enviado sem supressão = enviados + suprimidos (cada receptor por si)
         sem = [l[k] + l["nacks_suprimidos_total"] for l in linhas]
         ax.plot(x, sem, color=COR2, linewidth=2, marker="s", markersize=6, linestyle="--",
-                label="sem supressão (enviados + suprimidos)")
+                label="sem supressão" if CURTO else "sem supressão (enviados + suprimidos)")
         for xi, yi in zip(x, sem):
             ax.annotate(f"{yi:.3g}", (xi, yi), textcoords="offset points", xytext=(0, 9),
                         ha="center", fontsize=8, color=TINTA,

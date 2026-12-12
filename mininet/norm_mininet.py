@@ -31,6 +31,8 @@ p.add_argument("--bloco", type=int, default=64)
 p.add_argument("--paridade", type=int, default=32)
 p.add_argument("--auto", type=int, default=0)
 p.add_argument("--backoff", type=float, default=4)
+p.add_argument("--fila", type=int, default=None,
+               help="pacotes na fila de cada ligação (omissão: a do netem, 1000)")
 a = p.parse_args()
 
 GRUPO = "224.1.2.3/6003"
@@ -49,14 +51,14 @@ for qdisc in ("htb default 1", "netem delay 1ms"):
 net = Mininet(switch=LinuxBridge, controller=None, link=TCLink, autoSetMacs=True)
 s1, s2, s3 = (net.addSwitch(n) for n in ("s1", "s2", "s3"))
 emissor = net.addHost("emissor")
-net.addLink(emissor, s1, bw=a.largura, delay="1ms")
-net.addLink(s1, s2, bw=a.largura, delay=a.atraso_bom, loss=a.perda_bom)
-net.addLink(s1, s3, bw=a.largura, delay=a.atraso_mau, loss=a.perda_mau)
+net.addLink(emissor, s1, bw=a.largura, delay="1ms", max_queue_size=a.fila)
+net.addLink(s1, s2, bw=a.largura, delay=a.atraso_bom, loss=a.perda_bom, max_queue_size=a.fila)
+net.addLink(s1, s3, bw=a.largura, delay=a.atraso_mau, loss=a.perda_mau, max_queue_size=a.fila)
 rxs = []
 for ramo, sw in (("bom", s2), ("mau", s3)):
     for _ in range(a.por_ramo):
         h = net.addHost(f"rx{len(rxs) + 1}")
-        net.addLink(h, sw, bw=a.largura, delay="1ms")
+        net.addLink(h, sw, bw=a.largura, delay="1ms", max_queue_size=a.fila)
         rxs.append((h, ramo))
 net.start()
 
