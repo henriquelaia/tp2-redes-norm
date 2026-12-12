@@ -10,9 +10,10 @@ dos receptores. A explicação completa, com o modelo binomial e as perguntas pr
 
 **Reparação por FEC (Reed–Solomon).** O ficheiro é dividido em blocos de 64 segmentos e quaisquer
 64 segmentos de um bloco, originais ou de paridade, reconstroem-no. Assim, um só segmento de paridade
-repara perdas diferentes em receptores diferentes. O NORM nunca reenvia originais: responde aos NACK
-com paridade nova (**reactivo**) e pode juntar *a* segmentos de paridade a cada bloco logo à partida
-(**proactivo**, opção `auto`).
+repara perdas diferentes em receptores diferentes. O NORM responde aos NACK com paridade nova
+(**reactivo**) e pode juntar *a* segmentos de paridade a cada bloco logo à partida (**proactivo**,
+opção `auto`). Só reenvia originais quando a paridade do bloco não chega ou se perde um bloco
+inteiro (RFC 5740, §5.4.2); nas nossas experiências nunca foi preciso reenviar originais.
 
 **Supressão de NACK.** Ao detectar uma falta, o receptor espera um tempo aleatório (exponencial, até
 **k · GRTT**, com k = 4 por omissão) antes de enviar o NACK em multicast. Quem ouve um NACK que já pede
@@ -40,7 +41,7 @@ mais curta e envia o NACK, rx10 e rx11 ouvem-no e cancelam o seu; 1 segmento de 
 
 ## E3 — Supressão de NACK (5 % de perdas na ligação partilhada)
 
-![captura](../resultados/supressao-captura.png)
+![captura](../resultados/supressao-captura-v2.png)
 
 *Na captura: com k = 4 sai um NACK por ciclo, de um receptor diferente de cada vez; com k = 0
 os 8 receptores enviam-no no mesmo milissegundo.*
