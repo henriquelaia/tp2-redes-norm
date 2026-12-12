@@ -1,5 +1,5 @@
-atraso_mau,repeticoes,integros,duracao_max_s,duracao_bom_s,duracao_mau_s,sobrecarga,nacks_enviados_total,data_paridade,data_retransmitidos
-10.0,3,12/12,13.032,8.9507,13.032,1.1085,7.3333,212.0,0.0
-50.0,3,12/12,12.9343,8.9237,12.9343,1.1198,7.3333,234.0,0.0
-100.0,3,12/12,15.3727,8.9217,15.3727,1.1068,7.6667,208.6667,0.0
-200.0,3,12/12,19.029,8.5683,19.029,1.1114,5.3333,217.6667,0.0
+atraso_mau,repeticoes,integros,duracao_max_s,duracao_bom_s,duracao_mau_s,sobrecarga,nacks_enviados_total,nacks_suprimidos_total,data_paridade,data_retransmitidos
+10.0,5,20/20,12.7474,8.9534,12.7474,1.1089,7.2,6.0,212.8,0.0
+50.0,5,20/20,13.3602,8.9304,13.3602,1.1215,7.6,8.0,237.4,0.0
+100.0,5,20/20,14.0484,8.925,14.0484,1.108,7.0,6.0,211.0,0.0
+200.0,5,20/20,17.7712,8.5212,17.7712,1.1095,4.8,5.0,214.0,0.0

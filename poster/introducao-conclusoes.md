@@ -1,7 +1,7 @@
 # Póster — Introdução, Conclusões e Referências
 
 *Rascunho. As conclusões sobre o controlo de congestionamento (E4) ficam por escrever até a
-experiência correr; os números de E1/E6 são os de 3 repetições e mudam com as 5.*
+experiência correr. Os números de E1/E6 já são os de 5 repetições.*
 
 ---
 
@@ -45,7 +45,7 @@ NORM, com um só NACK e uma reparação de paridade que serve a todos.
 ## Conclusões
 
 1. **Fiável até 30 % de perdas.** O ficheiro chegou íntegro (SHA-256) a todos os receptores em
-   todas as execuções. O custo cresce com a perda: 1,12× os pacotes mínimos com 10 % e 1,48×
+   todas as execuções. O custo cresce com a perda: 1,11× os pacotes mínimos com 10 % e 1,47×
    com 30 %.
 2. **Reparar é enviar paridade.** Nenhum segmento original foi reenviado em nenhuma experiência:
    toda a reparação foi feita com Reed–Solomon.
@@ -60,7 +60,8 @@ NORM, com um só NACK e uma reparação de paridade que serve a todos.
    ramo sem perdas demora mais 2,2 s quando o outro tem 30 % de perdas. O atraso do ramo mau,
    esse, não afecta o bom.
 7. **O GRTT manda nos tempos.** A espera dos NACK e a do emissor dependem do GRTT anunciado, que
-   começa alto e só desce devagar; por isso 10 ms e 50 ms de atraso dão o mesmo resultado.
+   começa alto e só desce devagar; por isso entre 10 e 100 ms de atraso as diferenças ficam
+   dentro do ruído, e só com 200 ms o ramo mau fica claramente mais lento.
 8. **Controlo de congestionamento (E4):** *por escrever.*
 
 **Limitações.** Multicast inundado ao nível 2, sem encaminhamento multicast; perdas independentes,
