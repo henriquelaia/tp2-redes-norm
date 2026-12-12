@@ -1,0 +1,1371 @@
+Proto Warn: ProtoSocket::EnableRecvDstAddr() setsocktopt(IPV6_PKTINFO) error: Protocol not available
+trace>13:40:05.246876 node>1 dst>224.1.2.3/6003 inst>55818 seq>0 CMD(CC)  seq>0  rate>8.183594 len>28 
+trace>13:40:05.280642 node>1 dst>224.1.2.3/6003 inst>55818 seq>1 INFO obj>55818 len>37 
+trace>13:40:05.314814 node>1 dst>224.1.2.3/6003 inst>55818 seq>2 DATA obj>55818 blk>0 seg>0 len>1056 
+trace>13:40:06.349327 node>1 dst>224.1.2.3/6003 inst>55818 seq>3 CMD(CC)  seq>1  rate>8.183594 len>28 
+trace>13:40:06.374827 node>1 dst>224.1.2.3/6003 inst>55818 seq>4 DATA obj>55818 blk>0 seg>1 len>1056 
+trace>13:40:06.854787 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.000000 ccRate:30.878906 kbps rtt:0.017646 len>36 
+trace>13:40:07.136531 node>1 dst>224.1.2.3/6003 inst>55818 seq>5 DATA obj>55818 blk>0 seg>2 len>1056 
+trace>13:40:07.649433 node>1 dst>224.1.2.3/6003 inst>55818 seq>6 CMD(CC)  seq>2  rate>16.386719 len>36 
+trace>13:40:07.661463 node>1 dst>224.1.2.3/6003 inst>55818 seq>7 DATA obj>55818 blk>0 seg>3 len>1056 
+trace>13:40:07.667339 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:30.878906 kbps rtt:0.017935 len>36 (CLR)
+trace>13:40:07.947658 node>1 dst>224.1.2.3/6003 inst>55818 seq>8 CMD(CC)  seq>3  rate>30.878906 len>36 
+trace>13:40:07.947902 node>1 dst>224.1.2.3/6003 inst>55818 seq>9 DATA obj>55818 blk>0 seg>4 len>1056 
+trace>13:40:07.966076 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:30.878906 kbps rtt:0.018472 len>36 (CLR)
+trace>13:40:08.230533 node>1 dst>224.1.2.3/6003 inst>55818 seq>10 CMD(CC)  seq>4  rate>30.878906 len>36 
+trace>13:40:08.230756 node>1 dst>224.1.2.3/6003 inst>55818 seq>11 DATA obj>55818 blk>0 seg>5 len>1056 
+trace>13:40:08.250046 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:32.949219 kbps rtt:0.019560 len>36 (CLR)
+trace>13:40:08.497559 node>1 dst>224.1.2.3/6003 inst>55818 seq>12 CMD(CC)  seq>5  rate>30.878906 len>36 
+trace>13:40:08.497775 node>1 dst>224.1.2.3/6003 inst>55818 seq>13 DATA obj>55818 blk>0 seg>6 len>1056 
+trace>13:40:08.516850 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:61.640625 kbps rtt:0.019327 len>36 (CLR)
+trace>13:40:08.653099 node>1 dst>224.1.2.3/6003 inst>55818 seq>14 CMD(CC)  seq>6  rate>61.640625 len>36 
+trace>13:40:08.653313 node>1 dst>224.1.2.3/6003 inst>55818 seq>15 DATA obj>55818 blk>0 seg>7 len>1056 
+trace>13:40:08.668879 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.019480 ccLoss:0.000000 ccRate:65.156250 kbps rtt:0.015809 len>36 (CLR)
+trace>13:40:08.786293 node>1 dst>224.1.2.3/6003 inst>55818 seq>16 CMD(CC)  seq>7  rate>65.156250 len>36 
+trace>13:40:08.786445 node>1 dst>224.1.2.3/6003 inst>55818 seq>17 DATA obj>55818 blk>0 seg>8 len>1056 
+trace>13:40:08.804469 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:114.648438 kbps rtt:0.018174 len>36 (CLR)
+trace>13:40:08.919687 node>1 dst>224.1.2.3/6003 inst>55818 seq>18 CMD(CC)  seq>8  rate>114.648438 len>36 
+trace>13:40:08.919883 node>1 dst>224.1.2.3/6003 inst>55818 seq>19 DATA obj>55818 blk>0 seg>9 len>1056 
+trace>13:40:08.938477 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:129.296875 kbps rtt:0.018795 len>36 (CLR)
+trace>13:40:08.990436 node>1 dst>224.1.2.3/6003 inst>55818 seq>20 CMD(CC)  seq>9  rate>114.648438 len>36 
+trace>13:40:08.991187 node>1 dst>224.1.2.3/6003 inst>55818 seq>21 DATA obj>55818 blk>0 seg>10 len>1056 
+trace>13:40:09.007066 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:130.664062 kbps rtt:0.016650 len>36 (CLR)
+trace>13:40:09.060177 node>1 dst>224.1.2.3/6003 inst>55818 seq>22 CMD(CC)  seq>10  rate>130.664062 len>36 
+trace>13:40:09.060353 node>1 dst>224.1.2.3/6003 inst>55818 seq>23 DATA obj>55818 blk>0 seg>11 len>1056 
+trace>13:40:09.079413 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:214.453125 kbps rtt:0.019233 len>36 (CLR)
+trace>13:40:09.125310 node>1 dst>224.1.2.3/6003 inst>55818 seq>24 CMD(CC)  seq>11  rate>214.453125 len>36 
+trace>13:40:09.125527 node>1 dst>224.1.2.3/6003 inst>55818 seq>25 DATA obj>55818 blk>0 seg>12 len>1056 
+trace>13:40:09.142077 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:249.218750 kbps rtt:0.016771 len>36 (CLR)
+trace>13:40:09.165803 node>1 dst>224.1.2.3/6003 inst>55818 seq>26 CMD(CC)  seq>12  rate>249.218750 len>36 
+trace>13:40:09.166051 node>1 dst>224.1.2.3/6003 inst>55818 seq>27 DATA obj>55818 blk>0 seg>13 len>1056 
+trace>13:40:09.183691 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:263.867188 kbps rtt:0.017894 len>36 (CLR)
+trace>13:40:09.200652 node>1 dst>224.1.2.3/6003 inst>55818 seq>28 CMD(CC)  seq>13  rate>263.867188 len>36 
+trace>13:40:09.200817 node>1 dst>224.1.2.3/6003 inst>55818 seq>29 DATA obj>55818 blk>0 seg>14 len>1056 
+trace>13:40:09.218979 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:333.984375 kbps rtt:0.018338 len>36 (CLR)
+trace>13:40:09.237094 node>1 dst>224.1.2.3/6003 inst>55818 seq>30 CMD(CC)  seq>14  rate>263.867188 len>36 
+trace>13:40:09.237240 node>1 dst>224.1.2.3/6003 inst>55818 seq>31 DATA obj>55818 blk>0 seg>15 len>1056 
+trace>13:40:09.255368 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:389.062500 kbps rtt:0.018265 len>36 (CLR)
+trace>13:40:09.259118 node>1 dst>224.1.2.3/6003 inst>55818 seq>32 CMD(CC)  seq>15  rate>389.062500 len>36 
+trace>13:40:09.259273 node>1 dst>224.1.2.3/6003 inst>55818 seq>33 DATA obj>55818 blk>0 seg>16 len>1056 
+trace>13:40:09.278415 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:439.062500 kbps rtt:0.019306 len>36 (CLR)
+trace>13:40:09.281284 node>1 dst>224.1.2.3/6003 inst>55818 seq>34 CMD(CC)  seq>16  rate>389.062500 len>36 
+trace>13:40:09.281423 node>1 dst>224.1.2.3/6003 inst>55818 seq>35 DATA obj>55818 blk>0 seg>17 len>1056 
+trace>13:40:09.300198 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:540.039062 kbps rtt:0.018909 len>36 (CLR)
+trace>13:40:09.300591 node>1 dst>224.1.2.3/6003 inst>55818 seq>36 CMD(CC)  seq>17  rate>439.062500 len>36 
+trace>13:40:09.301235 node>1 dst>224.1.2.3/6003 inst>55818 seq>37 DATA obj>55818 blk>0 seg>18 len>1056 
+trace>13:40:09.318030 node>1 dst>224.1.2.3/6003 inst>55818 seq>38 CMD(CC)  seq>18  rate>540.039062 len>36 
+trace>13:40:09.318205 node>1 dst>224.1.2.3/6003 inst>55818 seq>39 DATA obj>55818 blk>0 seg>19 len>1056 
+trace>13:40:09.318229 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.019480 ccLoss:0.000000 ccRate:595.703125 kbps rtt:0.017650 len>36 (CLR)
+trace>13:40:09.334103 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.019480 ccLoss:0.000000 ccRate:664.843750 kbps rtt:0.016084 len>36 (CLR)
+trace>13:40:09.334169 node>1 dst>224.1.2.3/6003 inst>55818 seq>40 CMD(CC)  seq>19  rate>595.703125 len>36 
+trace>13:40:09.334288 node>1 dst>224.1.2.3/6003 inst>55818 seq>41 DATA obj>55818 blk>0 seg>20 len>1056 
+trace>13:40:09.346072 node>1 dst>224.1.2.3/6003 inst>55818 seq>42 CMD(CC)  seq>20  rate>664.843750 len>36 
+trace>13:40:09.346627 node>1 dst>224.1.2.3/6003 inst>55818 seq>43 DATA obj>55818 blk>0 seg>21 len>1056 
+trace>13:40:09.352294 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.019480 ccLoss:0.000000 ccRate:736.132812 kbps rtt:0.018123 len>36 (CLR)
+trace>13:40:09.361400 node>1 dst>224.1.2.3/6003 inst>55818 seq>44 DATA obj>55818 blk>0 seg>22 len>1056 
+trace>13:40:09.361806 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:804.687500 kbps rtt:0.015673 len>36 (CLR)
+trace>13:40:09.370714 node>1 dst>224.1.2.3/6003 inst>55818 seq>45 CMD(CC)  seq>21  rate>804.687500 len>36 
+trace>13:40:09.371116 node>1 dst>224.1.2.3/6003 inst>55818 seq>46 DATA obj>55818 blk>0 seg>23 len>1056 
+trace>13:40:09.381594 node>1 dst>224.1.2.3/6003 inst>55818 seq>47 CMD(CC)  seq>22  rate>804.687500 len>36 
+trace>13:40:09.381947 node>1 dst>224.1.2.3/6003 inst>55818 seq>48 DATA obj>55818 blk>0 seg>24 len>1056 
+trace>13:40:09.388849 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:994.140625 kbps rtt:0.018121 len>36 (CLR)
+trace>13:40:09.393140 node>1 dst>224.1.2.3/6003 inst>55818 seq>49 DATA obj>55818 blk>0 seg>25 len>1056 
+trace>13:40:09.398995 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:1107.421875 kbps rtt:0.017401 len>36 (CLR)
+trace>13:40:09.400808 node>1 dst>224.1.2.3/6003 inst>55818 seq>50 CMD(CC)  seq>23  rate>994.140625 len>36 
+trace>13:40:09.401166 node>1 dst>224.1.2.3/6003 inst>55818 seq>51 DATA obj>55818 blk>0 seg>26 len>1056 
+trace>13:40:09.409059 node>1 dst>224.1.2.3/6003 inst>55818 seq>52 DATA obj>55818 blk>0 seg>27 len>1056 
+trace>13:40:09.416512 node>1 dst>224.1.2.3/6003 inst>55818 seq>53 DATA obj>55818 blk>0 seg>28 len>1056 
+trace>13:40:09.417262 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:1269.531250 kbps rtt:0.016435 len>36 (CLR)
+trace>13:40:09.424288 node>1 dst>224.1.2.3/6003 inst>55818 seq>54 CMD(CC)  seq>24  rate>1107.421875 len>36 
+trace>13:40:09.424377 node>1 dst>224.1.2.3/6003 inst>55818 seq>55 DATA obj>55818 blk>0 seg>29 len>1056 
+trace>13:40:09.433008 node>1 dst>224.1.2.3/6003 inst>55818 seq>56 DATA obj>55818 blk>0 seg>30 len>1056 
+trace>13:40:09.438164 node>1 dst>224.1.2.3/6003 inst>55818 seq>57 CMD(CC)  seq>25  rate>1269.531250 len>36 
+trace>13:40:09.438244 node>1 dst>224.1.2.3/6003 inst>55818 seq>58 DATA obj>55818 blk>0 seg>31 len>1056 
+trace>13:40:09.442424 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:1470.703125 kbps rtt:0.018086 len>36 (CLR)
+trace>13:40:09.445061 node>1 dst>224.1.2.3/6003 inst>55818 seq>59 DATA obj>55818 blk>0 seg>32 len>1056 
+trace>13:40:09.450250 node>1 dst>224.1.2.3/6003 inst>55818 seq>60 DATA obj>55818 blk>0 seg>33 len>1056 
+trace>13:40:09.454168 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:1615.234375 kbps rtt:0.015980 len>36 (CLR)
+trace>13:40:09.456092 node>1 dst>224.1.2.3/6003 inst>55818 seq>61 CMD(CC)  seq>26  rate>1470.703125 len>36 
+trace>13:40:09.456212 node>1 dst>224.1.2.3/6003 inst>55818 seq>62 DATA obj>55818 blk>0 seg>34 len>1056 
+trace>13:40:09.461642 node>1 dst>224.1.2.3/6003 inst>55818 seq>63 DATA obj>55818 blk>0 seg>35 len>1056 
+trace>13:40:09.467634 node>1 dst>224.1.2.3/6003 inst>55818 seq>64 DATA obj>55818 blk>0 seg>36 len>1056 
+trace>13:40:09.472171 node>1 dst>224.1.2.3/6003 inst>55818 seq>65 CMD(CC)  seq>27  rate>1615.234375 len>36 
+trace>13:40:09.472290 node>1 dst>224.1.2.3/6003 inst>55818 seq>66 DATA obj>55818 blk>0 seg>37 len>1056 
+trace>13:40:09.478285 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:1876.953125 kbps rtt:0.022172 len>36 (CLR)
+trace>13:40:09.478437 node>1 dst>224.1.2.3/6003 inst>55818 seq>67 DATA obj>55818 blk>0 seg>38 len>1056 
+trace>13:40:09.482993 node>1 dst>224.1.2.3/6003 inst>55818 seq>68 DATA obj>55818 blk>0 seg>39 len>1056 
+trace>13:40:09.487080 node>1 dst>224.1.2.3/6003 inst>55818 seq>69 DATA obj>55818 blk>0 seg>40 len>1056 
+trace>13:40:09.491766 node>1 dst>224.1.2.3/6003 inst>55818 seq>70 CMD(CC)  seq>28  rate>1876.953125 len>36 
+trace>13:40:09.491852 node>1 dst>224.1.2.3/6003 inst>55818 seq>71 DATA obj>55818 blk>0 seg>41 len>1056 
+trace>13:40:09.496070 node>1 dst>224.1.2.3/6003 inst>55818 seq>72 DATA obj>55818 blk>0 seg>42 len>1056 
+trace>13:40:09.500491 node>1 dst>224.1.2.3/6003 inst>55818 seq>73 DATA obj>55818 blk>0 seg>43 len>1056 
+trace>13:40:09.504993 node>1 dst>224.1.2.3/6003 inst>55818 seq>74 DATA obj>55818 blk>0 seg>44 len>1056 
+trace>13:40:09.505717 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:2050.781250 kbps rtt:0.033523 len>36 (CLR)
+trace>13:40:09.509154 node>1 dst>224.1.2.3/6003 inst>55818 seq>75 CMD(CC)  seq>29  rate>1876.953125 len>36 
+trace>13:40:09.509270 node>1 dst>224.1.2.3/6003 inst>55818 seq>76 DATA obj>55818 blk>0 seg>45 len>1056 
+trace>13:40:09.513725 node>1 dst>224.1.2.3/6003 inst>55818 seq>77 DATA obj>55818 blk>0 seg>46 len>1056 
+trace>13:40:09.518124 node>1 dst>224.1.2.3/6003 inst>55818 seq>78 DATA obj>55818 blk>0 seg>47 len>1056 
+trace>13:40:09.521707 node>1 dst>224.1.2.3/6003 inst>55818 seq>79 DATA obj>55818 blk>0 seg>48 len>1056 
+trace>13:40:09.526380 node>1 dst>224.1.2.3/6003 inst>55818 seq>80 CMD(CC)  seq>30  rate>2050.781250 len>36 
+trace>13:40:09.526497 node>1 dst>224.1.2.3/6003 inst>55818 seq>81 DATA obj>55818 blk>0 seg>49 len>1056 
+trace>13:40:09.531010 node>1 dst>224.1.2.3/6003 inst>55818 seq>82 DATA obj>55818 blk>0 seg>50 len>1056 
+trace>13:40:09.533883 node>1 dst>224.1.2.3/6003 inst>55818 seq>83 DATA obj>55818 blk>0 seg>51 len>1056 
+trace>13:40:09.539973 node>1 dst>224.1.2.3/6003 inst>55818 seq>84 DATA obj>55818 blk>0 seg>52 len>1056 
+trace>13:40:09.542278 node>1 dst>224.1.2.3/6003 inst>55818 seq>85 DATA obj>55818 blk>0 seg>53 len>1056 
+trace>13:40:09.542304 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:2119.140625 kbps rtt:0.050524 len>36 (CLR)
+trace>13:40:09.546230 node>1 dst>224.1.2.3/6003 inst>55818 seq>86 CMD(CC)  seq>31  rate>2050.781250 len>36 
+trace>13:40:09.546377 node>1 dst>224.1.2.3/6003 inst>55818 seq>87 DATA obj>55818 blk>0 seg>54 len>1056 
+trace>13:40:09.550547 node>1 dst>224.1.2.3/6003 inst>55818 seq>88 DATA obj>55818 blk>0 seg>55 len>1056 
+trace>13:40:09.555875 node>1 dst>224.1.2.3/6003 inst>55818 seq>89 DATA obj>55818 blk>0 seg>56 len>1056 
+trace>13:40:09.558679 node>1 dst>224.1.2.3/6003 inst>55818 seq>90 DATA obj>55818 blk>0 seg>57 len>1056 
+trace>13:40:09.562276 node>1 dst>224.1.2.3/6003 inst>55818 seq>91 CMD(CC)  seq>32  rate>2119.140625 len>36 
+trace>13:40:09.562413 node>1 dst>224.1.2.3/6003 inst>55818 seq>92 DATA obj>55818 blk>0 seg>58 len>1056 
+trace>13:40:09.567992 node>1 dst>224.1.2.3/6003 inst>55818 seq>93 DATA obj>55818 blk>0 seg>59 len>1056 
+trace>13:40:09.570900 node>1 dst>224.1.2.3/6003 inst>55818 seq>94 DATA obj>55818 blk>0 seg>60 len>1056 
+trace>13:40:09.575301 node>1 dst>224.1.2.3/6003 inst>55818 seq>95 DATA obj>55818 blk>0 seg>61 len>1056 
+trace>13:40:09.577183 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.018040 ccLoss:0.000000 ccRate:2119.140625 kbps rtt:0.067999 len>36 (CLR)
+trace>13:40:09.578429 node>1 dst>224.1.2.3/6003 inst>55818 seq>96 DATA obj>55818 blk>1 seg>0 len>1056 
+trace>13:40:09.582572 node>1 dst>224.1.2.3/6003 inst>55818 seq>97 DATA obj>55818 blk>1 seg>1 len>1056 
+trace>13:40:09.586369 node>1 dst>224.1.2.3/6003 inst>55818 seq>98 CMD(CC)  seq>33  rate>2119.140625 len>36 
+trace>13:40:09.586428 node>1 dst>224.1.2.3/6003 inst>55818 seq>99 DATA obj>55818 blk>1 seg>2 len>1056 
+trace>13:40:09.590607 node>1 dst>224.1.2.3/6003 inst>55818 seq>100 DATA obj>55818 blk>1 seg>3 len>1056 
+trace>13:40:09.594408 node>1 dst>224.1.2.3/6003 inst>55818 seq>101 DATA obj>55818 blk>1 seg>4 len>1056 
+trace>13:40:09.598771 node>1 dst>224.1.2.3/6003 inst>55818 seq>102 DATA obj>55818 blk>1 seg>5 len>1056 
+trace>13:40:09.602903 node>1 dst>224.1.2.3/6003 inst>55818 seq>103 DATA obj>55818 blk>1 seg>6 len>1056 
+trace>13:40:09.607044 node>1 dst>224.1.2.3/6003 inst>55818 seq>104 DATA obj>55818 blk>1 seg>7 len>1056 
+trace>13:40:09.611140 node>1 dst>224.1.2.3/6003 inst>55818 seq>105 DATA obj>55818 blk>1 seg>8 len>1056 
+trace>13:40:09.612426 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.021040 ccLoss:0.000000 ccRate:2119.140625 kbps rtt:0.086020 len>36 (CLR)
+trace>13:40:09.614835 node>1 dst>224.1.2.3/6003 inst>55818 seq>106 CMD(CC)  seq>34  rate>2119.140625 len>36 
+trace>13:40:09.614996 node>1 dst>224.1.2.3/6003 inst>55818 seq>107 DATA obj>55818 blk>1 seg>9 len>1056 
+trace>13:40:09.618628 node>1 dst>224.1.2.3/6003 inst>55818 seq>108 DATA obj>55818 blk>1 seg>10 len>1056 
+trace>13:40:09.622810 node>1 dst>224.1.2.3/6003 inst>55818 seq>109 DATA obj>55818 blk>1 seg>11 len>1056 
+trace>13:40:09.626522 node>1 dst>224.1.2.3/6003 inst>55818 seq>110 DATA obj>55818 blk>1 seg>12 len>1056 
+trace>13:40:09.630577 node>1 dst>224.1.2.3/6003 inst>55818 seq>111 DATA obj>55818 blk>1 seg>13 len>1056 
+trace>13:40:09.634679 node>1 dst>224.1.2.3/6003 inst>55818 seq>112 DATA obj>55818 blk>1 seg>14 len>1056 
+trace>13:40:09.638513 node>1 dst>224.1.2.3/6003 inst>55818 seq>113 DATA obj>55818 blk>1 seg>15 len>1056 
+trace>13:40:09.642486 node>1 dst>224.1.2.3/6003 inst>55818 seq>114 CMD(CC)  seq>35  rate>2119.140625 len>36 
+trace>13:40:09.642602 node>1 dst>224.1.2.3/6003 inst>55818 seq>115 DATA obj>55818 blk>1 seg>16 len>1056 
+trace>13:40:09.646987 node>1 dst>224.1.2.3/6003 inst>55818 seq>116 DATA obj>55818 blk>1 seg>17 len>1056 
+trace>13:40:09.651195 node>1 dst>224.1.2.3/6003 inst>55818 seq>117 DATA obj>55818 blk>1 seg>18 len>1056 
+trace>13:40:09.654616 node>1 dst>224.1.2.3/6003 inst>55818 seq>118 DATA obj>55818 blk>1 seg>19 len>1056 
+trace>13:40:09.656394 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.021040 ccLoss:0.000000 ccRate:1908.203125 kbps rtt:0.110144 len>36 (CLR)
+trace>13:40:09.659136 node>1 dst>224.1.2.3/6003 inst>55818 seq>119 DATA obj>55818 blk>1 seg>20 len>1056 
+trace>13:40:09.663048 node>1 dst>224.1.2.3/6003 inst>55818 seq>120 DATA obj>55818 blk>1 seg>21 len>1056 
+trace>13:40:09.667389 node>1 dst>224.1.2.3/6003 inst>55818 seq>121 DATA obj>55818 blk>1 seg>22 len>1056 
+trace>13:40:09.671723 node>1 dst>224.1.2.3/6003 inst>55818 seq>122 CMD(CC)  seq>36  rate>1908.203125 len>36 
+trace>13:40:09.672040 node>1 dst>224.1.2.3/6003 inst>55818 seq>123 DATA obj>55818 blk>1 seg>23 len>1056 
+trace>13:40:09.676443 node>1 dst>224.1.2.3/6003 inst>55818 seq>124 DATA obj>55818 blk>1 seg>24 len>1056 
+trace>13:40:09.681085 node>1 dst>224.1.2.3/6003 inst>55818 seq>125 DATA obj>55818 blk>1 seg>25 len>1056 
+trace>13:40:09.685684 node>1 dst>224.1.2.3/6003 inst>55818 seq>126 DATA obj>55818 blk>1 seg>26 len>1056 
+trace>13:40:09.689863 node>1 dst>224.1.2.3/6003 inst>55818 seq>127 DATA obj>55818 blk>1 seg>27 len>1056 
+trace>13:40:09.691396 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.022720 ccLoss:0.000000 ccRate:1916.015625 kbps rtt:0.129093 len>36 (CLR)
+trace>13:40:09.694528 node>1 dst>224.1.2.3/6003 inst>55818 seq>128 DATA obj>55818 blk>1 seg>28 len>1056 
+trace>13:40:09.698739 node>1 dst>224.1.2.3/6003 inst>55818 seq>129 DATA obj>55818 blk>1 seg>29 len>1056 
+trace>13:40:09.702992 node>1 dst>224.1.2.3/6003 inst>55818 seq>130 DATA obj>55818 blk>1 seg>30 len>1056 
+trace>13:40:09.708366 node>1 dst>224.1.2.3/6003 inst>55818 seq>131 DATA obj>55818 blk>1 seg>31 len>1056 
+trace>13:40:09.711800 node>1 dst>224.1.2.3/6003 inst>55818 seq>132 DATA obj>55818 blk>1 seg>32 len>1056 
+trace>13:40:09.716362 node>1 dst>224.1.2.3/6003 inst>55818 seq>133 CMD(CC)  seq>37  rate>1916.015625 len>36 
+trace>13:40:09.716495 node>1 dst>224.1.2.3/6003 inst>55818 seq>134 DATA obj>55818 blk>1 seg>33 len>1056 
+trace>13:40:09.721272 node>1 dst>224.1.2.3/6003 inst>55818 seq>135 DATA obj>55818 blk>1 seg>34 len>1056 
+trace>13:40:09.726563 node>1 dst>224.1.2.3/6003 inst>55818 seq>136 DATA obj>55818 blk>1 seg>35 len>1056 
+trace>13:40:09.730146 node>1 dst>224.1.2.3/6003 inst>55818 seq>137 DATA obj>55818 blk>1 seg>36 len>1056 
+trace>13:40:09.735168 node>1 dst>224.1.2.3/6003 inst>55818 seq>138 DATA obj>55818 blk>1 seg>37 len>1056 
+trace>13:40:09.739297 node>1 dst>224.1.2.3/6003 inst>55818 seq>139 DATA obj>55818 blk>1 seg>38 len>1056 
+trace>13:40:09.743968 node>1 dst>224.1.2.3/6003 inst>55818 seq>140 DATA obj>55818 blk>1 seg>39 len>1056 
+trace>13:40:09.746494 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.028620 ccLoss:0.000000 ccRate:1923.828125 kbps rtt:0.160103 len>36 (CLR)
+trace>13:40:09.746530 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.028620 ccLoss:0.010204 ccRate:1923.828125 kbps rtt:0.160039 len>36 (CLR)
+trace>13:40:09.747239 node>1 dst>224.1.2.3/6003 inst>55818 seq>141 DATA obj>55818 blk>1 seg>40 len>1056 
+trace>13:40:09.763665 node>1 dst>224.1.2.3/6003 inst>55818 seq>142 DATA obj>55818 blk>1 seg>41 len>1056 
+trace>13:40:09.774360 node>1 dst>224.1.2.3/6003 inst>55818 seq>143 CMD(CC)  seq>38  rate>671.875000 len>36 
+trace>13:40:09.774481 node>1 dst>224.1.2.3/6003 inst>55818 seq>144 DATA obj>55818 blk>1 seg>42 len>1056 
+trace>13:40:09.781094 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.028620 ccLoss:0.019802 ccRate:1812.500000 kbps rtt:0.159858 len>36 (CLR)
+trace>13:40:09.786148 node>1 dst>224.1.2.3/6003 inst>55818 seq>145 DATA obj>55818 blk>1 seg>43 len>1056 
+trace>13:40:09.807619 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.033380 ccLoss:0.019802 ccRate:1507.812500 kbps rtt:0.165109 len>36 (CLR)
+trace>13:40:09.807781 node>1 dst>224.1.2.3/6003 inst>55818 seq>146 DATA obj>55818 blk>1 seg>44 len>1056 
+trace>13:40:09.817569 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.033380 ccLoss:0.028302 ccRate:1208.984375 kbps rtt:0.164869 len>36 (CLR)
+trace>13:40:09.828617 node>1 dst>224.1.2.3/6003 inst>55818 seq>147 DATA obj>55818 blk>1 seg>45 len>1056 
+trace>13:40:09.836025 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.042040 ccLoss:0.028302 ccRate:921.875000 kbps rtt:0.164276 len>36 (CLR)
+trace>13:40:09.853874 node>1 dst>224.1.2.3/6003 inst>55818 seq>148 CMD(CC)  seq>39  rate>299.804688 len>36 
+trace>13:40:09.854845 node>1 dst>224.1.2.3/6003 inst>55818 seq>149 DATA obj>55818 blk>1 seg>46 len>1056 
+trace>13:40:09.863838 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.042040 ccLoss:0.035714 ccRate:812.500000 kbps rtt:0.166117 len>36 (CLR)
+trace>13:40:09.879942 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.052950 ccLoss:0.035714 ccRate:620.898438 kbps rtt:0.163552 len>36 (CLR)
+trace>13:40:09.883417 node>1 dst>224.1.2.3/6003 inst>55818 seq>150 DATA obj>55818 blk>1 seg>47 len>1056 
+trace>13:40:09.915527 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.052950 ccLoss:0.048290 ccRate:513.085938 kbps rtt:0.163068 len>36 (CLR)
+trace>13:40:09.919101 node>1 dst>224.1.2.3/6003 inst>55818 seq>151 DATA obj>55818 blk>1 seg>48 len>1056 
+trace>13:40:09.924453 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.072030 ccLoss:0.048290 ccRate:358.984375 kbps rtt:0.150098 len>36 (CLR)
+trace>13:40:09.960553 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.097980 ccLoss:0.048290 ccRate:262.500000 kbps rtt:0.106674 len>36 (CLR)
+trace>13:40:09.965294 node>1 dst>224.1.2.3/6003 inst>55818 seq>152 CMD(CC)  seq>40  rate>181.445312 len>36 
+trace>13:40:09.966315 node>1 dst>224.1.2.3/6003 inst>55818 seq>153 DATA obj>55818 blk>1 seg>49 len>1056 
+trace>13:40:09.988249 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.123400 ccLoss:0.048290 ccRate:205.468750 kbps rtt:0.022953 len>36 (CLR)
+trace>13:40:10.004384 node>1 dst>224.1.2.3/6003 inst>55818 seq>154 DATA obj>55818 blk>1 seg>50 len>1056 
+trace>13:40:10.022448 node>1 dst>224.1.2.3/6003 inst>55818 seq>155 DATA obj>55818 blk>1 seg>51 len>1056 
+trace>13:40:10.040093 node>1 dst>224.1.2.3/6003 inst>55818 seq>156 DATA obj>55818 blk>1 seg>52 len>1056 
+trace>13:40:10.058854 node>1 dst>224.1.2.3/6003 inst>55818 seq>157 CMD(CC)  seq>41  rate>478.710938 len>36 
+trace>13:40:10.059028 node>1 dst>224.1.2.3/6003 inst>55818 seq>158 DATA obj>55818 blk>1 seg>53 len>1056 
+trace>13:40:10.077672 node>1 dst>224.1.2.3/6003 inst>55818 seq>159 DATA obj>55818 blk>1 seg>54 len>1056 
+trace>13:40:10.078055 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.114300 ccLoss:0.048290 ccRate:221.679688 kbps rtt:0.019213 len>36 (CLR)
+trace>13:40:10.094233 node>1 dst>224.1.2.3/6003 inst>55818 seq>160 DATA obj>55818 blk>1 seg>55 len>1056 
+trace>13:40:10.111795 node>1 dst>224.1.2.3/6003 inst>55818 seq>161 DATA obj>55818 blk>1 seg>56 len>1056 
+trace>13:40:10.126841 node>1 dst>224.1.2.3/6003 inst>55818 seq>162 DATA obj>55818 blk>1 seg>57 len>1056 
+trace>13:40:10.142920 node>1 dst>224.1.2.3/6003 inst>55818 seq>163 DATA obj>55818 blk>1 seg>58 len>1056 
+trace>13:40:10.159152 node>1 dst>224.1.2.3/6003 inst>55818 seq>164 DATA obj>55818 blk>1 seg>59 len>1056 
+trace>13:40:10.176155 node>1 dst>224.1.2.3/6003 inst>55818 seq>165 CMD(CC)  seq>42  rate>522.070312 len>36 
+trace>13:40:10.176299 node>1 dst>224.1.2.3/6003 inst>55818 seq>166 DATA obj>55818 blk>1 seg>60 len>1056 
+trace>13:40:10.192182 node>1 dst>224.1.2.3/6003 inst>55818 seq>167 DATA obj>55818 blk>2 seg>0 len>1056 
+trace>13:40:10.194685 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.105800 ccLoss:0.041667 ccRate:278.710938 kbps rtt:0.018495 len>36 (CLR)
+trace>13:40:10.209187 node>1 dst>224.1.2.3/6003 inst>55818 seq>168 DATA obj>55818 blk>2 seg>1 len>1056 
+trace>13:40:10.220463 node>1 dst>224.1.2.3/6003 inst>55818 seq>169 DATA obj>55818 blk>2 seg>2 len>1056 
+trace>13:40:10.233464 node>1 dst>224.1.2.3/6003 inst>55818 seq>170 DATA obj>55818 blk>2 seg>3 len>1056 
+trace>13:40:10.247566 node>1 dst>224.1.2.3/6003 inst>55818 seq>171 DATA obj>55818 blk>2 seg>4 len>1056 
+trace>13:40:10.259827 node>1 dst>224.1.2.3/6003 inst>55818 seq>172 DATA obj>55818 blk>2 seg>5 len>1056 
+trace>13:40:10.273220 node>1 dst>224.1.2.3/6003 inst>55818 seq>173 CMD(CC)  seq>43  rate>646.484375 len>36 
+trace>13:40:10.273355 node>1 dst>224.1.2.3/6003 inst>55818 seq>174 DATA obj>55818 blk>2 seg>6 len>1056 
+trace>13:40:10.286163 node>1 dst>224.1.2.3/6003 inst>55818 seq>175 DATA obj>55818 blk>2 seg>7 len>1056 
+trace>13:40:10.292536 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.097980 ccLoss:0.031250 ccRate:382.812500 kbps rtt:0.019299 len>36 (CLR)
+trace>13:40:10.298494 node>1 dst>224.1.2.3/6003 inst>55818 seq>176 DATA obj>55818 blk>2 seg>8 len>1056 
+trace>13:40:10.308662 node>1 dst>224.1.2.3/6003 inst>55818 seq>177 DATA obj>55818 blk>2 seg>9 len>1056 
+trace>13:40:10.318592 node>1 dst>224.1.2.3/6003 inst>55818 seq>178 DATA obj>55818 blk>2 seg>10 len>1056 
+trace>13:40:10.328736 node>1 dst>224.1.2.3/6003 inst>55818 seq>179 DATA obj>55818 blk>2 seg>11 len>1056 
+trace>13:40:10.338517 node>1 dst>224.1.2.3/6003 inst>55818 seq>180 DATA obj>55818 blk>2 seg>12 len>1056 
+trace>13:40:10.349169 node>1 dst>224.1.2.3/6003 inst>55818 seq>181 DATA obj>55818 blk>2 seg>13 len>1056 
+trace>13:40:10.358275 node>1 dst>224.1.2.3/6003 inst>55818 seq>182 CMD(CC)  seq>44  rate>845.703125 len>36 
+trace>13:40:10.358699 node>1 dst>224.1.2.3/6003 inst>55818 seq>183 DATA obj>55818 blk>2 seg>14 len>1056 
+trace>13:40:10.369314 node>1 dst>224.1.2.3/6003 inst>55818 seq>184 DATA obj>55818 blk>2 seg>15 len>1056 
+trace>13:40:10.375607 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.090720 ccLoss:0.024390 ccRate:502.929688 kbps rtt:0.017329 len>36 (CLR)
+trace>13:40:10.378594 node>1 dst>224.1.2.3/6003 inst>55818 seq>185 DATA obj>55818 blk>2 seg>16 len>1056 
+trace>13:40:10.386604 node>1 dst>224.1.2.3/6003 inst>55818 seq>186 DATA obj>55818 blk>2 seg>17 len>1056 
+trace>13:40:10.394282 node>1 dst>224.1.2.3/6003 inst>55818 seq>187 DATA obj>55818 blk>2 seg>18 len>1056 
+trace>13:40:10.401775 node>1 dst>224.1.2.3/6003 inst>55818 seq>188 DATA obj>55818 blk>2 seg>19 len>1056 
+trace>13:40:10.409671 node>1 dst>224.1.2.3/6003 inst>55818 seq>189 DATA obj>55818 blk>2 seg>20 len>1056 
+trace>13:40:10.418542 node>1 dst>224.1.2.3/6003 inst>55818 seq>190 DATA obj>55818 blk>2 seg>21 len>1056 
+trace>13:40:10.425044 node>1 dst>224.1.2.3/6003 inst>55818 seq>191 DATA obj>55818 blk>2 seg>22 len>1056 
+trace>13:40:10.432321 node>1 dst>224.1.2.3/6003 inst>55818 seq>192 DATA obj>55818 blk>2 seg>23 len>1056 
+trace>13:40:10.440370 node>1 dst>224.1.2.3/6003 inst>55818 seq>193 DATA obj>55818 blk>2 seg>24 len>1056 
+trace>13:40:10.447477 node>1 dst>224.1.2.3/6003 inst>55818 seq>194 CMD(CC)  seq>45  rate>1103.515625 len>36 
+trace>13:40:10.447767 node>1 dst>224.1.2.3/6003 inst>55818 seq>195 DATA obj>55818 blk>2 seg>25 len>1056 
+trace>13:40:10.455810 node>1 dst>224.1.2.3/6003 inst>55818 seq>196 DATA obj>55818 blk>2 seg>26 len>1056 
+trace>13:40:10.463092 node>1 dst>224.1.2.3/6003 inst>55818 seq>197 DATA obj>55818 blk>2 seg>27 len>1056 
+trace>13:40:10.463716 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.084010 ccLoss:0.018868 ccRate:663.085938 kbps rtt:0.016235 len>36 (CLR)
+trace>13:40:10.472026 node>1 dst>224.1.2.3/6003 inst>55818 seq>198 DATA obj>55818 blk>2 seg>28 len>1056 
+trace>13:40:10.478010 node>1 dst>224.1.2.3/6003 inst>55818 seq>199 DATA obj>55818 blk>2 seg>29 len>1056 
+trace>13:40:10.482910 node>1 dst>224.1.2.3/6003 inst>55818 seq>200 DATA obj>55818 blk>2 seg>30 len>1056 
+trace>13:40:10.490163 node>1 dst>224.1.2.3/6003 inst>55818 seq>201 DATA obj>55818 blk>2 seg>31 len>1056 
+trace>13:40:10.495157 node>1 dst>224.1.2.3/6003 inst>55818 seq>202 DATA obj>55818 blk>2 seg>32 len>1056 
+trace>13:40:10.500704 node>1 dst>224.1.2.3/6003 inst>55818 seq>203 DATA obj>55818 blk>2 seg>33 len>1056 
+trace>13:40:10.508792 node>1 dst>224.1.2.3/6003 inst>55818 seq>204 DATA obj>55818 blk>2 seg>34 len>1056 
+trace>13:40:10.513670 node>1 dst>224.1.2.3/6003 inst>55818 seq>205 DATA obj>55818 blk>2 seg>35 len>1056 
+trace>13:40:10.518571 node>1 dst>224.1.2.3/6003 inst>55818 seq>206 DATA obj>55818 blk>2 seg>36 len>1056 
+trace>13:40:10.524396 node>1 dst>224.1.2.3/6003 inst>55818 seq>207 CMD(CC)  seq>46  rate>1416.015625 len>36 
+trace>13:40:10.524577 node>1 dst>224.1.2.3/6003 inst>55818 seq>208 DATA obj>55818 blk>2 seg>37 len>1056 
+trace>13:40:10.532000 node>1 dst>224.1.2.3/6003 inst>55818 seq>209 DATA obj>55818 blk>2 seg>38 len>1056 
+trace>13:40:10.536503 node>1 dst>224.1.2.3/6003 inst>55818 seq>210 DATA obj>55818 blk>2 seg>39 len>1056 
+trace>13:40:10.543360 node>1 dst>224.1.2.3/6003 inst>55818 seq>211 DATA obj>55818 blk>2 seg>40 len>1056 
+trace>13:40:10.550054 node>1 dst>224.1.2.3/6003 inst>55818 seq>212 DATA obj>55818 blk>2 seg>41 len>1056 
+trace>13:40:10.554551 node>1 dst>224.1.2.3/6003 inst>55818 seq>213 DATA obj>55818 blk>2 seg>42 len>1056 
+trace>13:40:10.559013 node>1 src>10.0.0.4/50274 inst>55818 NACK ccRtt:0.266300 ccLoss:0.000012 ccRate:1000.000000 kbps rtt:0.106718 len>56 
+trace>13:40:10.560481 node>1 dst>224.1.2.3/6003 inst>55818 seq>214 DATA obj>55818 blk>2 seg>43 len>1056 
+trace>13:40:10.567145 node>1 dst>224.1.2.3/6003 inst>55818 seq>215 DATA obj>55818 blk>2 seg>44 len>1056 
+trace>13:40:10.568599 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.077790 ccLoss:0.015152 ccRate:839.843750 kbps rtt:0.044173 len>36 (CLR)
+trace>13:40:10.572418 node>1 dst>224.1.2.3/6003 inst>55818 seq>216 DATA obj>55818 blk>2 seg>45 len>1056 
+trace>13:40:10.580531 node>1 dst>224.1.2.3/6003 inst>55818 seq>217 DATA obj>55818 blk>2 seg>46 len>1056 
+trace>13:40:10.589362 node>1 dst>224.1.2.3/6003 inst>55818 seq>218 DATA obj>55818 blk>2 seg>47 len>1056 
+trace>13:40:10.597355 node>1 dst>224.1.2.3/6003 inst>55818 seq>219 CMD(CC)  seq>47  rate>1033.203125 len>44 
+trace>13:40:10.597482 node>1 dst>224.1.2.3/6003 inst>55818 seq>220 DATA obj>55818 blk>2 seg>48 len>1056 
+trace>13:40:10.605409 node>1 dst>224.1.2.3/6003 inst>55818 seq>221 DATA obj>55818 blk>2 seg>49 len>1056 
+trace>13:40:10.613709 node>1 dst>224.1.2.3/6003 inst>55818 seq>222 DATA obj>55818 blk>2 seg>50 len>1056 
+trace>13:40:10.623973 node>1 dst>224.1.2.3/6003 inst>55818 seq>223 DATA obj>55818 blk>2 seg>51 len>1056 
+trace>13:40:10.632154 node>1 dst>224.1.2.3/6003 inst>55818 seq>224 DATA obj>55818 blk>2 seg>52 len>1056 
+trace>13:40:10.639919 node>1 dst>224.1.2.3/6003 inst>55818 seq>225 DATA obj>55818 blk>2 seg>53 len>1056 
+trace>13:40:10.647072 node>1 dst>224.1.2.3/6003 inst>55818 seq>226 DATA obj>55818 blk>2 seg>54 len>1056 
+trace>13:40:10.654766 node>1 dst>224.1.2.3/6003 inst>55818 seq>227 DATA obj>55818 blk>2 seg>55 len>1056 
+trace>13:40:10.663638 node>1 dst>224.1.2.3/6003 inst>55818 seq>228 DATA obj>55818 blk>2 seg>56 len>1056 
+trace>13:40:10.667387 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.072030 ccLoss:0.012821 ccRate:1009.765625 kbps rtt:0.070003 len>36 (CLR)
+trace>13:40:10.671348 node>1 dst>224.1.2.3/6003 inst>55818 seq>229 CMD(CC)  seq>48  rate>1033.203125 len>44 
+trace>13:40:10.671473 node>1 dst>224.1.2.3/6003 inst>55818 seq>230 DATA obj>55818 blk>2 seg>57 len>1056 
+trace>13:40:10.681298 node>1 dst>224.1.2.3/6003 inst>55818 seq>231 DATA obj>55818 blk>2 seg>58 len>1056 
+trace>13:40:10.690492 node>1 dst>224.1.2.3/6003 inst>55818 seq>232 DATA obj>55818 blk>2 seg>59 len>1056 
+trace>13:40:10.699768 node>1 dst>224.1.2.3/6003 inst>55818 seq>233 DATA obj>55818 blk>2 seg>60 len>1056 
+trace>13:40:10.708658 node>1 dst>224.1.2.3/6003 inst>55818 seq>234 DATA obj>55818 blk>3 seg>0 len>1056 
+trace>13:40:10.718112 node>1 dst>224.1.2.3/6003 inst>55818 seq>235 DATA obj>55818 blk>3 seg>1 len>1056 
+trace>13:40:10.726984 node>1 dst>224.1.2.3/6003 inst>55818 seq>236 DATA obj>55818 blk>3 seg>2 len>1056 
+trace>13:40:10.735913 node>1 dst>224.1.2.3/6003 inst>55818 seq>237 DATA obj>55818 blk>3 seg>3 len>1056 
+trace>13:40:10.745485 node>1 dst>224.1.2.3/6003 inst>55818 seq>238 CMD(CC)  seq>49  rate>927.734375 len>44 
+trace>13:40:10.745627 node>1 dst>224.1.2.3/6003 inst>55818 seq>239 DATA obj>55818 blk>3 seg>4 len>1056 
+trace>13:40:10.747738 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.072030 ccLoss:0.011364 ccRate:1082.031250 kbps rtt:0.076376 len>36 (CLR)
+trace>13:40:10.754492 node>1 dst>224.1.2.3/6003 inst>55818 seq>240 DATA obj>55818 blk>3 seg>5 len>1056 
+trace>13:40:10.764218 node>1 dst>224.1.2.3/6003 inst>55818 seq>241 DATA obj>55818 blk>3 seg>6 len>1056 
+trace>13:40:10.772884 node>1 dst>224.1.2.3/6003 inst>55818 seq>242 DATA obj>55818 blk>3 seg>7 len>1056 
+trace>13:40:10.782167 node>1 dst>224.1.2.3/6003 inst>55818 seq>243 DATA obj>55818 blk>3 seg>8 len>1056 
+trace>13:40:10.789724 node>1 dst>224.1.2.3/6003 inst>55818 seq>244 DATA obj>55818 blk>3 seg>9 len>1056 
+trace>13:40:10.799100 node>1 dst>224.1.2.3/6003 inst>55818 seq>245 DATA obj>55818 blk>3 seg>10 len>1056 
+trace>13:40:10.806702 node>1 dst>224.1.2.3/6003 inst>55818 seq>246 CMD(CC)  seq>50  rate>955.078125 len>44 
+trace>13:40:10.807067 node>1 dst>224.1.2.3/6003 inst>55818 seq>247 DATA obj>55818 blk>3 seg>11 len>1056 
+trace>13:40:10.817739 node>1 dst>224.1.2.3/6003 inst>55818 seq>248 DATA obj>55818 blk>3 seg>12 len>1056 
+trace>13:40:10.818925 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.072030 ccLoss:0.010309 ccRate:1138.671875 kbps rtt:0.073435 len>36 (CLR)
+trace>13:40:10.825969 node>1 dst>224.1.2.3/6003 inst>55818 seq>249 DATA obj>55818 blk>3 seg>13 len>1056 
+trace>13:40:10.834090 node>1 dst>224.1.2.3/6003 inst>55818 seq>250 DATA obj>55818 blk>3 seg>14 len>1056 
+trace>13:40:10.841391 node>1 dst>224.1.2.3/6003 inst>55818 seq>251 DATA obj>55818 blk>3 seg>15 len>1056 
+trace>13:40:10.849507 node>1 dst>224.1.2.3/6003 inst>55818 seq>252 DATA obj>55818 blk>3 seg>16 len>1056 
+trace>13:40:10.857213 node>1 dst>224.1.2.3/6003 inst>55818 seq>253 DATA obj>55818 blk>3 seg>17 len>1056 
+trace>13:40:10.865361 node>1 dst>224.1.2.3/6003 inst>55818 seq>254 DATA obj>55818 blk>3 seg>18 len>1056 
+trace>13:40:10.873352 node>1 dst>224.1.2.3/6003 inst>55818 seq>255 DATA obj>55818 blk>3 seg>19 len>1056 
+trace>13:40:10.878945 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.072030 ccLoss:0.009524 ccRate:1181.640625 kbps rtt:0.072236 len>36 (CLR)
+trace>13:40:10.881683 node>1 dst>224.1.2.3/6003 inst>55818 seq>256 CMD(CC)  seq>51  rate>1041.015625 len>44 
+trace>13:40:10.881821 node>1 dst>224.1.2.3/6003 inst>55818 seq>257 DATA obj>55818 blk>3 seg>20 len>1056 
+trace>13:40:10.890354 node>1 dst>224.1.2.3/6003 inst>55818 seq>258 DATA obj>55818 blk>3 seg>21 len>1056 
+trace>13:40:10.897187 node>1 dst>224.1.2.3/6003 inst>55818 seq>259 DATA obj>55818 blk>3 seg>22 len>1056 
+trace>13:40:10.904936 node>1 dst>224.1.2.3/6003 inst>55818 seq>260 DATA obj>55818 blk>3 seg>23 len>1056 
+trace>13:40:10.912435 node>1 dst>224.1.2.3/6003 inst>55818 seq>261 DATA obj>55818 blk>3 seg>24 len>1056 
+trace>13:40:10.920492 node>1 dst>224.1.2.3/6003 inst>55818 seq>262 DATA obj>55818 blk>3 seg>25 len>1056 
+trace>13:40:10.927360 node>1 dst>224.1.2.3/6003 inst>55818 seq>263 DATA obj>55818 blk>3 seg>26 len>1056 
+trace>13:40:10.935139 node>1 dst>224.1.2.3/6003 inst>55818 seq>264 DATA obj>55818 blk>3 seg>27 len>1056 
+trace>13:40:10.943201 node>1 dst>224.1.2.3/6003 inst>55818 seq>265 DATA obj>55818 blk>3 seg>28 len>1056 
+trace>13:40:10.950344 node>1 dst>224.1.2.3/6003 inst>55818 seq>266 CMD(CC)  seq>52  rate>1119.140625 len>44 
+trace>13:40:10.950476 node>1 dst>224.1.2.3/6003 inst>55818 seq>267 DATA obj>55818 blk>3 seg>29 len>1056 
+trace>13:40:10.957830 node>1 dst>224.1.2.3/6003 inst>55818 seq>268 DATA obj>55818 blk>3 seg>30 len>1056 
+trace>13:40:10.961304 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.072030 ccLoss:0.008696 ccRate:1250.000000 kbps rtt:0.079616 len>36 (CLR)
+trace>13:40:10.965431 node>1 dst>224.1.2.3/6003 inst>55818 seq>269 DATA obj>55818 blk>3 seg>31 len>1056 
+trace>13:40:10.972880 node>1 dst>224.1.2.3/6003 inst>55818 seq>270 DATA obj>55818 blk>3 seg>32 len>1056 
+trace>13:40:10.980762 node>1 dst>224.1.2.3/6003 inst>55818 seq>271 DATA obj>55818 blk>3 seg>33 len>1056 
+trace>13:40:10.988298 node>1 dst>224.1.2.3/6003 inst>55818 seq>272 DATA obj>55818 blk>3 seg>34 len>1056 
+trace>13:40:10.996185 node>1 dst>224.1.2.3/6003 inst>55818 seq>273 DATA obj>55818 blk>3 seg>35 len>1056 
+trace>13:40:11.003740 node>1 dst>224.1.2.3/6003 inst>55818 seq>274 DATA obj>55818 blk>3 seg>36 len>1056 
+trace>13:40:11.011572 node>1 dst>224.1.2.3/6003 inst>55818 seq>275 DATA obj>55818 blk>3 seg>37 len>1056 
+trace>13:40:11.018571 node>1 dst>224.1.2.3/6003 inst>55818 seq>276 CMD(CC)  seq>53  rate>1121.093750 len>44 
+trace>13:40:11.018699 node>1 dst>224.1.2.3/6003 inst>55818 seq>277 DATA obj>55818 blk>3 seg>38 len>1056 
+trace>13:40:11.027301 node>1 dst>224.1.2.3/6003 inst>55818 seq>278 DATA obj>55818 blk>3 seg>39 len>1056 
+trace>13:40:11.033809 node>1 dst>224.1.2.3/6003 inst>55818 seq>279 DATA obj>55818 blk>3 seg>40 len>1056 
+trace>13:40:11.039658 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.072030 ccLoss:0.008000 ccRate:1314.453125 kbps rtt:0.089294 len>36 (CLR)
+trace>13:40:11.041141 node>1 dst>224.1.2.3/6003 inst>55818 seq>280 DATA obj>55818 blk>3 seg>41 len>1056 
+trace>13:40:11.048699 node>1 dst>224.1.2.3/6003 inst>55818 seq>281 DATA obj>55818 blk>3 seg>42 len>1056 
+trace>13:40:11.057028 node>1 dst>224.1.2.3/6003 inst>55818 seq>282 DATA obj>55818 blk>3 seg>43 len>1056 
+trace>13:40:11.063969 node>1 dst>224.1.2.3/6003 inst>55818 seq>283 DATA obj>55818 blk>3 seg>44 len>1056 
+trace>13:40:11.071499 node>1 dst>224.1.2.3/6003 inst>55818 seq>284 DATA obj>55818 blk>3 seg>45 len>1056 
+trace>13:40:11.080447 node>1 dst>224.1.2.3/6003 inst>55818 seq>285 DATA obj>55818 blk>3 seg>46 len>1056 
+trace>13:40:11.087346 node>1 dst>224.1.2.3/6003 inst>55818 seq>286 DATA obj>55818 blk>3 seg>47 len>1056 
+trace>13:40:11.095229 node>1 dst>224.1.2.3/6003 inst>55818 seq>287 CMD(CC)  seq>54  rate>1107.421875 len>44 
+trace>13:40:11.095367 node>1 dst>224.1.2.3/6003 inst>55818 seq>288 DATA obj>55818 blk>3 seg>48 len>1056 
+trace>13:40:11.102972 node>1 dst>224.1.2.3/6003 inst>55818 seq>289 DATA obj>55818 blk>3 seg>49 len>1056 
+trace>13:40:11.109954 node>1 dst>224.1.2.3/6003 inst>55818 seq>290 DATA obj>55818 blk>3 seg>50 len>1056 
+trace>13:40:11.118186 node>1 dst>224.1.2.3/6003 inst>55818 seq>291 DATA obj>55818 blk>3 seg>51 len>1056 
+trace>13:40:11.118794 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.072030 ccLoss:0.007407 ccRate:1375.000000 kbps rtt:0.100221 len>36 (CLR)
+trace>13:40:11.125668 node>1 dst>224.1.2.3/6003 inst>55818 seq>292 DATA obj>55818 blk>3 seg>52 len>1056 
+trace>13:40:11.133783 node>1 dst>224.1.2.3/6003 inst>55818 seq>293 DATA obj>55818 blk>3 seg>53 len>1056 
+trace>13:40:11.142548 node>1 dst>224.1.2.3/6003 inst>55818 seq>294 DATA obj>55818 blk>3 seg>54 len>1056 
+trace>13:40:11.151205 node>1 dst>224.1.2.3/6003 inst>55818 seq>295 DATA obj>55818 blk>3 seg>55 len>1056 
+trace>13:40:11.156367 node>1 dst>224.1.2.3/6003 inst>55818 seq>296 DATA obj>55818 blk>3 seg>56 len>1056 
+trace>13:40:11.166442 node>1 dst>224.1.2.3/6003 inst>55818 seq>297 CMD(CC)  seq>55  rate>1083.984375 len>44 
+trace>13:40:11.166565 node>1 dst>224.1.2.3/6003 inst>55818 seq>298 DATA obj>55818 blk>3 seg>57 len>1056 
+trace>13:40:11.173625 node>1 dst>224.1.2.3/6003 inst>55818 seq>299 DATA obj>55818 blk>3 seg>58 len>1056 
+trace>13:40:11.180859 node>1 dst>224.1.2.3/6003 inst>55818 seq>300 DATA obj>55818 blk>1 seg>61 len>1056 
+trace>13:40:11.189998 node>1 dst>224.1.2.3/6003 inst>55818 seq>301 DATA obj>55818 blk>1 seg>62 len>1056 
+trace>13:40:11.195757 node>1 dst>224.1.2.3/6003 inst>55818 seq>302 DATA obj>55818 blk>1 seg>63 len>1056 
+trace>13:40:11.204158 node>1 dst>224.1.2.3/6003 inst>55818 seq>303 DATA obj>55818 blk>1 seg>64 len>1056 
+trace>13:40:11.206285 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.077790 ccLoss:0.006849 ccRate:1335.937500 kbps rtt:0.111057 len>36 (CLR)
+trace>13:40:11.211694 node>1 dst>224.1.2.3/6003 inst>55818 seq>304 DATA obj>55818 blk>1 seg>65 len>1056 
+trace>13:40:11.220220 node>1 dst>224.1.2.3/6003 inst>55818 seq>305 DATA obj>55818 blk>1 seg>66 len>1056 
+trace>13:40:11.229921 node>1 dst>224.1.2.3/6003 inst>55818 seq>306 DATA obj>55818 blk>1 seg>67 len>1056 
+trace>13:40:11.236752 node>1 dst>224.1.2.3/6003 inst>55818 seq>307 DATA obj>55818 blk>1 seg>68 len>1056 
+trace>13:40:11.243194 node>1 dst>224.1.2.3/6003 inst>55818 seq>308 CMD(CC)  seq>56  rate>1062.500000 len>44 
+trace>13:40:11.243238 node>1 dst>224.1.2.3/6003 inst>55818 seq>309 DATA obj>55818 blk>1 seg>69 len>1056 
+trace>13:40:11.252277 node>1 dst>224.1.2.3/6003 inst>55818 seq>310 DATA obj>55818 blk>1 seg>70 len>1056 
+trace>13:40:11.259217 node>1 dst>224.1.2.3/6003 inst>55818 seq>311 DATA obj>55818 blk>1 seg>71 len>1056 
+trace>13:40:11.267546 node>1 dst>224.1.2.3/6003 inst>55818 seq>312 DATA obj>55818 blk>1 seg>72 len>1056 
+trace>13:40:11.276525 node>1 dst>224.1.2.3/6003 inst>55818 seq>313 DATA obj>55818 blk>1 seg>73 len>1056 
+trace>13:40:11.283078 node>1 dst>224.1.2.3/6003 inst>55818 seq>314 DATA obj>55818 blk>1 seg>74 len>1056 
+trace>13:40:11.286694 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.077790 ccLoss:0.006410 ccRate:1384.765625 kbps rtt:0.120242 len>36 (CLR)
+trace>13:40:11.291887 node>1 dst>224.1.2.3/6003 inst>55818 seq>315 DATA obj>55818 blk>1 seg>75 len>1056 
+trace>13:40:11.299556 node>1 dst>224.1.2.3/6003 inst>55818 seq>316 DATA obj>55818 blk>1 seg>76 len>1056 
+trace>13:40:11.307407 node>1 dst>224.1.2.3/6003 inst>55818 seq>317 DATA obj>55818 blk>1 seg>77 len>1056 
+trace>13:40:11.315567 node>1 dst>224.1.2.3/6003 inst>55818 seq>318 DATA obj>55818 blk>1 seg>78 len>1056 
+trace>13:40:11.323614 node>1 dst>224.1.2.3/6003 inst>55818 seq>319 CMD(CC)  seq>57  rate>1039.062500 len>44 
+trace>13:40:11.323924 node>1 dst>224.1.2.3/6003 inst>55818 seq>320 DATA obj>55818 blk>1 seg>79 len>1056 
+trace>13:40:11.332175 node>1 dst>224.1.2.3/6003 inst>55818 seq>321 DATA obj>55818 blk>1 seg>80 len>1056 
+trace>13:40:11.342936 node>1 dst>224.1.2.3/6003 inst>55818 seq>322 DATA obj>55818 blk>3 seg>59 len>1056 
+trace>13:40:11.349433 node>1 dst>224.1.2.3/6003 inst>55818 seq>323 DATA obj>55818 blk>3 seg>60 len>1056 
+trace>13:40:11.356535 node>1 dst>224.1.2.3/6003 inst>55818 seq>324 DATA obj>55818 blk>4 seg>0 len>1056 
+trace>13:40:11.367264 node>1 dst>224.1.2.3/6003 inst>55818 seq>325 DATA obj>55818 blk>4 seg>1 len>1056 
+trace>13:40:11.373060 node>1 dst>224.1.2.3/6003 inst>55818 seq>326 DATA obj>55818 blk>4 seg>2 len>1056 
+trace>13:40:11.375579 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.084010 ccLoss:0.005988 ccRate:1335.937500 kbps rtt:0.132374 len>36 (CLR)
+trace>13:40:11.381745 node>1 dst>224.1.2.3/6003 inst>55818 seq>327 DATA obj>55818 blk>4 seg>3 len>1056 
+trace>13:40:11.392815 node>1 dst>224.1.2.3/6003 inst>55818 seq>328 DATA obj>55818 blk>4 seg>4 len>1056 
+trace>13:40:11.399207 node>1 dst>224.1.2.3/6003 inst>55818 seq>329 DATA obj>55818 blk>4 seg>5 len>1056 
+trace>13:40:11.406186 node>1 dst>224.1.2.3/6003 inst>55818 seq>330 CMD(CC)  seq>58  rate>1005.859375 len>44 
+trace>13:40:11.406336 node>1 dst>224.1.2.3/6003 inst>55818 seq>331 DATA obj>55818 blk>4 seg>6 len>1056 
+trace>13:40:11.416524 node>1 dst>224.1.2.3/6003 inst>55818 seq>332 DATA obj>55818 blk>4 seg>7 len>1056 
+trace>13:40:11.424705 node>1 dst>224.1.2.3/6003 inst>55818 seq>333 DATA obj>55818 blk>4 seg>8 len>1056 
+trace>13:40:11.432581 node>1 dst>224.1.2.3/6003 inst>55818 seq>334 DATA obj>55818 blk>4 seg>9 len>1056 
+trace>13:40:11.442643 node>1 dst>224.1.2.3/6003 inst>55818 seq>335 DATA obj>55818 blk>4 seg>10 len>1056 
+trace>13:40:11.448394 node>1 dst>224.1.2.3/6003 inst>55818 seq>336 DATA obj>55818 blk>4 seg>11 len>1056 
+trace>13:40:11.456918 node>1 dst>224.1.2.3/6003 inst>55818 seq>337 DATA obj>55818 blk>4 seg>12 len>1056 
+trace>13:40:11.464665 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.084010 ccLoss:0.005618 ccRate:1386.718750 kbps rtt:0.141039 len>36 (CLR)
+trace>13:40:11.465153 node>1 dst>224.1.2.3/6003 inst>55818 seq>338 DATA obj>55818 blk>4 seg>13 len>1056 
+trace>13:40:11.474394 node>1 dst>224.1.2.3/6003 inst>55818 seq>339 DATA obj>55818 blk>4 seg>14 len>1056 
+trace>13:40:11.483083 node>1 dst>224.1.2.3/6003 inst>55818 seq>340 DATA obj>55818 blk>4 seg>15 len>1056 
+trace>13:40:11.491537 node>1 dst>224.1.2.3/6003 inst>55818 seq>341 DATA obj>55818 blk>4 seg>16 len>1056 
+trace>13:40:11.500405 node>1 src>10.0.0.4/50274 inst>55818 ACK(CC) ccRtt:0.114300 ccLoss:0.001385 ccRate:1890.625000 kbps rtt:0.228002 len>36 
+trace>13:40:11.500478 node>1 dst>224.1.2.3/6003 inst>55818 seq>342 CMD(CC)  seq>59  rate>986.328125 len>44 
+trace>13:40:11.500593 node>1 dst>224.1.2.3/6003 inst>55818 seq>343 DATA obj>55818 blk>4 seg>17 len>1056 
+trace>13:40:11.508457 node>1 dst>224.1.2.3/6003 inst>55818 seq>344 DATA obj>55818 blk>4 seg>18 len>1056 
+trace>13:40:11.517327 node>1 dst>224.1.2.3/6003 inst>55818 seq>345 DATA obj>55818 blk>4 seg>19 len>1056 
+trace>13:40:11.528028 node>1 dst>224.1.2.3/6003 inst>55818 seq>346 DATA obj>55818 blk>4 seg>20 len>1056 
+trace>13:40:11.536392 node>1 dst>224.1.2.3/6003 inst>55818 seq>347 DATA obj>55818 blk>4 seg>21 len>1056 
+trace>13:40:11.542798 node>1 dst>224.1.2.3/6003 inst>55818 seq>348 DATA obj>55818 blk>4 seg>22 len>1056 
+trace>13:40:11.551640 node>1 src>10.0.0.3/33704 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.001403 ccRate:955.078125 kbps rtt:0.147169 len>36 
+trace>13:40:11.551804 node>1 dst>224.1.2.3/6003 inst>55818 seq>349 DATA obj>55818 blk>4 seg>23 len>1056 
+trace>13:40:11.552426 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.090720 ccLoss:0.005291 ccRate:1328.125000 kbps rtt:0.146190 len>36 (CLR)
+trace>13:40:11.561324 node>1 dst>224.1.2.3/6003 inst>55818 seq>350 DATA obj>55818 blk>4 seg>24 len>1056 
+trace>13:40:11.570190 node>1 dst>224.1.2.3/6003 inst>55818 seq>351 DATA obj>55818 blk>4 seg>25 len>1056 
+trace>13:40:11.577928 node>1 dst>224.1.2.3/6003 inst>55818 seq>352 DATA obj>55818 blk>4 seg>26 len>1056 
+trace>13:40:11.586523 node>1 dst>224.1.2.3/6003 inst>55818 seq>353 DATA obj>55818 blk>4 seg>27 len>1056 
+trace>13:40:11.595046 node>1 dst>224.1.2.3/6003 inst>55818 seq>354 CMD(CC)  seq>60  rate>978.515625 len>60 
+trace>13:40:11.595186 node>1 dst>224.1.2.3/6003 inst>55818 seq>355 DATA obj>55818 blk>4 seg>28 len>1056 
+trace>13:40:11.605072 node>1 dst>224.1.2.3/6003 inst>55818 seq>356 DATA obj>55818 blk>4 seg>29 len>1056 
+trace>13:40:11.613548 node>1 dst>224.1.2.3/6003 inst>55818 seq>357 DATA obj>55818 blk>4 seg>30 len>1056 
+trace>13:40:11.621636 node>1 dst>224.1.2.3/6003 inst>55818 seq>358 DATA obj>55818 blk>4 seg>31 len>1056 
+trace>13:40:11.633017 node>1 dst>224.1.2.3/6003 inst>55818 seq>359 DATA obj>55818 blk>4 seg>32 len>1056 
+trace>13:40:11.638333 node>1 dst>224.1.2.3/6003 inst>55818 seq>360 DATA obj>55818 blk>4 seg>33 len>1056 
+trace>13:40:11.647943 node>1 dst>224.1.2.3/6003 inst>55818 seq>361 DATA obj>55818 blk>4 seg>34 len>1056 
+trace>13:40:11.650944 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.097980 ccLoss:0.004975 ccRate:1277.343750 kbps rtt:0.150455 len>36 (CLR)
+trace>13:40:11.655559 node>1 dst>224.1.2.3/6003 inst>55818 seq>362 DATA obj>55818 blk>4 seg>35 len>1056 
+trace>13:40:11.661919 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.001370 ccRate:931.640625 kbps rtt:0.244957 len>36 
+trace>13:40:11.663988 node>1 dst>224.1.2.3/6003 inst>55818 seq>363 DATA obj>55818 blk>4 seg>36 len>1056 
+trace>13:40:11.673116 node>1 dst>224.1.2.3/6003 inst>55818 seq>364 DATA obj>55818 blk>4 seg>37 len>1056 
+trace>13:40:11.681051 node>1 dst>224.1.2.3/6003 inst>55818 seq>365 DATA obj>55818 blk>4 seg>38 len>1056 
+trace>13:40:11.688827 node>1 dst>224.1.2.3/6003 inst>55818 seq>366 CMD(CC)  seq>61  rate>1017.578125 len>68 
+trace>13:40:11.689355 node>1 dst>224.1.2.3/6003 inst>55818 seq>367 DATA obj>55818 blk>4 seg>39 len>1056 
+trace>13:40:11.700466 node>1 dst>224.1.2.3/6003 inst>55818 seq>368 DATA obj>55818 blk>4 seg>40 len>1056 
+trace>13:40:11.706060 node>1 dst>224.1.2.3/6003 inst>55818 seq>369 DATA obj>55818 blk>4 seg>41 len>1056 
+trace>13:40:11.714523 node>1 dst>224.1.2.3/6003 inst>55818 seq>370 DATA obj>55818 blk>4 seg>42 len>1056 
+trace>13:40:11.723658 node>1 dst>224.1.2.3/6003 inst>55818 seq>371 DATA obj>55818 blk>4 seg>43 len>1056 
+trace>13:40:11.732692 node>1 dst>224.1.2.3/6003 inst>55818 seq>372 DATA obj>55818 blk>4 seg>44 len>1056 
+trace>13:40:11.739393 node>1 dst>224.1.2.3/6003 inst>55818 seq>373 DATA obj>55818 blk>4 seg>45 len>1056 
+trace>13:40:11.748464 node>1 dst>224.1.2.3/6003 inst>55818 seq>374 DATA obj>55818 blk>4 seg>46 len>1056 
+trace>13:40:11.749064 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.105800 ccLoss:0.004695 ccRate:1224.609375 kbps rtt:0.153990 len>36 (CLR)
+trace>13:40:11.756132 node>1 dst>224.1.2.3/6003 inst>55818 seq>375 DATA obj>55818 blk>4 seg>47 len>1056 
+trace>13:40:11.766233 node>1 dst>224.1.2.3/6003 inst>55818 seq>376 DATA obj>55818 blk>4 seg>48 len>1056 
+trace>13:40:11.773537 node>1 dst>224.1.2.3/6003 inst>55818 seq>377 CMD(CC)  seq>62  rate>1017.578125 len>68 
+trace>13:40:11.773665 node>1 dst>224.1.2.3/6003 inst>55818 seq>378 DATA obj>55818 blk>4 seg>49 len>1056 
+trace>13:40:11.781445 node>1 dst>224.1.2.3/6003 inst>55818 seq>379 DATA obj>55818 blk>4 seg>50 len>1056 
+trace>13:40:11.791017 node>1 dst>224.1.2.3/6003 inst>55818 seq>380 DATA obj>55818 blk>4 seg>51 len>1056 
+trace>13:40:11.798805 node>1 dst>224.1.2.3/6003 inst>55818 seq>381 DATA obj>55818 blk>4 seg>52 len>1056 
+trace>13:40:11.806834 node>1 dst>224.1.2.3/6003 inst>55818 seq>382 DATA obj>55818 blk>4 seg>53 len>1056 
+trace>13:40:11.814612 node>1 dst>224.1.2.3/6003 inst>55818 seq>383 DATA obj>55818 blk>4 seg>54 len>1056 
+trace>13:40:11.822583 node>1 dst>224.1.2.3/6003 inst>55818 seq>384 DATA obj>55818 blk>4 seg>55 len>1056 
+trace>13:40:11.831161 node>1 dst>224.1.2.3/6003 inst>55818 seq>385 DATA obj>55818 blk>4 seg>56 len>1056 
+trace>13:40:11.839198 node>1 dst>224.1.2.3/6003 inst>55818 seq>386 DATA obj>55818 blk>4 seg>57 len>1056 
+trace>13:40:11.848842 node>1 dst>224.1.2.3/6003 inst>55818 seq>387 DATA obj>55818 blk>4 seg>58 len>1056 
+trace>13:40:11.856024 node>1 dst>224.1.2.3/6003 inst>55818 seq>388 CMD(CC)  seq>63  rate>1017.578125 len>68 
+trace>13:40:11.856289 node>1 dst>224.1.2.3/6003 inst>55818 seq>389 DATA obj>55818 blk>4 seg>59 len>1056 
+trace>13:40:11.865045 node>1 dst>224.1.2.3/6003 inst>55818 seq>390 DATA obj>55818 blk>4 seg>60 len>1056 
+trace>13:40:11.875328 node>1 dst>224.1.2.3/6003 inst>55818 seq>391 DATA obj>55818 blk>5 seg>0 len>1056 
+trace>13:40:11.883356 node>1 dst>224.1.2.3/6003 inst>55818 seq>392 DATA obj>55818 blk>5 seg>1 len>1056 
+trace>13:40:11.892046 node>1 dst>224.1.2.3/6003 inst>55818 seq>393 DATA obj>55818 blk>5 seg>2 len>1056 
+trace>13:40:11.900152 node>1 dst>224.1.2.3/6003 inst>55818 seq>394 DATA obj>55818 blk>5 seg>3 len>1056 
+trace>13:40:11.907950 node>1 dst>224.1.2.3/6003 inst>55818 seq>395 DATA obj>55818 blk>5 seg>4 len>1056 
+trace>13:40:11.916534 node>1 dst>224.1.2.3/6003 inst>55818 seq>396 DATA obj>55818 blk>5 seg>5 len>1056 
+trace>13:40:11.924127 node>1 dst>224.1.2.3/6003 inst>55818 seq>397 DATA obj>55818 blk>5 seg>6 len>1056 
+trace>13:40:11.930850 node>1 dst>224.1.2.3/6003 inst>55818 seq>398 CMD(CC)  seq>64  rate>1017.578125 len>68 
+trace>13:40:11.931684 node>1 dst>224.1.2.3/6003 inst>55818 seq>399 DATA obj>55818 blk>5 seg>7 len>1056 
+trace>13:40:11.941034 node>1 dst>224.1.2.3/6003 inst>55818 seq>400 DATA obj>55818 blk>5 seg>8 len>1056 
+trace>13:40:11.946059 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.246600 ccLoss:0.001370 ccRate:1003.906250 kbps rtt:0.257225 len>36 (CLR)
+trace>13:40:11.948394 node>1 dst>224.1.2.3/6003 inst>55818 seq>401 DATA obj>55818 blk>5 seg>9 len>1056 
+trace>13:40:11.957359 node>1 dst>224.1.2.3/6003 inst>55818 seq>402 DATA obj>55818 blk>5 seg>10 len>1056 
+trace>13:40:11.965428 node>1 dst>224.1.2.3/6003 inst>55818 seq>403 DATA obj>55818 blk>5 seg>11 len>1056 
+trace>13:40:11.973851 node>1 dst>224.1.2.3/6003 inst>55818 seq>404 DATA obj>55818 blk>5 seg>12 len>1056 
+trace>13:40:11.982314 node>1 dst>224.1.2.3/6003 inst>55818 seq>405 DATA obj>55818 blk>5 seg>13 len>1056 
+trace>13:40:11.990830 node>1 dst>224.1.2.3/6003 inst>55818 seq>406 DATA obj>55818 blk>5 seg>14 len>1056 
+trace>13:40:11.999480 node>1 dst>224.1.2.3/6003 inst>55818 seq>407 DATA obj>55818 blk>5 seg>15 len>1056 
+trace>13:40:12.007964 node>1 dst>224.1.2.3/6003 inst>55818 seq>408 DATA obj>55818 blk>5 seg>16 len>1056 
+trace>13:40:12.016439 node>1 dst>224.1.2.3/6003 inst>55818 seq>409 CMD(CC)  seq>65  rate>990.234375 len>68 
+trace>13:40:12.017004 node>1 dst>224.1.2.3/6003 inst>55818 seq>410 DATA obj>55818 blk>5 seg>17 len>1056 
+trace>13:40:12.026116 node>1 dst>224.1.2.3/6003 inst>55818 seq>411 DATA obj>55818 blk>5 seg>18 len>1056 
+trace>13:40:12.034742 node>1 dst>224.1.2.3/6003 inst>55818 seq>412 DATA obj>55818 blk>5 seg>19 len>1056 
+trace>13:40:12.035876 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.246600 ccLoss:0.001370 ccRate:1001.953125 kbps rtt:0.262328 len>36 (CLR)
+trace>13:40:12.042793 node>1 dst>224.1.2.3/6003 inst>55818 seq>413 DATA obj>55818 blk>5 seg>20 len>1056 
+trace>13:40:12.052132 node>1 dst>224.1.2.3/6003 inst>55818 seq>414 DATA obj>55818 blk>5 seg>21 len>1056 
+trace>13:40:12.061246 node>1 dst>224.1.2.3/6003 inst>55818 seq>415 DATA obj>55818 blk>5 seg>22 len>1056 
+trace>13:40:12.069419 node>1 dst>224.1.2.3/6003 inst>55818 seq>416 DATA obj>55818 blk>5 seg>23 len>1056 
+trace>13:40:12.078527 node>1 dst>224.1.2.3/6003 inst>55818 seq>417 DATA obj>55818 blk>5 seg>24 len>1056 
+trace>13:40:12.087641 node>1 dst>224.1.2.3/6003 inst>55818 seq>418 DATA obj>55818 blk>5 seg>25 len>1056 
+trace>13:40:12.095821 node>1 dst>224.1.2.3/6003 inst>55818 seq>419 CMD(CC)  seq>66  rate>978.515625 len>60 
+trace>13:40:12.095977 node>1 dst>224.1.2.3/6003 inst>55818 seq>420 DATA obj>55818 blk>5 seg>26 len>1056 
+trace>13:40:12.105404 node>1 dst>224.1.2.3/6003 inst>55818 seq>421 DATA obj>55818 blk>5 seg>27 len>1056 
+trace>13:40:12.112084 node>1 dst>224.1.2.3/6003 inst>55818 seq>422 DATA obj>55818 blk>5 seg>28 len>1056 
+trace>13:40:12.121647 node>1 dst>224.1.2.3/6003 inst>55818 seq>423 DATA obj>55818 blk>5 seg>29 len>1056 
+trace>13:40:12.125154 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.246600 ccLoss:0.001370 ccRate:1000.000000 kbps rtt:0.269119 len>36 (CLR)
+trace>13:40:12.130215 node>1 dst>224.1.2.3/6003 inst>55818 seq>424 DATA obj>55818 blk>5 seg>30 len>1056 
+trace>13:40:12.139014 node>1 dst>224.1.2.3/6003 inst>55818 seq>425 DATA obj>55818 blk>5 seg>31 len>1056 
+trace>13:40:12.149785 node>1 dst>224.1.2.3/6003 inst>55818 seq>426 DATA obj>55818 blk>5 seg>32 len>1056 
+trace>13:40:12.156161 node>1 dst>224.1.2.3/6003 inst>55818 seq>427 DATA obj>55818 blk>5 seg>33 len>1056 
+trace>13:40:12.166286 node>1 dst>224.1.2.3/6003 inst>55818 seq>428 DATA obj>55818 blk>5 seg>34 len>1056 
+trace>13:40:12.173283 node>1 dst>224.1.2.3/6003 inst>55818 seq>429 DATA obj>55818 blk>5 seg>35 len>1056 
+trace>13:40:12.182571 node>1 dst>224.1.2.3/6003 inst>55818 seq>430 CMD(CC)  seq>67  rate>962.890625 len>60 
+trace>13:40:12.182611 node>1 dst>224.1.2.3/6003 inst>55818 seq>431 DATA obj>55818 blk>5 seg>36 len>1056 
+trace>13:40:12.193335 node>1 dst>224.1.2.3/6003 inst>55818 seq>432 DATA obj>55818 blk>5 seg>37 len>1056 
+trace>13:40:12.201089 node>1 dst>224.1.2.3/6003 inst>55818 seq>433 DATA obj>55818 blk>5 seg>38 len>1056 
+trace>13:40:12.203777 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.246600 ccLoss:0.001370 ccRate:996.093750 kbps rtt:0.272928 len>36 (CLR)
+trace>13:40:12.208871 node>1 dst>224.1.2.3/6003 inst>55818 seq>434 DATA obj>55818 blk>5 seg>39 len>1056 
+trace>13:40:12.219058 node>1 dst>224.1.2.3/6003 inst>55818 seq>435 DATA obj>55818 blk>5 seg>40 len>1056 
+trace>13:40:12.226298 node>1 dst>224.1.2.3/6003 inst>55818 seq>436 DATA obj>55818 blk>5 seg>41 len>1056 
+trace>13:40:12.236966 node>1 dst>224.1.2.3/6003 inst>55818 seq>437 DATA obj>55818 blk>5 seg>42 len>1056 
+trace>13:40:12.245091 node>1 dst>224.1.2.3/6003 inst>55818 seq>438 DATA obj>55818 blk>5 seg>43 len>1056 
+trace>13:40:12.253391 node>1 dst>224.1.2.3/6003 inst>55818 seq>439 DATA obj>55818 blk>5 seg>44 len>1056 
+trace>13:40:12.261854 node>1 dst>224.1.2.3/6003 inst>55818 seq>440 CMD(CC)  seq>68  rate>953.125000 len>60 
+trace>13:40:12.262420 node>1 dst>224.1.2.3/6003 inst>55818 seq>441 DATA obj>55818 blk>5 seg>45 len>1056 
+trace>13:40:12.272215 node>1 dst>224.1.2.3/6003 inst>55818 seq>442 DATA obj>55818 blk>5 seg>46 len>1056 
+trace>13:40:12.280299 node>1 dst>224.1.2.3/6003 inst>55818 seq>443 DATA obj>55818 blk>5 seg>47 len>1056 
+trace>13:40:12.289318 node>1 dst>224.1.2.3/6003 inst>55818 seq>444 DATA obj>55818 blk>5 seg>48 len>1056 
+trace>13:40:12.291753 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.246600 ccLoss:0.001370 ccRate:996.093750 kbps rtt:0.275320 len>36 (CLR)
+trace>13:40:12.299473 node>1 dst>224.1.2.3/6003 inst>55818 seq>445 DATA obj>55818 blk>5 seg>49 len>1056 
+trace>13:40:12.308159 node>1 dst>224.1.2.3/6003 inst>55818 seq>446 DATA obj>55818 blk>5 seg>50 len>1056 
+trace>13:40:12.316986 node>1 dst>224.1.2.3/6003 inst>55818 seq>447 DATA obj>55818 blk>5 seg>51 len>1056 
+trace>13:40:12.326083 node>1 dst>224.1.2.3/6003 inst>55818 seq>448 DATA obj>55818 blk>5 seg>52 len>1056 
+trace>13:40:12.334567 node>1 dst>224.1.2.3/6003 inst>55818 seq>449 DATA obj>55818 blk>5 seg>53 len>1056 
+trace>13:40:12.343362 node>1 dst>224.1.2.3/6003 inst>55818 seq>450 DATA obj>55818 blk>5 seg>54 len>1056 
+trace>13:40:12.352192 node>1 dst>224.1.2.3/6003 inst>55818 seq>451 CMD(CC)  seq>69  rate>945.312500 len>60 
+trace>13:40:12.352267 node>1 dst>224.1.2.3/6003 inst>55818 seq>452 DATA obj>55818 blk>5 seg>55 len>1056 
+trace>13:40:12.361233 node>1 dst>224.1.2.3/6003 inst>55818 seq>453 DATA obj>55818 blk>5 seg>56 len>1056 
+trace>13:40:12.370343 node>1 dst>224.1.2.3/6003 inst>55818 seq>454 DATA obj>55818 blk>5 seg>57 len>1056 
+trace>13:40:12.371788 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.001370 ccRate:919.921875 kbps rtt:0.275946 len>36 (CLR)
+trace>13:40:12.378696 node>1 dst>224.1.2.3/6003 inst>55818 seq>455 DATA obj>55818 blk>5 seg>58 len>1056 
+trace>13:40:12.387740 node>1 dst>224.1.2.3/6003 inst>55818 seq>456 DATA obj>55818 blk>5 seg>59 len>1056 
+trace>13:40:12.390224 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.001940 ccRate:783.007812 kbps rtt:0.275171 len>36 (CLR)
+trace>13:40:12.397107 node>1 dst>224.1.2.3/6003 inst>55818 seq>457 DATA obj>55818 blk>5 seg>60 len>1056 
+trace>13:40:12.408464 node>1 dst>224.1.2.3/6003 inst>55818 seq>458 DATA obj>55818 blk>6 seg>0 len>1056 
+trace>13:40:12.418299 node>1 dst>224.1.2.3/6003 inst>55818 seq>459 DATA obj>55818 blk>6 seg>1 len>1056 
+trace>13:40:12.429546 node>1 dst>224.1.2.3/6003 inst>55818 seq>460 CMD(CC)  seq>70  rate>785.546875 len>60 
+trace>13:40:12.429577 node>1 dst>224.1.2.3/6003 inst>55818 seq>461 DATA obj>55818 blk>6 seg>2 len>1056 
+trace>13:40:12.440369 node>1 dst>224.1.2.3/6003 inst>55818 seq>462 DATA obj>55818 blk>6 seg>3 len>1056 
+trace>13:40:12.451940 node>1 dst>224.1.2.3/6003 inst>55818 seq>463 DATA obj>55818 blk>6 seg>4 len>1056 
+trace>13:40:12.451950 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.001940 ccRate:767.578125 kbps rtt:0.269373 len>36 (CLR)
+trace>13:40:12.461820 node>1 dst>224.1.2.3/6003 inst>55818 seq>464 DATA obj>55818 blk>6 seg>5 len>1056 
+trace>13:40:12.473549 node>1 dst>224.1.2.3/6003 inst>55818 seq>465 DATA obj>55818 blk>6 seg>6 len>1056 
+trace>13:40:12.483330 node>1 dst>224.1.2.3/6003 inst>55818 seq>466 DATA obj>55818 blk>6 seg>7 len>1056 
+trace>13:40:12.494176 node>1 dst>224.1.2.3/6003 inst>55818 seq>467 DATA obj>55818 blk>6 seg>8 len>1056 
+trace>13:40:12.509592 node>1 dst>224.1.2.3/6003 inst>55818 seq>468 DATA obj>55818 blk>6 seg>9 len>1056 
+trace>13:40:12.515822 node>1 dst>224.1.2.3/6003 inst>55818 seq>469 CMD(CC)  seq>71  rate>785.546875 len>60 
+trace>13:40:12.516259 node>1 dst>224.1.2.3/6003 inst>55818 seq>470 DATA obj>55818 blk>6 seg>10 len>1056 
+trace>13:40:12.529610 node>1 dst>224.1.2.3/6003 inst>55818 seq>471 DATA obj>55818 blk>6 seg>11 len>1056 
+trace>13:40:12.534104 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.001940 ccRate:766.601562 kbps rtt:0.272265 len>36 (CLR)
+trace>13:40:12.538844 node>1 dst>224.1.2.3/6003 inst>55818 seq>472 DATA obj>55818 blk>6 seg>12 len>1056 
+trace>13:40:12.549275 node>1 dst>224.1.2.3/6003 inst>55818 seq>473 DATA obj>55818 blk>6 seg>13 len>1056 
+trace>13:40:12.563367 node>1 dst>224.1.2.3/6003 inst>55818 seq>474 DATA obj>55818 blk>6 seg>14 len>1056 
+trace>13:40:12.573134 node>1 dst>224.1.2.3/6003 inst>55818 seq>475 DATA obj>55818 blk>6 seg>15 len>1056 
+trace>13:40:12.583043 node>1 dst>224.1.2.3/6003 inst>55818 seq>476 DATA obj>55818 blk>6 seg>16 len>1056 
+trace>13:40:12.594053 node>1 dst>224.1.2.3/6003 inst>55818 seq>477 DATA obj>55818 blk>6 seg>17 len>1056 
+trace>13:40:12.602674 node>1 dst>224.1.2.3/6003 inst>55818 seq>478 CMD(CC)  seq>72  rate>782.031250 len>60 
+trace>13:40:12.603170 node>1 dst>224.1.2.3/6003 inst>55818 seq>479 DATA obj>55818 blk>6 seg>18 len>1056 
+trace>13:40:12.615729 node>1 dst>224.1.2.3/6003 inst>55818 seq>480 DATA obj>55818 blk>6 seg>19 len>1056 
+trace>13:40:12.622620 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.001940 ccRate:768.945312 kbps rtt:0.270398 len>36 (CLR)
+trace>13:40:12.625601 node>1 dst>224.1.2.3/6003 inst>55818 seq>481 DATA obj>55818 blk>6 seg>20 len>1056 
+trace>13:40:12.638405 node>1 dst>224.1.2.3/6003 inst>55818 seq>482 DATA obj>55818 blk>6 seg>21 len>1056 
+trace>13:40:12.646728 node>1 dst>224.1.2.3/6003 inst>55818 seq>483 DATA obj>55818 blk>6 seg>22 len>1056 
+trace>13:40:12.658518 node>1 dst>224.1.2.3/6003 inst>55818 seq>484 DATA obj>55818 blk>6 seg>23 len>1056 
+trace>13:40:12.668994 node>1 dst>224.1.2.3/6003 inst>55818 seq>485 DATA obj>55818 blk>6 seg>24 len>1056 
+trace>13:40:12.680028 node>1 dst>224.1.2.3/6003 inst>55818 seq>486 DATA obj>55818 blk>6 seg>25 len>1056 
+trace>13:40:12.689711 node>1 dst>224.1.2.3/6003 inst>55818 seq>487 CMD(CC)  seq>73  rate>782.617188 len>60 
+trace>13:40:12.690167 node>1 dst>224.1.2.3/6003 inst>55818 seq>488 DATA obj>55818 blk>6 seg>26 len>1056 
+trace>13:40:12.691494 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.001940 ccRate:764.257812 kbps rtt:0.261916 len>36 (CLR)
+trace>13:40:12.701321 node>1 dst>224.1.2.3/6003 inst>55818 seq>489 DATA obj>55818 blk>6 seg>27 len>1056 
+trace>13:40:12.711776 node>1 dst>224.1.2.3/6003 inst>55818 seq>490 DATA obj>55818 blk>6 seg>28 len>1056 
+trace>13:40:12.723564 node>1 dst>224.1.2.3/6003 inst>55818 seq>491 DATA obj>55818 blk>6 seg>29 len>1056 
+trace>13:40:12.733131 node>1 dst>224.1.2.3/6003 inst>55818 seq>492 DATA obj>55818 blk>6 seg>30 len>1056 
+trace>13:40:12.743803 node>1 dst>224.1.2.3/6003 inst>55818 seq>493 DATA obj>55818 blk>6 seg>31 len>1056 
+trace>13:40:12.754227 node>1 dst>224.1.2.3/6003 inst>55818 seq>494 DATA obj>55818 blk>6 seg>32 len>1056 
+trace>13:40:12.763724 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.001940 ccRate:761.328125 kbps rtt:0.247883 len>36 (CLR)
+trace>13:40:12.765225 node>1 dst>224.1.2.3/6003 inst>55818 seq>495 DATA obj>55818 blk>6 seg>33 len>1056 
+trace>13:40:12.776643 node>1 dst>224.1.2.3/6003 inst>55818 seq>496 DATA obj>55818 blk>6 seg>34 len>1056 
+trace>13:40:12.786267 node>1 dst>224.1.2.3/6003 inst>55818 seq>497 CMD(CC)  seq>74  rate>822.265625 len>60 
+trace>13:40:12.786405 node>1 dst>224.1.2.3/6003 inst>55818 seq>498 DATA obj>55818 blk>6 seg>35 len>1056 
+trace>13:40:12.796274 node>1 dst>224.1.2.3/6003 inst>55818 seq>499 DATA obj>55818 blk>6 seg>36 len>1056 
+trace>13:40:12.806537 node>1 dst>224.1.2.3/6003 inst>55818 seq>500 DATA obj>55818 blk>6 seg>37 len>1056 
+trace>13:40:12.817322 node>1 dst>224.1.2.3/6003 inst>55818 seq>501 DATA obj>55818 blk>6 seg>38 len>1056 
+trace>13:40:12.821097 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.114300 ccLoss:0.014468 ccRate:586.132812 kbps rtt:0.125033 len>36 
+trace>13:40:12.827227 node>1 dst>224.1.2.3/6003 inst>55818 seq>502 DATA obj>55818 blk>6 seg>39 len>1056 
+trace>13:40:12.834354 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.001940 ccRate:759.570312 kbps rtt:0.231675 len>36 (CLR)
+trace>13:40:12.840731 node>1 dst>224.1.2.3/6003 inst>55818 seq>503 DATA obj>55818 blk>6 seg>40 len>1056 
+trace>13:40:12.845096 node>1 src>10.0.0.4/50274 inst>55818 ACK(CC) ccRtt:0.123400 ccLoss:0.001955 ccRate:1644.531250 kbps rtt:0.236936 len>36 
+trace>13:40:12.854983 node>1 dst>224.1.2.3/6003 inst>55818 seq>504 DATA obj>55818 blk>6 seg>41 len>1056 
+trace>13:40:12.867937 node>1 dst>224.1.2.3/6003 inst>55818 seq>505 CMD(CC)  seq>75  rate>619.921875 len>68 
+trace>13:40:12.868820 node>1 dst>224.1.2.3/6003 inst>55818 seq>506 DATA obj>55818 blk>6 seg>42 len>1056 
+trace>13:40:12.883785 node>1 dst>224.1.2.3/6003 inst>55818 seq>507 DATA obj>55818 blk>6 seg>43 len>1056 
+trace>13:40:12.896094 node>1 dst>224.1.2.3/6003 inst>55818 seq>508 DATA obj>55818 blk>6 seg>44 len>1056 
+trace>13:40:12.905739 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.001940 ccRate:758.398438 kbps rtt:0.216016 len>36 (CLR)
+trace>13:40:12.911339 node>1 dst>224.1.2.3/6003 inst>55818 seq>509 DATA obj>55818 blk>6 seg>45 len>1056 
+trace>13:40:12.923392 node>1 dst>224.1.2.3/6003 inst>55818 seq>510 CMD(CC)  seq>76  rate>619.921875 len>68 
+trace>13:40:12.924259 node>1 dst>224.1.2.3/6003 inst>55818 seq>511 DATA obj>55818 blk>6 seg>46 len>1056 
+trace>13:40:12.940023 node>1 dst>224.1.2.3/6003 inst>55818 seq>512 DATA obj>55818 blk>6 seg>47 len>1056 
+trace>13:40:12.951515 node>1 dst>224.1.2.3/6003 inst>55818 seq>513 DATA obj>55818 blk>6 seg>48 len>1056 
+trace>13:40:12.958626 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.114300 ccLoss:0.012048 ccRate:648.632812 kbps rtt:0.090715 len>36 (CLR)
+trace>13:40:12.965916 node>1 dst>224.1.2.3/6003 inst>55818 seq>514 DATA obj>55818 blk>6 seg>49 len>1056 
+trace>13:40:12.976138 node>1 dst>224.1.2.3/6003 inst>55818 seq>515 CMD(CC)  seq>77  rate>766.992188 len>68 
+trace>13:40:12.976760 node>1 dst>224.1.2.3/6003 inst>55818 seq>516 DATA obj>55818 blk>6 seg>50 len>1056 
+trace>13:40:12.986251 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.001940 ccRate:761.132812 kbps rtt:0.200007 len>36 (CLR)
+trace>13:40:12.987986 node>1 dst>224.1.2.3/6003 inst>55818 seq>517 DATA obj>55818 blk>6 seg>51 len>1056 
+trace>13:40:12.995633 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.114300 ccLoss:0.011364 ccRate:657.812500 kbps rtt:0.072239 len>36 (CLR)
+trace>13:40:13.000136 node>1 dst>224.1.2.3/6003 inst>55818 seq>518 DATA obj>55818 blk>6 seg>52 len>1056 
+trace>13:40:13.009547 node>1 dst>224.1.2.3/6003 inst>55818 seq>519 DATA obj>55818 blk>6 seg>53 len>1056 
+trace>13:40:13.018943 node>1 dst>224.1.2.3/6003 inst>55818 seq>520 DATA obj>55818 blk>6 seg>54 len>1056 
+trace>13:40:13.028522 node>1 dst>224.1.2.3/6003 inst>55818 seq>521 DATA obj>55818 blk>6 seg>55 len>1056 
+trace>13:40:13.030677 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.114300 ccLoss:0.010753 ccRate:668.750000 kbps rtt:0.054555 len>36 (CLR)
+trace>13:40:13.037812 node>1 dst>224.1.2.3/6003 inst>55818 seq>522 CMD(CC)  seq>78  rate>898.437500 len>60 
+trace>13:40:13.037967 node>1 dst>224.1.2.3/6003 inst>55818 seq>523 DATA obj>55818 blk>6 seg>56 len>1056 
+trace>13:40:13.045103 node>1 dst>224.1.2.3/6003 inst>55818 seq>524 DATA obj>55818 blk>6 seg>57 len>1056 
+trace>13:40:13.052309 node>1 dst>224.1.2.3/6003 inst>55818 seq>525 DATA obj>55818 blk>6 seg>58 len>1056 
+trace>13:40:13.060387 node>1 dst>224.1.2.3/6003 inst>55818 seq>526 DATA obj>55818 blk>6 seg>59 len>1056 
+trace>13:40:13.067687 node>1 dst>224.1.2.3/6003 inst>55818 seq>527 DATA obj>55818 blk>6 seg>60 len>1056 
+trace>13:40:13.075577 node>1 dst>224.1.2.3/6003 inst>55818 seq>528 DATA obj>55818 blk>7 seg>0 len>1056 
+trace>13:40:13.083257 node>1 dst>224.1.2.3/6003 inst>55818 seq>529 CMD(CC)  seq>79  rate>1095.703125 len>60 
+trace>13:40:13.083468 node>1 dst>224.1.2.3/6003 inst>55818 seq>530 DATA obj>55818 blk>7 seg>1 len>1056 
+trace>13:40:13.083492 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.105800 ccLoss:0.010000 ccRate:754.687500 kbps rtt:0.045675 len>36 (CLR)
+trace>13:40:13.091333 node>1 dst>224.1.2.3/6003 inst>55818 seq>531 DATA obj>55818 blk>7 seg>2 len>1056 
+trace>13:40:13.098325 node>1 dst>224.1.2.3/6003 inst>55818 seq>532 DATA obj>55818 blk>7 seg>3 len>1056 
+trace>13:40:13.104740 node>1 dst>224.1.2.3/6003 inst>55818 seq>533 DATA obj>55818 blk>7 seg>4 len>1056 
+trace>13:40:13.111292 node>1 dst>224.1.2.3/6003 inst>55818 seq>534 DATA obj>55818 blk>7 seg>5 len>1056 
+trace>13:40:13.118682 node>1 dst>224.1.2.3/6003 inst>55818 seq>535 DATA obj>55818 blk>7 seg>6 len>1056 
+trace>13:40:13.125073 node>1 dst>224.1.2.3/6003 inst>55818 seq>536 DATA obj>55818 blk>7 seg>7 len>1056 
+trace>13:40:13.131120 node>1 dst>224.1.2.3/6003 inst>55818 seq>537 CMD(CC)  seq>80  rate>1267.578125 len>60 
+trace>13:40:13.131655 node>1 dst>224.1.2.3/6003 inst>55818 seq>538 DATA obj>55818 blk>7 seg>8 len>1056 
+trace>13:40:13.138207 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.105800 ccLoss:0.009346 ccRate:785.546875 kbps rtt:0.054938 len>36 (CLR)
+trace>13:40:13.138349 node>1 dst>224.1.2.3/6003 inst>55818 seq>539 DATA obj>55818 blk>7 seg>9 len>1056 
+trace>13:40:13.145275 node>1 dst>224.1.2.3/6003 inst>55818 seq>540 DATA obj>55818 blk>7 seg>10 len>1056 
+trace>13:40:13.152556 node>1 dst>224.1.2.3/6003 inst>55818 seq>541 DATA obj>55818 blk>7 seg>11 len>1056 
+trace>13:40:13.159018 node>1 dst>224.1.2.3/6003 inst>55818 seq>542 DATA obj>55818 blk>7 seg>12 len>1056 
+trace>13:40:13.166570 node>1 dst>224.1.2.3/6003 inst>55818 seq>543 DATA obj>55818 blk>7 seg>13 len>1056 
+trace>13:40:13.173556 node>1 dst>224.1.2.3/6003 inst>55818 seq>544 DATA obj>55818 blk>7 seg>14 len>1056 
+trace>13:40:13.180671 node>1 dst>224.1.2.3/6003 inst>55818 seq>545 DATA obj>55818 blk>7 seg>15 len>1056 
+trace>13:40:13.186661 node>1 dst>224.1.2.3/6003 inst>55818 seq>546 DATA obj>55818 blk>7 seg>16 len>1056 
+trace>13:40:13.194379 node>1 dst>224.1.2.3/6003 inst>55818 seq>547 DATA obj>55818 blk>7 seg>17 len>1056 
+trace>13:40:13.200962 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.097980 ccLoss:0.008696 ccRate:890.625000 kbps rtt:0.069846 len>36 (CLR)
+trace>13:40:13.201167 node>1 dst>224.1.2.3/6003 inst>55818 seq>548 DATA obj>55818 blk>7 seg>18 len>1056 
+trace>13:40:13.207820 node>1 dst>224.1.2.3/6003 inst>55818 seq>549 DATA obj>55818 blk>7 seg>19 len>1056 
+trace>13:40:13.215058 node>1 dst>224.1.2.3/6003 inst>55818 seq>550 DATA obj>55818 blk>7 seg>20 len>1056 
+trace>13:40:13.222294 node>1 dst>224.1.2.3/6003 inst>55818 seq>551 DATA obj>55818 blk>7 seg>21 len>1056 
+trace>13:40:13.230398 node>1 dst>224.1.2.3/6003 inst>55818 seq>552 CMD(CC)  seq>81  rate>1158.203125 len>52 
+trace>13:40:13.230553 node>1 dst>224.1.2.3/6003 inst>55818 seq>553 DATA obj>55818 blk>7 seg>22 len>1056 
+trace>13:40:13.237237 node>1 dst>224.1.2.3/6003 inst>55818 seq>554 DATA obj>55818 blk>7 seg>23 len>1056 
+trace>13:40:13.244739 node>1 dst>224.1.2.3/6003 inst>55818 seq>555 DATA obj>55818 blk>7 seg>24 len>1056 
+trace>13:40:13.251717 node>1 src>10.0.0.2/35163 inst>55818 NACK ccRtt:0.097980 ccLoss:0.000009 ccRate:1048.828125 kbps rtt:0.069021 len>48 (CLR)
+trace>13:40:13.251857 node>1 dst>224.1.2.3/6003 inst>55818 seq>556 DATA obj>55818 blk>7 seg>25 len>1056 
+trace>13:40:13.259147 node>1 dst>224.1.2.3/6003 inst>55818 seq>557 DATA obj>55818 blk>7 seg>26 len>1056 
+trace>13:40:13.266565 node>1 dst>224.1.2.3/6003 inst>55818 seq>558 DATA obj>55818 blk>7 seg>27 len>1056 
+trace>13:40:13.274053 node>1 dst>224.1.2.3/6003 inst>55818 seq>559 DATA obj>55818 blk>7 seg>28 len>1056 
+trace>13:40:13.281664 node>1 dst>224.1.2.3/6003 inst>55818 seq>560 DATA obj>55818 blk>7 seg>29 len>1056 
+trace>13:40:13.288574 node>1 dst>224.1.2.3/6003 inst>55818 seq>561 DATA obj>55818 blk>7 seg>30 len>1056 
+trace>13:40:13.295757 node>1 dst>224.1.2.3/6003 inst>55818 seq>562 DATA obj>55818 blk>7 seg>31 len>1056 
+trace>13:40:13.302992 node>1 dst>224.1.2.3/6003 inst>55818 seq>563 DATA obj>55818 blk>7 seg>32 len>1056 
+trace>13:40:13.311010 node>1 dst>224.1.2.3/6003 inst>55818 seq>564 DATA obj>55818 blk>7 seg>33 len>1056 
+trace>13:40:13.317382 node>1 dst>224.1.2.3/6003 inst>55818 seq>565 CMD(CC)  seq>82  rate>1158.203125 len>52 
+trace>13:40:13.317767 node>1 dst>224.1.2.3/6003 inst>55818 seq>566 DATA obj>55818 blk>7 seg>34 len>1056 
+trace>13:40:13.322953 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.090720 ccLoss:0.007692 ccRate:1072.265625 kbps rtt:0.092549 len>36 (CLR)
+trace>13:40:13.325458 node>1 dst>224.1.2.3/6003 inst>55818 seq>567 DATA obj>55818 blk>7 seg>35 len>1056 
+trace>13:40:13.333329 node>1 dst>224.1.2.3/6003 inst>55818 seq>568 DATA obj>55818 blk>7 seg>36 len>1056 
+trace>13:40:13.340912 node>1 dst>224.1.2.3/6003 inst>55818 seq>569 DATA obj>55818 blk>7 seg>37 len>1056 
+trace>13:40:13.348518 node>1 dst>224.1.2.3/6003 inst>55818 seq>570 DATA obj>55818 blk>7 seg>38 len>1056 
+trace>13:40:13.356205 node>1 dst>224.1.2.3/6003 inst>55818 seq>571 DATA obj>55818 blk>7 seg>39 len>1056 
+trace>13:40:13.363817 node>1 dst>224.1.2.3/6003 inst>55818 seq>572 DATA obj>55818 blk>7 seg>40 len>1056 
+trace>13:40:13.372198 node>1 dst>224.1.2.3/6003 inst>55818 seq>573 DATA obj>55818 blk>7 seg>41 len>1056 
+trace>13:40:13.380640 node>1 dst>224.1.2.3/6003 inst>55818 seq>574 DATA obj>55818 blk>7 seg>42 len>1056 
+trace>13:40:13.387888 node>1 dst>224.1.2.3/6003 inst>55818 seq>575 DATA obj>55818 blk>7 seg>43 len>1056 
+trace>13:40:13.394962 node>1 dst>224.1.2.3/6003 inst>55818 seq>576 DATA obj>55818 blk>7 seg>44 len>1056 
+trace>13:40:13.402828 node>1 dst>224.1.2.3/6003 inst>55818 seq>577 CMD(CC)  seq>83  rate>1089.843750 len>52 
+trace>13:40:13.402935 node>1 dst>224.1.2.3/6003 inst>55818 seq>578 DATA obj>55818 blk>7 seg>45 len>1056 
+trace>13:40:13.411039 node>1 dst>224.1.2.3/6003 inst>55818 seq>579 DATA obj>55818 blk>7 seg>46 len>1056 
+trace>13:40:13.418455 node>1 dst>224.1.2.3/6003 inst>55818 seq>580 DATA obj>55818 blk>7 seg>47 len>1056 
+trace>13:40:13.426344 node>1 dst>224.1.2.3/6003 inst>55818 seq>581 DATA obj>55818 blk>7 seg>48 len>1056 
+trace>13:40:13.430625 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.090720 ccLoss:0.006993 ccRate:1144.531250 kbps rtt:0.113248 len>36 (CLR)
+trace>13:40:13.434062 node>1 dst>224.1.2.3/6003 inst>55818 seq>582 DATA obj>55818 blk>7 seg>49 len>1056 
+trace>13:40:13.443031 node>1 dst>224.1.2.3/6003 inst>55818 seq>583 DATA obj>55818 blk>7 seg>50 len>1056 
+trace>13:40:13.450548 node>1 dst>224.1.2.3/6003 inst>55818 seq>584 DATA obj>55818 blk>7 seg>51 len>1056 
+trace>13:40:13.459224 node>1 dst>224.1.2.3/6003 inst>55818 seq>585 DATA obj>55818 blk>7 seg>52 len>1056 
+trace>13:40:13.467136 node>1 dst>224.1.2.3/6003 inst>55818 seq>586 DATA obj>55818 blk>7 seg>53 len>1056 
+trace>13:40:13.475043 node>1 dst>224.1.2.3/6003 inst>55818 seq>587 DATA obj>55818 blk>7 seg>54 len>1056 
+trace>13:40:13.483418 node>1 dst>224.1.2.3/6003 inst>55818 seq>588 DATA obj>55818 blk>7 seg>55 len>1056 
+trace>13:40:13.491975 node>1 dst>224.1.2.3/6003 inst>55818 seq>589 CMD(CC)  seq>84  rate>1031.250000 len>52 
+trace>13:40:13.492099 node>1 dst>224.1.2.3/6003 inst>55818 seq>590 DATA obj>55818 blk>7 seg>56 len>1056 
+trace>13:40:13.500735 node>1 dst>224.1.2.3/6003 inst>55818 seq>591 DATA obj>55818 blk>7 seg>57 len>1056 
+trace>13:40:13.508223 node>1 dst>224.1.2.3/6003 inst>55818 seq>592 DATA obj>55818 blk>7 seg>58 len>1056 
+trace>13:40:13.516507 node>1 dst>224.1.2.3/6003 inst>55818 seq>593 DATA obj>55818 blk>7 seg>59 len>1056 
+trace>13:40:13.524783 node>1 dst>224.1.2.3/6003 inst>55818 seq>594 DATA obj>55818 blk>7 seg>60 len>1056 
+trace>13:40:13.526255 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.090720 ccLoss:0.006452 ccRate:1199.218750 kbps rtt:0.123448 len>36 (CLR)
+trace>13:40:13.533136 node>1 dst>224.1.2.3/6003 inst>55818 seq>595 DATA obj>55818 blk>8 seg>0 len>1056 
+trace>13:40:13.541286 node>1 dst>224.1.2.3/6003 inst>55818 seq>596 DATA obj>55818 blk>8 seg>1 len>1056 
+trace>13:40:13.549941 node>1 dst>224.1.2.3/6003 inst>55818 seq>597 DATA obj>55818 blk>8 seg>2 len>1056 
+trace>13:40:13.558689 node>1 dst>224.1.2.3/6003 inst>55818 seq>598 DATA obj>55818 blk>8 seg>3 len>1056 
+trace>13:40:13.567752 node>1 dst>224.1.2.3/6003 inst>55818 seq>599 DATA obj>55818 blk>8 seg>4 len>1056 
+trace>13:40:13.575502 node>1 dst>224.1.2.3/6003 inst>55818 seq>600 DATA obj>55818 blk>8 seg>5 len>1056 
+trace>13:40:13.583458 node>1 dst>224.1.2.3/6003 inst>55818 seq>601 CMD(CC)  seq>85  rate>1017.578125 len>52 
+trace>13:40:13.583534 node>1 dst>224.1.2.3/6003 inst>55818 seq>602 DATA obj>55818 blk>8 seg>6 len>1056 
+trace>13:40:13.592247 node>1 dst>224.1.2.3/6003 inst>55818 seq>603 DATA obj>55818 blk>8 seg>7 len>1056 
+trace>13:40:13.600332 node>1 dst>224.1.2.3/6003 inst>55818 seq>604 DATA obj>55818 blk>8 seg>8 len>1056 
+trace>13:40:13.608545 node>1 dst>224.1.2.3/6003 inst>55818 seq>605 DATA obj>55818 blk>8 seg>9 len>1056 
+trace>13:40:13.616234 node>1 dst>224.1.2.3/6003 inst>55818 seq>606 DATA obj>55818 blk>8 seg>10 len>1056 
+trace>13:40:13.624120 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.090720 ccLoss:0.005988 ccRate:1251.953125 kbps rtt:0.132136 len>36 (CLR)
+trace>13:40:13.624652 node>1 dst>224.1.2.3/6003 inst>55818 seq>607 DATA obj>55818 blk>8 seg>11 len>1056 
+trace>13:40:13.633273 node>1 dst>224.1.2.3/6003 inst>55818 seq>608 DATA obj>55818 blk>8 seg>12 len>1056 
+trace>13:40:13.641399 node>1 dst>224.1.2.3/6003 inst>55818 seq>609 DATA obj>55818 blk>8 seg>13 len>1056 
+trace>13:40:13.649755 node>1 dst>224.1.2.3/6003 inst>55818 seq>610 DATA obj>55818 blk>8 seg>14 len>1056 
+trace>13:40:13.658185 node>1 dst>224.1.2.3/6003 inst>55818 seq>611 DATA obj>55818 blk>8 seg>15 len>1056 
+trace>13:40:13.666688 node>1 dst>224.1.2.3/6003 inst>55818 seq>612 DATA obj>55818 blk>8 seg>16 len>1056 
+trace>13:40:13.675049 node>1 dst>224.1.2.3/6003 inst>55818 seq>613 CMD(CC)  seq>86  rate>1005.859375 len>52 
+trace>13:40:13.675440 node>1 dst>224.1.2.3/6003 inst>55818 seq>614 DATA obj>55818 blk>8 seg>17 len>1056 
+trace>13:40:13.684649 node>1 dst>224.1.2.3/6003 inst>55818 seq>615 DATA obj>55818 blk>8 seg>18 len>1056 
+trace>13:40:13.692195 node>1 dst>224.1.2.3/6003 inst>55818 seq>616 DATA obj>55818 blk>8 seg>19 len>1056 
+trace>13:40:13.702345 node>1 dst>224.1.2.3/6003 inst>55818 seq>617 DATA obj>55818 blk>8 seg>20 len>1056 
+trace>13:40:13.709989 node>1 dst>224.1.2.3/6003 inst>55818 seq>618 DATA obj>55818 blk>8 seg>21 len>1056 
+trace>13:40:13.718484 node>1 dst>224.1.2.3/6003 inst>55818 seq>619 DATA obj>55818 blk>8 seg>22 len>1056 
+trace>13:40:13.722278 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.097980 ccLoss:0.005587 ccRate:1205.078125 kbps rtt:0.138802 len>36 (CLR)
+trace>13:40:13.727057 node>1 dst>224.1.2.3/6003 inst>55818 seq>620 DATA obj>55818 blk>8 seg>23 len>1056 
+trace>13:40:13.735844 node>1 dst>224.1.2.3/6003 inst>55818 seq>621 DATA obj>55818 blk>8 seg>24 len>1056 
+trace>13:40:13.744112 node>1 dst>224.1.2.3/6003 inst>55818 seq>622 DATA obj>55818 blk>8 seg>25 len>1056 
+trace>13:40:13.751200 node>1 dst>224.1.2.3/6003 inst>55818 seq>623 DATA obj>55818 blk>8 seg>26 len>1056 
+trace>13:40:13.760609 node>1 dst>224.1.2.3/6003 inst>55818 seq>624 DATA obj>55818 blk>8 seg>27 len>1056 
+trace>13:40:13.768181 node>1 dst>224.1.2.3/6003 inst>55818 seq>625 CMD(CC)  seq>87  rate>1000.000000 len>52 
+trace>13:40:13.768518 node>1 dst>224.1.2.3/6003 inst>55818 seq>626 DATA obj>55818 blk>8 seg>28 len>1056 
+trace>13:40:13.777924 node>1 dst>224.1.2.3/6003 inst>55818 seq>627 DATA obj>55818 blk>8 seg>29 len>1056 
+trace>13:40:13.786171 node>1 dst>224.1.2.3/6003 inst>55818 seq>628 DATA obj>55818 blk>8 seg>30 len>1056 
+trace>13:40:13.794489 node>1 dst>224.1.2.3/6003 inst>55818 seq>629 DATA obj>55818 blk>8 seg>31 len>1056 
+trace>13:40:13.802478 node>1 dst>224.1.2.3/6003 inst>55818 seq>630 DATA obj>55818 blk>8 seg>32 len>1056 
+trace>13:40:13.810748 node>1 dst>224.1.2.3/6003 inst>55818 seq>631 DATA obj>55818 blk>8 seg>33 len>1056 
+trace>13:40:13.818694 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.097980 ccLoss:0.005236 ccRate:1248.046875 kbps rtt:0.143611 len>36 (CLR)
+trace>13:40:13.819104 node>1 dst>224.1.2.3/6003 inst>55818 seq>632 CMD(CC)  seq>88  rate>1000.000000 len>52 
+trace>13:40:13.819730 node>1 dst>224.1.2.3/6003 inst>55818 seq>633 DATA obj>55818 blk>8 seg>34 len>1056 
+trace>13:40:13.828431 node>1 dst>224.1.2.3/6003 inst>55818 seq>634 DATA obj>55818 blk>8 seg>35 len>1056 
+trace>13:40:13.836918 node>1 dst>224.1.2.3/6003 inst>55818 seq>635 DATA obj>55818 blk>8 seg>36 len>1056 
+trace>13:40:13.845123 node>1 dst>224.1.2.3/6003 inst>55818 seq>636 DATA obj>55818 blk>8 seg>37 len>1056 
+trace>13:40:13.854387 node>1 dst>224.1.2.3/6003 inst>55818 seq>637 DATA obj>55818 blk>8 seg>38 len>1056 
+trace>13:40:13.855622 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.001940 ccRate:793.554688 kbps rtt:0.237201 len>36 
+trace>13:40:13.863289 node>1 dst>224.1.2.3/6003 inst>55818 seq>638 DATA obj>55818 blk>8 seg>39 len>1056 
+trace>13:40:13.872447 node>1 dst>224.1.2.3/6003 inst>55818 seq>639 CMD(CC)  seq>89  rate>847.656250 len>60 
+trace>13:40:13.872576 node>1 dst>224.1.2.3/6003 inst>55818 seq>640 DATA obj>55818 blk>8 seg>40 len>1056 
+trace>13:40:13.884415 node>1 dst>224.1.2.3/6003 inst>55818 seq>641 DATA obj>55818 blk>8 seg>41 len>1056 
+trace>13:40:13.892490 node>1 dst>224.1.2.3/6003 inst>55818 seq>642 DATA obj>55818 blk>8 seg>42 len>1056 
+trace>13:40:13.904364 node>1 dst>224.1.2.3/6003 inst>55818 seq>643 DATA obj>55818 blk>8 seg>43 len>1056 
+trace>13:40:13.913241 node>1 dst>224.1.2.3/6003 inst>55818 seq>644 DATA obj>55818 blk>8 seg>44 len>1056 
+trace>13:40:13.915869 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.105800 ccLoss:0.004926 ccRate:1195.312500 kbps rtt:0.147649 len>36 (CLR)
+trace>13:40:13.923275 node>1 dst>224.1.2.3/6003 inst>55818 seq>645 DATA obj>55818 blk>8 seg>45 len>1056 
+trace>13:40:13.932718 node>1 dst>224.1.2.3/6003 inst>55818 seq>646 DATA obj>55818 blk>8 seg>46 len>1056 
+trace>13:40:13.942500 node>1 dst>224.1.2.3/6003 inst>55818 seq>647 DATA obj>55818 blk>8 seg>47 len>1056 
+trace>13:40:13.952195 node>1 dst>224.1.2.3/6003 inst>55818 seq>648 CMD(CC)  seq>90  rate>847.656250 len>60 
+trace>13:40:13.952720 node>1 dst>224.1.2.3/6003 inst>55818 seq>649 DATA obj>55818 blk>8 seg>48 len>1056 
+trace>13:40:13.962829 node>1 dst>224.1.2.3/6003 inst>55818 seq>650 DATA obj>55818 blk>8 seg>49 len>1056 
+trace>13:40:13.972699 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.105800 ccLoss:0.004762 ccRate:1195.312500 kbps rtt:0.153585 len>36 (CLR)
+trace>13:40:13.972836 node>1 dst>224.1.2.3/6003 inst>55818 seq>651 DATA obj>55818 blk>8 seg>50 len>1056 
+trace>13:40:13.983137 node>1 dst>224.1.2.3/6003 inst>55818 seq>652 DATA obj>55818 blk>8 seg>51 len>1056 
+trace>13:40:13.994321 node>1 dst>224.1.2.3/6003 inst>55818 seq>653 DATA obj>55818 blk>8 seg>52 len>1056 
+trace>13:40:14.002974 node>1 dst>224.1.2.3/6003 inst>55818 seq>654 DATA obj>55818 blk>8 seg>53 len>1056 
+trace>13:40:14.012719 node>1 dst>224.1.2.3/6003 inst>55818 seq>655 DATA obj>55818 blk>8 seg>54 len>1056 
+trace>13:40:14.022594 node>1 dst>224.1.2.3/6003 inst>55818 seq>656 DATA obj>55818 blk>8 seg>55 len>1056 
+trace>13:40:14.033511 node>1 dst>224.1.2.3/6003 inst>55818 seq>657 DATA obj>55818 blk>8 seg>56 len>1056 
+trace>13:40:14.043691 node>1 dst>224.1.2.3/6003 inst>55818 seq>658 CMD(CC)  seq>91  rate>847.656250 len>60 
+trace>13:40:14.043817 node>1 dst>224.1.2.3/6003 inst>55818 seq>659 DATA obj>55818 blk>8 seg>57 len>1056 
+trace>13:40:14.053365 node>1 dst>224.1.2.3/6003 inst>55818 seq>660 DATA obj>55818 blk>8 seg>58 len>1056 
+trace>13:40:14.063122 node>1 dst>224.1.2.3/6003 inst>55818 seq>661 DATA obj>55818 blk>8 seg>59 len>1056 
+trace>13:40:14.073943 node>1 dst>224.1.2.3/6003 inst>55818 seq>662 DATA obj>55818 blk>8 seg>60 len>1056 
+trace>13:40:14.083128 node>1 dst>224.1.2.3/6003 inst>55818 seq>663 DATA obj>55818 blk>9 seg>0 len>1056 
+trace>13:40:14.093318 node>1 dst>224.1.2.3/6003 inst>55818 seq>664 DATA obj>55818 blk>9 seg>1 len>1056 
+trace>13:40:14.103047 node>1 dst>224.1.2.3/6003 inst>55818 seq>665 DATA obj>55818 blk>9 seg>2 len>1056 
+trace>13:40:14.113135 node>1 dst>224.1.2.3/6003 inst>55818 seq>666 DATA obj>55818 blk>9 seg>3 len>1056 
+trace>13:40:14.123884 node>1 dst>224.1.2.3/6003 inst>55818 seq>667 CMD(CC)  seq>92  rate>847.656250 len>60 
+trace>13:40:14.124020 node>1 dst>224.1.2.3/6003 inst>55818 seq>668 DATA obj>55818 blk>9 seg>4 len>1056 
+trace>13:40:14.125416 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.001940 ccRate:753.515625 kbps rtt:0.252955 len>36 (CLR)
+trace>13:40:14.133613 node>1 dst>224.1.2.3/6003 inst>55818 seq>669 DATA obj>55818 blk>9 seg>5 len>1056 
+trace>13:40:14.143717 node>1 dst>224.1.2.3/6003 inst>55818 seq>670 DATA obj>55818 blk>9 seg>6 len>1056 
+trace>13:40:14.154833 node>1 dst>224.1.2.3/6003 inst>55818 seq>671 DATA obj>55818 blk>9 seg>7 len>1056 
+trace>13:40:14.164544 node>1 dst>224.1.2.3/6003 inst>55818 seq>672 DATA obj>55818 blk>9 seg>8 len>1056 
+trace>13:40:14.174032 node>1 dst>224.1.2.3/6003 inst>55818 seq>673 DATA obj>55818 blk>9 seg>9 len>1056 
+trace>13:40:14.184565 node>1 dst>224.1.2.3/6003 inst>55818 seq>674 DATA obj>55818 blk>9 seg>10 len>1056 
+trace>13:40:14.194456 node>1 dst>224.1.2.3/6003 inst>55818 seq>675 DATA obj>55818 blk>9 seg>11 len>1056 
+trace>13:40:14.195499 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.001940 ccRate:754.687500 kbps rtt:0.243296 len>36 (CLR)
+trace>13:40:14.205182 node>1 dst>224.1.2.3/6003 inst>55818 seq>676 CMD(CC)  seq>93  rate>853.515625 len>52 
+trace>13:40:14.205323 node>1 dst>224.1.2.3/6003 inst>55818 seq>677 DATA obj>55818 blk>9 seg>12 len>1056 
+trace>13:40:14.216201 node>1 dst>224.1.2.3/6003 inst>55818 seq>678 DATA obj>55818 blk>9 seg>13 len>1056 
+trace>13:40:14.226634 node>1 dst>224.1.2.3/6003 inst>55818 seq>679 DATA obj>55818 blk>9 seg>14 len>1056 
+trace>13:40:14.234798 node>1 dst>224.1.2.3/6003 inst>55818 seq>680 DATA obj>55818 blk>9 seg>15 len>1056 
+trace>13:40:14.244687 node>1 dst>224.1.2.3/6003 inst>55818 seq>681 DATA obj>55818 blk>9 seg>16 len>1056 
+trace>13:40:14.255044 node>1 dst>224.1.2.3/6003 inst>55818 seq>682 DATA obj>55818 blk>9 seg>17 len>1056 
+trace>13:40:14.264665 node>1 dst>224.1.2.3/6003 inst>55818 seq>683 DATA obj>55818 blk>9 seg>18 len>1056 
+trace>13:40:14.273997 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.001940 ccRate:758.789062 kbps rtt:0.230297 len>36 (CLR)
+trace>13:40:14.274453 node>1 dst>224.1.2.3/6003 inst>55818 seq>684 DATA obj>55818 blk>9 seg>19 len>1056 
+trace>13:40:14.284306 node>1 dst>224.1.2.3/6003 inst>55818 seq>685 CMD(CC)  seq>94  rate>878.906250 len>52 
+trace>13:40:14.284435 node>1 dst>224.1.2.3/6003 inst>55818 seq>686 DATA obj>55818 blk>9 seg>20 len>1056 
+trace>13:40:14.294215 node>1 dst>224.1.2.3/6003 inst>55818 seq>687 DATA obj>55818 blk>9 seg>21 len>1056 
+trace>13:40:14.305037 node>1 dst>224.1.2.3/6003 inst>55818 seq>688 DATA obj>55818 blk>9 seg>22 len>1056 
+trace>13:40:14.314351 node>1 dst>224.1.2.3/6003 inst>55818 seq>689 DATA obj>55818 blk>9 seg>23 len>1056 
+trace>13:40:14.324034 node>1 dst>224.1.2.3/6003 inst>55818 seq>690 DATA obj>55818 blk>9 seg>24 len>1056 
+trace>13:40:14.332638 node>1 dst>224.1.2.3/6003 inst>55818 seq>691 DATA obj>55818 blk>9 seg>25 len>1056 
+trace>13:40:14.342350 node>1 dst>224.1.2.3/6003 inst>55818 seq>692 DATA obj>55818 blk>9 seg>26 len>1056 
+trace>13:40:14.345203 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.001940 ccRate:758.007812 kbps rtt:0.221316 len>36 (CLR)
+trace>13:40:14.352454 node>1 dst>224.1.2.3/6003 inst>55818 seq>693 DATA obj>55818 blk>9 seg>27 len>1056 
+trace>13:40:14.361618 node>1 dst>224.1.2.3/6003 inst>55818 seq>694 DATA obj>55818 blk>9 seg>28 len>1056 
+trace>13:40:14.371067 node>1 dst>224.1.2.3/6003 inst>55818 seq>695 CMD(CC)  seq>95  rate>900.390625 len>44 
+trace>13:40:14.371196 node>1 dst>224.1.2.3/6003 inst>55818 seq>696 DATA obj>55818 blk>9 seg>29 len>1056 
+trace>13:40:14.380689 node>1 dst>224.1.2.3/6003 inst>55818 seq>697 DATA obj>55818 blk>9 seg>30 len>1056 
+trace>13:40:14.390861 node>1 dst>224.1.2.3/6003 inst>55818 seq>698 DATA obj>55818 blk>9 seg>31 len>1056 
+trace>13:40:14.399974 node>1 dst>224.1.2.3/6003 inst>55818 seq>699 DATA obj>55818 blk>9 seg>32 len>1056 
+trace>13:40:14.408563 node>1 dst>224.1.2.3/6003 inst>55818 seq>700 DATA obj>55818 blk>9 seg>33 len>1056 
+trace>13:40:14.415477 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.266300 ccLoss:0.001940 ccRate:757.031250 kbps rtt:0.210295 len>36 (CLR)
+trace>13:40:14.418914 node>1 dst>224.1.2.3/6003 inst>55818 seq>701 DATA obj>55818 blk>9 seg>34 len>1056 
+trace>13:40:14.427972 node>1 dst>224.1.2.3/6003 inst>55818 seq>702 DATA obj>55818 blk>9 seg>35 len>1056 
+trace>13:40:14.437050 node>1 dst>224.1.2.3/6003 inst>55818 seq>703 DATA obj>55818 blk>9 seg>36 len>1056 
+trace>13:40:14.446303 node>1 dst>224.1.2.3/6003 inst>55818 seq>704 CMD(CC)  seq>96  rate>927.734375 len>44 
+trace>13:40:14.446427 node>1 dst>224.1.2.3/6003 inst>55818 seq>705 DATA obj>55818 blk>9 seg>37 len>1056 
+trace>13:40:14.455675 node>1 dst>224.1.2.3/6003 inst>55818 seq>706 DATA obj>55818 blk>9 seg>38 len>1056 
+trace>13:40:14.464997 node>1 dst>224.1.2.3/6003 inst>55818 seq>707 DATA obj>55818 blk>9 seg>39 len>1056 
+trace>13:40:14.473168 node>1 dst>224.1.2.3/6003 inst>55818 seq>708 DATA obj>55818 blk>9 seg>40 len>1056 
+trace>13:40:14.483508 node>1 dst>224.1.2.3/6003 inst>55818 seq>709 DATA obj>55818 blk>9 seg>41 len>1056 
+trace>13:40:14.489370 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.246600 ccLoss:0.001940 ccRate:816.406250 kbps rtt:0.205045 len>36 (CLR)
+trace>13:40:14.491524 node>1 dst>224.1.2.3/6003 inst>55818 seq>710 DATA obj>55818 blk>9 seg>42 len>1056 
+trace>13:40:14.501757 node>1 dst>224.1.2.3/6003 inst>55818 seq>711 DATA obj>55818 blk>9 seg>43 len>1056 
+trace>13:40:14.509298 node>1 dst>224.1.2.3/6003 inst>55818 seq>712 DATA obj>55818 blk>9 seg>44 len>1056 
+trace>13:40:14.520049 node>1 dst>224.1.2.3/6003 inst>55818 seq>713 DATA obj>55818 blk>9 seg>45 len>1056 
+trace>13:40:14.526887 node>1 dst>224.1.2.3/6003 inst>55818 seq>714 CMD(CC)  seq>97  rate>945.312500 len>44 
+trace>13:40:14.527469 node>1 dst>224.1.2.3/6003 inst>55818 seq>715 DATA obj>55818 blk>9 seg>46 len>1056 
+trace>13:40:14.536469 node>1 dst>224.1.2.3/6003 inst>55818 seq>716 DATA obj>55818 blk>9 seg>47 len>1056 
+trace>13:40:14.546051 node>1 dst>224.1.2.3/6003 inst>55818 seq>717 DATA obj>55818 blk>9 seg>48 len>1056 
+trace>13:40:14.554185 node>1 dst>224.1.2.3/6003 inst>55818 seq>718 DATA obj>55818 blk>9 seg>49 len>1056 
+trace>13:40:14.563412 node>1 dst>224.1.2.3/6003 inst>55818 seq>719 DATA obj>55818 blk>9 seg>50 len>1056 
+trace>13:40:14.567845 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.246600 ccLoss:0.001940 ccRate:820.312500 kbps rtt:0.196754 len>36 (CLR)
+trace>13:40:14.572326 node>1 dst>224.1.2.3/6003 inst>55818 seq>720 DATA obj>55818 blk>9 seg>51 len>1056 
+trace>13:40:14.581184 node>1 dst>224.1.2.3/6003 inst>55818 seq>721 DATA obj>55818 blk>9 seg>52 len>1056 
+trace>13:40:14.589342 node>1 dst>224.1.2.3/6003 inst>55818 seq>722 DATA obj>55818 blk>5 seg>61 len>1056 
+trace>13:40:14.599607 node>1 dst>224.1.2.3/6003 inst>55818 seq>723 DATA obj>55818 blk>9 seg>53 len>1056 
+trace>13:40:14.601913 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.114300 ccLoss:0.003460 ccRate:1361.328125 kbps rtt:0.095244 len>36 
+trace>13:40:14.607050 node>1 dst>224.1.2.3/6003 inst>55818 seq>724 CMD(CC)  seq>98  rate>972.656250 len>44 
+trace>13:40:14.607176 node>1 dst>224.1.2.3/6003 inst>55818 seq>725 DATA obj>55818 blk>9 seg>54 len>1056 
+trace>13:40:14.617518 node>1 dst>224.1.2.3/6003 inst>55818 seq>726 DATA obj>55818 blk>9 seg>55 len>1056 
+trace>13:40:14.624676 node>1 dst>224.1.2.3/6003 inst>55818 seq>727 DATA obj>55818 blk>9 seg>56 len>1056 
+trace>13:40:14.636298 node>1 dst>224.1.2.3/6003 inst>55818 seq>728 DATA obj>55818 blk>9 seg>57 len>1056 
+trace>13:40:14.637025 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.246600 ccLoss:0.001940 ccRate:818.359375 kbps rtt:0.190729 len>36 (CLR)
+trace>13:40:14.642639 node>1 dst>224.1.2.3/6003 inst>55818 seq>729 DATA obj>55818 blk>9 seg>58 len>1056 
+trace>13:40:14.651669 node>1 dst>224.1.2.3/6003 inst>55818 seq>730 DATA obj>55818 blk>9 seg>59 len>1056 
+trace>13:40:14.660291 node>1 dst>224.1.2.3/6003 inst>55818 seq>731 DATA obj>55818 blk>9 seg>60 len>1056 
+trace>13:40:14.669216 node>1 dst>224.1.2.3/6003 inst>55818 seq>732 DATA obj>55818 blk>10 seg>0 len>1056 
+trace>13:40:14.676344 node>1 dst>224.1.2.3/6003 inst>55818 seq>733 DATA obj>55818 blk>10 seg>1 len>1056 
+trace>13:40:14.685617 node>1 dst>224.1.2.3/6003 inst>55818 seq>734 CMD(CC)  seq>99  rate>996.093750 len>44 
+trace>13:40:14.685749 node>1 dst>224.1.2.3/6003 inst>55818 seq>735 DATA obj>55818 blk>10 seg>2 len>1056 
+trace>13:40:14.695117 node>1 dst>224.1.2.3/6003 inst>55818 seq>736 DATA obj>55818 blk>10 seg>3 len>1056 
+trace>13:40:14.703905 node>1 dst>224.1.2.3/6003 inst>55818 seq>737 DATA obj>55818 blk>10 seg>4 len>1056 
+trace>13:40:14.710626 node>1 dst>224.1.2.3/6003 inst>55818 seq>738 DATA obj>55818 blk>10 seg>5 len>1056 
+trace>13:40:14.717922 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.246600 ccLoss:0.001940 ccRate:820.312500 kbps rtt:0.191008 len>36 (CLR)
+trace>13:40:14.718833 node>1 dst>224.1.2.3/6003 inst>55818 seq>739 DATA obj>55818 blk>10 seg>6 len>1056 
+trace>13:40:14.728442 node>1 dst>224.1.2.3/6003 inst>55818 seq>740 DATA obj>55818 blk>10 seg>7 len>1056 
+trace>13:40:14.736734 node>1 dst>224.1.2.3/6003 inst>55818 seq>741 DATA obj>55818 blk>10 seg>8 len>1056 
+trace>13:40:14.744797 node>1 dst>224.1.2.3/6003 inst>55818 seq>742 DATA obj>55818 blk>10 seg>9 len>1056 
+trace>13:40:14.753080 node>1 dst>224.1.2.3/6003 inst>55818 seq>743 DATA obj>55818 blk>10 seg>10 len>1056 
+trace>13:40:14.761349 node>1 dst>224.1.2.3/6003 inst>55818 seq>744 CMD(CC)  seq>100  rate>1003.906250 len>44 
+trace>13:40:14.761483 node>1 dst>224.1.2.3/6003 inst>55818 seq>745 DATA obj>55818 blk>10 seg>11 len>1056 
+trace>13:40:14.769622 node>1 dst>224.1.2.3/6003 inst>55818 seq>746 DATA obj>55818 blk>10 seg>12 len>1056 
+trace>13:40:14.777880 node>1 dst>224.1.2.3/6003 inst>55818 seq>747 DATA obj>55818 blk>10 seg>13 len>1056 
+trace>13:40:14.786342 node>1 dst>224.1.2.3/6003 inst>55818 seq>748 DATA obj>55818 blk>10 seg>14 len>1056 
+trace>13:40:14.795095 node>1 dst>224.1.2.3/6003 inst>55818 seq>749 DATA obj>55818 blk>10 seg>15 len>1056 
+trace>13:40:14.798077 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.246600 ccLoss:0.001940 ccRate:822.265625 kbps rtt:0.190999 len>36 (CLR)
+trace>13:40:14.803473 node>1 dst>224.1.2.3/6003 inst>55818 seq>750 DATA obj>55818 blk>10 seg>16 len>1056 
+trace>13:40:14.811552 node>1 dst>224.1.2.3/6003 inst>55818 seq>751 DATA obj>55818 blk>10 seg>17 len>1056 
+trace>13:40:14.820040 node>1 dst>224.1.2.3/6003 inst>55818 seq>752 DATA obj>55818 blk>10 seg>18 len>1056 
+trace>13:40:14.829053 node>1 dst>224.1.2.3/6003 inst>55818 seq>753 DATA obj>55818 blk>10 seg>19 len>1056 
+trace>13:40:14.837540 node>1 dst>224.1.2.3/6003 inst>55818 seq>754 CMD(CC)  seq>101  rate>1011.718750 len>44 
+trace>13:40:14.837666 node>1 dst>224.1.2.3/6003 inst>55818 seq>755 DATA obj>55818 blk>10 seg>20 len>1056 
+trace>13:40:14.846283 node>1 dst>224.1.2.3/6003 inst>55818 seq>756 DATA obj>55818 blk>10 seg>21 len>1056 
+trace>13:40:14.854595 node>1 dst>224.1.2.3/6003 inst>55818 seq>757 DATA obj>55818 blk>10 seg>22 len>1056 
+trace>13:40:14.862355 node>1 dst>224.1.2.3/6003 inst>55818 seq>758 DATA obj>55818 blk>10 seg>23 len>1056 
+trace>13:40:14.870516 node>1 dst>224.1.2.3/6003 inst>55818 seq>759 DATA obj>55818 blk>10 seg>24 len>1056 
+trace>13:40:14.877919 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:888.671875 kbps rtt:0.192296 len>36 (CLR)
+trace>13:40:14.878803 node>1 dst>224.1.2.3/6003 inst>55818 seq>760 DATA obj>55818 blk>10 seg>25 len>1056 
+trace>13:40:14.887174 node>1 dst>224.1.2.3/6003 inst>55818 seq>761 DATA obj>55818 blk>10 seg>26 len>1056 
+trace>13:40:14.895845 node>1 dst>224.1.2.3/6003 inst>55818 seq>762 DATA obj>55818 blk>10 seg>27 len>1056 
+trace>13:40:14.903495 node>1 dst>224.1.2.3/6003 inst>55818 seq>763 CMD(CC)  seq>102  rate>1015.625000 len>44 
+trace>13:40:14.903908 node>1 dst>224.1.2.3/6003 inst>55818 seq>764 DATA obj>55818 blk>10 seg>28 len>1056 
+trace>13:40:14.912832 node>1 dst>224.1.2.3/6003 inst>55818 seq>765 DATA obj>55818 blk>10 seg>29 len>1056 
+trace>13:40:14.920688 node>1 dst>224.1.2.3/6003 inst>55818 seq>766 DATA obj>55818 blk>10 seg>30 len>1056 
+trace>13:40:14.928793 node>1 dst>224.1.2.3/6003 inst>55818 seq>767 DATA obj>55818 blk>10 seg>31 len>1056 
+trace>13:40:14.937323 node>1 dst>224.1.2.3/6003 inst>55818 seq>768 DATA obj>55818 blk>10 seg>32 len>1056 
+trace>13:40:14.945566 node>1 dst>224.1.2.3/6003 inst>55818 seq>769 DATA obj>55818 blk>10 seg>33 len>1056 
+trace>13:40:14.954137 node>1 dst>224.1.2.3/6003 inst>55818 seq>770 DATA obj>55818 blk>10 seg>34 len>1056 
+trace>13:40:14.956391 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:888.671875 kbps rtt:0.195040 len>36 (CLR)
+trace>13:40:14.962097 node>1 dst>224.1.2.3/6003 inst>55818 seq>771 DATA obj>55818 blk>10 seg>35 len>1056 
+trace>13:40:14.970743 node>1 dst>224.1.2.3/6003 inst>55818 seq>772 DATA obj>55818 blk>10 seg>36 len>1056 
+trace>13:40:14.978779 node>1 dst>224.1.2.3/6003 inst>55818 seq>773 CMD(CC)  seq>103  rate>1015.625000 len>44 
+trace>13:40:14.978999 node>1 dst>224.1.2.3/6003 inst>55818 seq>774 DATA obj>55818 blk>10 seg>37 len>1056 
+trace>13:40:14.987622 node>1 dst>224.1.2.3/6003 inst>55818 seq>775 DATA obj>55818 blk>10 seg>38 len>1056 
+trace>13:40:14.995688 node>1 dst>224.1.2.3/6003 inst>55818 seq>776 DATA obj>55818 blk>10 seg>39 len>1056 
+trace>13:40:15.004803 node>1 dst>224.1.2.3/6003 inst>55818 seq>777 DATA obj>55818 blk>10 seg>40 len>1056 
+trace>13:40:15.013027 node>1 dst>224.1.2.3/6003 inst>55818 seq>778 DATA obj>55818 blk>10 seg>41 len>1056 
+trace>13:40:15.021181 node>1 dst>224.1.2.3/6003 inst>55818 seq>779 DATA obj>55818 blk>10 seg>42 len>1056 
+trace>13:40:15.029288 node>1 dst>224.1.2.3/6003 inst>55818 seq>780 DATA obj>55818 blk>10 seg>43 len>1056 
+trace>13:40:15.037368 node>1 dst>224.1.2.3/6003 inst>55818 seq>781 DATA obj>55818 blk>10 seg>44 len>1056 
+trace>13:40:15.037399 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:888.671875 kbps rtt:0.199848 len>36 (CLR)
+trace>13:40:15.045868 node>1 dst>224.1.2.3/6003 inst>55818 seq>782 DATA obj>55818 blk>10 seg>45 len>1056 
+trace>13:40:15.054411 node>1 dst>224.1.2.3/6003 inst>55818 seq>783 CMD(CC)  seq>104  rate>1007.812500 len>44 
+trace>13:40:15.054540 node>1 dst>224.1.2.3/6003 inst>55818 seq>784 DATA obj>55818 blk>10 seg>46 len>1056 
+trace>13:40:15.063305 node>1 dst>224.1.2.3/6003 inst>55818 seq>785 DATA obj>55818 blk>10 seg>47 len>1056 
+trace>13:40:15.072043 node>1 dst>224.1.2.3/6003 inst>55818 seq>786 DATA obj>55818 blk>10 seg>48 len>1056 
+trace>13:40:15.081371 node>1 dst>224.1.2.3/6003 inst>55818 seq>787 DATA obj>55818 blk>10 seg>49 len>1056 
+trace>13:40:15.088213 node>1 dst>224.1.2.3/6003 inst>55818 seq>788 DATA obj>55818 blk>10 seg>50 len>1056 
+trace>13:40:15.099767 node>1 dst>224.1.2.3/6003 inst>55818 seq>789 DATA obj>55818 blk>10 seg>51 len>1056 
+trace>13:40:15.105325 node>1 dst>224.1.2.3/6003 inst>55818 seq>790 DATA obj>55818 blk>10 seg>52 len>1056 
+trace>13:40:15.107582 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:886.718750 kbps rtt:0.204084 len>36 (CLR)
+trace>13:40:15.113220 node>1 dst>224.1.2.3/6003 inst>55818 seq>791 DATA obj>55818 blk>10 seg>53 len>1056 
+trace>13:40:15.121543 node>1 dst>224.1.2.3/6003 inst>55818 seq>792 CMD(CC)  seq>105  rate>1000.000000 len>44 
+trace>13:40:15.121802 node>1 dst>224.1.2.3/6003 inst>55818 seq>793 DATA obj>55818 blk>10 seg>54 len>1056 
+trace>13:40:15.131960 node>1 dst>224.1.2.3/6003 inst>55818 seq>794 DATA obj>55818 blk>10 seg>55 len>1056 
+trace>13:40:15.140510 node>1 dst>224.1.2.3/6003 inst>55818 seq>795 DATA obj>55818 blk>10 seg>56 len>1056 
+trace>13:40:15.149549 node>1 dst>224.1.2.3/6003 inst>55818 seq>796 DATA obj>55818 blk>10 seg>57 len>1056 
+trace>13:40:15.158129 node>1 dst>224.1.2.3/6003 inst>55818 seq>797 DATA obj>55818 blk>10 seg>58 len>1056 
+trace>13:40:15.166479 node>1 dst>224.1.2.3/6003 inst>55818 seq>798 DATA obj>55818 blk>10 seg>59 len>1056 
+trace>13:40:15.175193 node>1 dst>224.1.2.3/6003 inst>55818 seq>799 DATA obj>55818 blk>10 seg>60 len>1056 
+trace>13:40:15.181742 node>1 dst>224.1.2.3/6003 inst>55818 seq>800 DATA obj>55818 blk>11 seg>0 len>1056 
+trace>13:40:15.188839 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:886.718750 kbps rtt:0.210041 len>36 (CLR)
+trace>13:40:15.189636 node>1 dst>224.1.2.3/6003 inst>55818 seq>801 DATA obj>55818 blk>11 seg>1 len>1056 
+trace>13:40:15.198455 node>1 dst>224.1.2.3/6003 inst>55818 seq>802 CMD(CC)  seq>106  rate>986.328125 len>44 
+trace>13:40:15.198585 node>1 dst>224.1.2.3/6003 inst>55818 seq>803 DATA obj>55818 blk>11 seg>2 len>1056 
+trace>13:40:15.208916 node>1 dst>224.1.2.3/6003 inst>55818 seq>804 DATA obj>55818 blk>11 seg>3 len>1056 
+trace>13:40:15.218174 node>1 dst>224.1.2.3/6003 inst>55818 seq>805 DATA obj>55818 blk>11 seg>4 len>1056 
+trace>13:40:15.224254 node>1 dst>224.1.2.3/6003 inst>55818 seq>806 DATA obj>55818 blk>11 seg>5 len>1056 
+trace>13:40:15.232761 node>1 dst>224.1.2.3/6003 inst>55818 seq>807 DATA obj>55818 blk>11 seg>6 len>1056 
+trace>13:40:15.241377 node>1 dst>224.1.2.3/6003 inst>55818 seq>808 DATA obj>55818 blk>11 seg>7 len>1056 
+trace>13:40:15.250166 node>1 dst>224.1.2.3/6003 inst>55818 seq>809 DATA obj>55818 blk>11 seg>8 len>1056 
+trace>13:40:15.259339 node>1 dst>224.1.2.3/6003 inst>55818 seq>810 DATA obj>55818 blk>11 seg>9 len>1056 
+trace>13:40:15.267366 node>1 dst>224.1.2.3/6003 inst>55818 seq>811 CMD(CC)  seq>107  rate>986.328125 len>44 
+trace>13:40:15.267506 node>1 dst>224.1.2.3/6003 inst>55818 seq>812 DATA obj>55818 blk>11 seg>10 len>1056 
+trace>13:40:15.268055 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:888.671875 kbps rtt:0.213654 len>36 (CLR)
+trace>13:40:15.276954 node>1 dst>224.1.2.3/6003 inst>55818 seq>813 DATA obj>55818 blk>11 seg>11 len>1056 
+trace>13:40:15.284635 node>1 dst>224.1.2.3/6003 inst>55818 seq>814 DATA obj>55818 blk>11 seg>12 len>1056 
+trace>13:40:15.293678 node>1 dst>224.1.2.3/6003 inst>55818 seq>815 DATA obj>55818 blk>11 seg>13 len>1056 
+trace>13:40:15.302444 node>1 dst>224.1.2.3/6003 inst>55818 seq>816 DATA obj>55818 blk>11 seg>14 len>1056 
+trace>13:40:15.311129 node>1 dst>224.1.2.3/6003 inst>55818 seq>817 DATA obj>55818 blk>11 seg>15 len>1056 
+trace>13:40:15.319861 node>1 dst>224.1.2.3/6003 inst>55818 seq>818 DATA obj>55818 blk>11 seg>16 len>1056 
+trace>13:40:15.328369 node>1 dst>224.1.2.3/6003 inst>55818 seq>819 DATA obj>55818 blk>11 seg>17 len>1056 
+trace>13:40:15.337048 node>1 dst>224.1.2.3/6003 inst>55818 seq>820 CMD(CC)  seq>108  rate>970.703125 len>44 
+trace>13:40:15.337184 node>1 dst>224.1.2.3/6003 inst>55818 seq>821 DATA obj>55818 blk>11 seg>18 len>1056 
+trace>13:40:15.337840 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:884.765625 kbps rtt:0.216275 len>36 (CLR)
+trace>13:40:15.346318 node>1 dst>224.1.2.3/6003 inst>55818 seq>822 DATA obj>55818 blk>11 seg>19 len>1056 
+trace>13:40:15.355056 node>1 dst>224.1.2.3/6003 inst>55818 seq>823 DATA obj>55818 blk>11 seg>20 len>1056 
+trace>13:40:15.363871 node>1 dst>224.1.2.3/6003 inst>55818 seq>824 DATA obj>55818 blk>11 seg>21 len>1056 
+trace>13:40:15.372256 node>1 dst>224.1.2.3/6003 inst>55818 seq>825 DATA obj>55818 blk>11 seg>22 len>1056 
+trace>13:40:15.381420 node>1 dst>224.1.2.3/6003 inst>55818 seq>826 DATA obj>55818 blk>11 seg>23 len>1056 
+trace>13:40:15.389879 node>1 dst>224.1.2.3/6003 inst>55818 seq>827 DATA obj>55818 blk>11 seg>24 len>1056 
+trace>13:40:15.398519 node>1 dst>224.1.2.3/6003 inst>55818 seq>828 DATA obj>55818 blk>11 seg>25 len>1056 
+trace>13:40:15.407306 node>1 dst>224.1.2.3/6003 inst>55818 seq>829 CMD(CC)  seq>109  rate>962.890625 len>44 
+trace>13:40:15.407616 node>1 dst>224.1.2.3/6003 inst>55818 seq>830 DATA obj>55818 blk>11 seg>26 len>1056 
+trace>13:40:15.416716 node>1 dst>224.1.2.3/6003 inst>55818 seq>831 DATA obj>55818 blk>11 seg>27 len>1056 
+trace>13:40:15.417724 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:886.718750 kbps rtt:0.219272 len>36 (CLR)
+trace>13:40:15.425423 node>1 dst>224.1.2.3/6003 inst>55818 seq>832 DATA obj>55818 blk>11 seg>28 len>1056 
+trace>13:40:15.434357 node>1 dst>224.1.2.3/6003 inst>55818 seq>833 DATA obj>55818 blk>11 seg>29 len>1056 
+trace>13:40:15.442850 node>1 dst>224.1.2.3/6003 inst>55818 seq>834 DATA obj>55818 blk>11 seg>30 len>1056 
+trace>13:40:15.451702 node>1 dst>224.1.2.3/6003 inst>55818 seq>835 DATA obj>55818 blk>11 seg>31 len>1056 
+trace>13:40:15.460542 node>1 dst>224.1.2.3/6003 inst>55818 seq>836 DATA obj>55818 blk>11 seg>32 len>1056 
+trace>13:40:15.469413 node>1 dst>224.1.2.3/6003 inst>55818 seq>837 DATA obj>55818 blk>11 seg>33 len>1056 
+trace>13:40:15.478219 node>1 dst>224.1.2.3/6003 inst>55818 seq>838 CMD(CC)  seq>110  rate>955.078125 len>44 
+trace>13:40:15.478650 node>1 dst>224.1.2.3/6003 inst>55818 seq>839 DATA obj>55818 blk>11 seg>34 len>1056 
+trace>13:40:15.487981 node>1 dst>224.1.2.3/6003 inst>55818 seq>840 DATA obj>55818 blk>11 seg>35 len>1056 
+trace>13:40:15.488820 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:884.765625 kbps rtt:0.221435 len>36 (CLR)
+trace>13:40:15.496673 node>1 dst>224.1.2.3/6003 inst>55818 seq>841 DATA obj>55818 blk>11 seg>36 len>1056 
+trace>13:40:15.505655 node>1 dst>224.1.2.3/6003 inst>55818 seq>842 DATA obj>55818 blk>11 seg>37 len>1056 
+trace>13:40:15.514095 node>1 dst>224.1.2.3/6003 inst>55818 seq>843 DATA obj>55818 blk>11 seg>38 len>1056 
+trace>13:40:15.523109 node>1 dst>224.1.2.3/6003 inst>55818 seq>844 DATA obj>55818 blk>11 seg>39 len>1056 
+trace>13:40:15.532106 node>1 dst>224.1.2.3/6003 inst>55818 seq>845 DATA obj>55818 blk>11 seg>40 len>1056 
+trace>13:40:15.541300 node>1 dst>224.1.2.3/6003 inst>55818 seq>846 DATA obj>55818 blk>11 seg>41 len>1056 
+trace>13:40:15.550234 node>1 dst>224.1.2.3/6003 inst>55818 seq>847 CMD(CC)  seq>111  rate>949.218750 len>44 
+trace>13:40:15.550354 node>1 dst>224.1.2.3/6003 inst>55818 seq>848 DATA obj>55818 blk>11 seg>42 len>1056 
+trace>13:40:15.559288 node>1 dst>224.1.2.3/6003 inst>55818 seq>849 DATA obj>55818 blk>11 seg>43 len>1056 
+trace>13:40:15.559399 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:882.812500 kbps rtt:0.222345 len>36 (CLR)
+trace>13:40:15.568233 node>1 dst>224.1.2.3/6003 inst>55818 seq>850 DATA obj>55818 blk>11 seg>44 len>1056 
+trace>13:40:15.577470 node>1 dst>224.1.2.3/6003 inst>55818 seq>851 DATA obj>55818 blk>11 seg>45 len>1056 
+trace>13:40:15.585878 node>1 dst>224.1.2.3/6003 inst>55818 seq>852 DATA obj>55818 blk>11 seg>46 len>1056 
+trace>13:40:15.595328 node>1 dst>224.1.2.3/6003 inst>55818 seq>853 DATA obj>55818 blk>11 seg>47 len>1056 
+trace>13:40:15.604471 node>1 dst>224.1.2.3/6003 inst>55818 seq>854 DATA obj>55818 blk>11 seg>48 len>1056 
+trace>13:40:15.613532 node>1 dst>224.1.2.3/6003 inst>55818 seq>855 DATA obj>55818 blk>11 seg>49 len>1056 
+trace>13:40:15.622503 node>1 dst>224.1.2.3/6003 inst>55818 seq>856 CMD(CC)  seq>112  rate>945.312500 len>44 
+trace>13:40:15.622630 node>1 dst>224.1.2.3/6003 inst>55818 seq>857 DATA obj>55818 blk>11 seg>50 len>1056 
+trace>13:40:15.630799 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:880.859375 kbps rtt:0.223505 len>36 (CLR)
+trace>13:40:15.631033 node>1 dst>224.1.2.3/6003 inst>55818 seq>858 DATA obj>55818 blk>11 seg>51 len>1056 
+trace>13:40:15.641171 node>1 dst>224.1.2.3/6003 inst>55818 seq>859 DATA obj>55818 blk>11 seg>52 len>1056 
+trace>13:40:15.649702 node>1 dst>224.1.2.3/6003 inst>55818 seq>860 DATA obj>55818 blk>11 seg>53 len>1056 
+trace>13:40:15.658743 node>1 dst>224.1.2.3/6003 inst>55818 seq>861 DATA obj>55818 blk>11 seg>54 len>1056 
+trace>13:40:15.668456 node>1 dst>224.1.2.3/6003 inst>55818 seq>862 DATA obj>55818 blk>11 seg>55 len>1056 
+trace>13:40:15.676748 node>1 dst>224.1.2.3/6003 inst>55818 seq>863 DATA obj>55818 blk>11 seg>56 len>1056 
+trace>13:40:15.686001 node>1 dst>224.1.2.3/6003 inst>55818 seq>864 DATA obj>55818 blk>11 seg>57 len>1056 
+trace>13:40:15.694510 node>1 dst>224.1.2.3/6003 inst>55818 seq>865 CMD(CC)  seq>113  rate>939.453125 len>44 
+trace>13:40:15.694637 node>1 dst>224.1.2.3/6003 inst>55818 seq>866 DATA obj>55818 blk>11 seg>58 len>1056 
+trace>13:40:15.703290 node>1 dst>224.1.2.3/6003 inst>55818 seq>867 DATA obj>55818 blk>11 seg>59 len>1056 
+trace>13:40:15.703605 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:880.859375 kbps rtt:0.225373 len>36 (CLR)
+trace>13:40:15.712763 node>1 dst>224.1.2.3/6003 inst>55818 seq>868 DATA obj>55818 blk>11 seg>60 len>1056 
+trace>13:40:15.721488 node>1 dst>224.1.2.3/6003 inst>55818 seq>869 DATA obj>55818 blk>12 seg>0 len>1056 
+trace>13:40:15.730513 node>1 dst>224.1.2.3/6003 inst>55818 seq>870 DATA obj>55818 blk>12 seg>1 len>1056 
+trace>13:40:15.739328 node>1 dst>224.1.2.3/6003 inst>55818 seq>871 DATA obj>55818 blk>12 seg>2 len>1056 
+trace>13:40:15.748474 node>1 dst>224.1.2.3/6003 inst>55818 seq>872 DATA obj>55818 blk>12 seg>3 len>1056 
+trace>13:40:15.758179 node>1 dst>224.1.2.3/6003 inst>55818 seq>873 DATA obj>55818 blk>12 seg>4 len>1056 
+trace>13:40:15.768015 node>1 dst>224.1.2.3/6003 inst>55818 seq>874 CMD(CC)  seq>114  rate>933.593750 len>44 
+trace>13:40:15.768160 node>1 dst>224.1.2.3/6003 inst>55818 seq>875 DATA obj>55818 blk>12 seg>5 len>1056 
+trace>13:40:15.774316 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:880.859375 kbps rtt:0.224074 len>36 (CLR)
+trace>13:40:15.776153 node>1 dst>224.1.2.3/6003 inst>55818 seq>876 DATA obj>55818 blk>12 seg>6 len>1056 
+trace>13:40:15.785105 node>1 dst>224.1.2.3/6003 inst>55818 seq>877 DATA obj>55818 blk>12 seg>7 len>1056 
+trace>13:40:15.796320 node>1 dst>224.1.2.3/6003 inst>55818 seq>878 DATA obj>55818 blk>12 seg>8 len>1056 
+trace>13:40:15.804558 node>1 dst>224.1.2.3/6003 inst>55818 seq>879 DATA obj>55818 blk>12 seg>9 len>1056 
+trace>13:40:15.815240 node>1 dst>224.1.2.3/6003 inst>55818 seq>880 DATA obj>55818 blk>12 seg>10 len>1056 
+trace>13:40:15.822184 node>1 dst>224.1.2.3/6003 inst>55818 seq>881 DATA obj>55818 blk>12 seg>11 len>1056 
+trace>13:40:15.831572 node>1 dst>224.1.2.3/6003 inst>55818 seq>882 DATA obj>55818 blk>12 seg>12 len>1056 
+trace>13:40:15.840667 node>1 dst>224.1.2.3/6003 inst>55818 seq>883 CMD(CC)  seq>115  rate>933.593750 len>44 
+trace>13:40:15.840796 node>1 dst>224.1.2.3/6003 inst>55818 seq>884 DATA obj>55818 blk>12 seg>13 len>1056 
+trace>13:40:15.843526 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:880.859375 kbps rtt:0.221014 len>36 (CLR)
+trace>13:40:15.848812 node>1 dst>224.1.2.3/6003 inst>55818 seq>885 DATA obj>55818 blk>12 seg>14 len>1056 
+trace>13:40:15.857657 node>1 dst>224.1.2.3/6003 inst>55818 seq>886 DATA obj>55818 blk>12 seg>15 len>1056 
+trace>13:40:15.866752 node>1 dst>224.1.2.3/6003 inst>55818 seq>887 DATA obj>55818 blk>12 seg>16 len>1056 
+trace>13:40:15.875683 node>1 dst>224.1.2.3/6003 inst>55818 seq>888 DATA obj>55818 blk>12 seg>17 len>1056 
+trace>13:40:15.884926 node>1 dst>224.1.2.3/6003 inst>55818 seq>889 DATA obj>55818 blk>12 seg>18 len>1056 
+trace>13:40:15.893776 node>1 dst>224.1.2.3/6003 inst>55818 seq>890 DATA obj>55818 blk>12 seg>19 len>1056 
+trace>13:40:15.902612 node>1 dst>224.1.2.3/6003 inst>55818 seq>891 DATA obj>55818 blk>12 seg>20 len>1056 
+trace>13:40:15.911682 node>1 dst>224.1.2.3/6003 inst>55818 seq>892 CMD(CC)  seq>116  rate>939.453125 len>44 
+trace>13:40:15.912018 node>1 dst>224.1.2.3/6003 inst>55818 seq>893 DATA obj>55818 blk>12 seg>21 len>1056 
+trace>13:40:15.915091 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:880.859375 kbps rtt:0.220583 len>36 (CLR)
+trace>13:40:15.920974 node>1 dst>224.1.2.3/6003 inst>55818 seq>894 DATA obj>55818 blk>12 seg>22 len>1056 
+trace>13:40:15.930021 node>1 dst>224.1.2.3/6003 inst>55818 seq>895 DATA obj>55818 blk>12 seg>23 len>1056 
+trace>13:40:15.939049 node>1 dst>224.1.2.3/6003 inst>55818 seq>896 DATA obj>55818 blk>12 seg>24 len>1056 
+trace>13:40:15.948027 node>1 dst>224.1.2.3/6003 inst>55818 seq>897 DATA obj>55818 blk>12 seg>25 len>1056 
+trace>13:40:15.956995 node>1 dst>224.1.2.3/6003 inst>55818 seq>898 DATA obj>55818 blk>12 seg>26 len>1056 
+trace>13:40:15.966350 node>1 dst>224.1.2.3/6003 inst>55818 seq>899 DATA obj>55818 blk>12 seg>27 len>1056 
+trace>13:40:15.975352 node>1 dst>224.1.2.3/6003 inst>55818 seq>900 DATA obj>55818 blk>12 seg>28 len>1056 
+trace>13:40:15.983985 node>1 dst>224.1.2.3/6003 inst>55818 seq>901 CMD(CC)  seq>117  rate>939.453125 len>36 
+trace>13:40:15.984265 node>1 dst>224.1.2.3/6003 inst>55818 seq>902 DATA obj>55818 blk>12 seg>29 len>1056 
+trace>13:40:15.986072 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:880.859375 kbps rtt:0.218062 len>36 (CLR)
+trace>13:40:15.993406 node>1 dst>224.1.2.3/6003 inst>55818 seq>903 DATA obj>55818 blk>12 seg>30 len>1056 
+trace>13:40:16.003287 node>1 dst>224.1.2.3/6003 inst>55818 seq>904 DATA obj>55818 blk>12 seg>31 len>1056 
+trace>13:40:16.012514 node>1 dst>224.1.2.3/6003 inst>55818 seq>905 DATA obj>55818 blk>12 seg>32 len>1056 
+trace>13:40:16.021307 node>1 dst>224.1.2.3/6003 inst>55818 seq>906 DATA obj>55818 blk>12 seg>33 len>1056 
+trace>13:40:16.029364 node>1 dst>224.1.2.3/6003 inst>55818 seq>907 DATA obj>55818 blk>12 seg>34 len>1056 
+trace>13:40:16.039595 node>1 dst>224.1.2.3/6003 inst>55818 seq>908 DATA obj>55818 blk>12 seg>35 len>1056 
+trace>13:40:16.047006 node>1 dst>224.1.2.3/6003 inst>55818 seq>909 DATA obj>55818 blk>12 seg>36 len>1056 
+trace>13:40:16.056427 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:880.859375 kbps rtt:0.215747 len>36 (CLR)
+trace>13:40:16.056501 node>1 dst>224.1.2.3/6003 inst>55818 seq>910 CMD(CC)  seq>118  rate>945.312500 len>36 
+trace>13:40:16.056628 node>1 dst>224.1.2.3/6003 inst>55818 seq>911 DATA obj>55818 blk>12 seg>37 len>1056 
+trace>13:40:16.067271 node>1 dst>224.1.2.3/6003 inst>55818 seq>912 DATA obj>55818 blk>12 seg>38 len>1056 
+trace>13:40:16.074658 node>1 dst>224.1.2.3/6003 inst>55818 seq>913 DATA obj>55818 blk>12 seg>39 len>1056 
+trace>13:40:16.086272 node>1 dst>224.1.2.3/6003 inst>55818 seq>914 DATA obj>55818 blk>12 seg>40 len>1056 
+trace>13:40:16.093440 node>1 dst>224.1.2.3/6003 inst>55818 seq>915 DATA obj>55818 blk>12 seg>41 len>1056 
+trace>13:40:16.102965 node>1 dst>224.1.2.3/6003 inst>55818 seq>916 DATA obj>55818 blk>12 seg>42 len>1056 
+trace>13:40:16.109934 node>1 dst>224.1.2.3/6003 inst>55818 seq>917 DATA obj>55818 blk>12 seg>43 len>1056 
+trace>13:40:16.120372 node>1 dst>224.1.2.3/6003 inst>55818 seq>918 DATA obj>55818 blk>12 seg>44 len>1056 
+trace>13:40:16.127345 node>1 dst>224.1.2.3/6003 inst>55818 seq>919 CMD(CC)  seq>119  rate>957.031250 len>36 
+trace>13:40:16.127467 node>1 dst>224.1.2.3/6003 inst>55818 seq>920 DATA obj>55818 blk>12 seg>45 len>1056 
+trace>13:40:16.127762 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:880.859375 kbps rtt:0.216071 len>36 (CLR)
+trace>13:40:16.139698 node>1 dst>224.1.2.3/6003 inst>55818 seq>921 DATA obj>55818 blk>12 seg>46 len>1056 
+trace>13:40:16.144960 node>1 dst>224.1.2.3/6003 inst>55818 seq>922 DATA obj>55818 blk>12 seg>47 len>1056 
+trace>13:40:16.155726 node>1 dst>224.1.2.3/6003 inst>55818 seq>923 DATA obj>55818 blk>12 seg>48 len>1056 
+trace>13:40:16.163541 node>1 dst>224.1.2.3/6003 inst>55818 seq>924 DATA obj>55818 blk>12 seg>49 len>1056 
+trace>13:40:16.171728 node>1 dst>224.1.2.3/6003 inst>55818 seq>925 DATA obj>55818 blk>12 seg>50 len>1056 
+trace>13:40:16.181232 node>1 dst>224.1.2.3/6003 inst>55818 seq>926 DATA obj>55818 blk>12 seg>51 len>1056 
+trace>13:40:16.190206 node>1 dst>224.1.2.3/6003 inst>55818 seq>927 DATA obj>55818 blk>12 seg>52 len>1056 
+trace>13:40:16.199041 node>1 dst>224.1.2.3/6003 inst>55818 seq>928 CMD(CC)  seq>120  rate>949.218750 len>36 
+trace>13:40:16.199205 node>1 dst>224.1.2.3/6003 inst>55818 seq>929 DATA obj>55818 blk>12 seg>53 len>1056 
+trace>13:40:16.201211 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:878.906250 kbps rtt:0.217205 len>36 (CLR)
+trace>13:40:16.208948 node>1 dst>224.1.2.3/6003 inst>55818 seq>930 DATA obj>55818 blk>12 seg>54 len>1056 
+trace>13:40:16.216675 node>1 dst>224.1.2.3/6003 inst>55818 seq>931 DATA obj>55818 blk>12 seg>55 len>1056 
+trace>13:40:16.225474 node>1 dst>224.1.2.3/6003 inst>55818 seq>932 DATA obj>55818 blk>12 seg>56 len>1056 
+trace>13:40:16.235276 node>1 dst>224.1.2.3/6003 inst>55818 seq>933 DATA obj>55818 blk>12 seg>57 len>1056 
+trace>13:40:16.246331 node>1 dst>224.1.2.3/6003 inst>55818 seq>934 DATA obj>55818 blk>12 seg>58 len>1056 
+trace>13:40:16.252166 node>1 dst>224.1.2.3/6003 inst>55818 seq>935 DATA obj>55818 blk>12 seg>59 len>1056 
+trace>13:40:16.261724 node>1 dst>224.1.2.3/6003 inst>55818 seq>936 DATA obj>55818 blk>12 seg>60 len>1056 
+trace>13:40:16.269603 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:878.906250 kbps rtt:0.213103 len>36 (CLR)
+trace>13:40:16.269686 node>1 dst>224.1.2.3/6003 inst>55818 seq>937 CMD(CC)  seq>121  rate>947.265625 len>36 
+trace>13:40:16.270158 node>1 dst>224.1.2.3/6003 inst>55818 seq>938 DATA obj>55818 blk>13 seg>0 len>1056 
+trace>13:40:16.279301 node>1 dst>224.1.2.3/6003 inst>55818 seq>939 DATA obj>55818 blk>13 seg>1 len>1056 
+trace>13:40:16.287784 node>1 dst>224.1.2.3/6003 inst>55818 seq>940 DATA obj>55818 blk>13 seg>2 len>1056 
+trace>13:40:16.296343 node>1 dst>224.1.2.3/6003 inst>55818 seq>941 DATA obj>55818 blk>13 seg>3 len>1056 
+trace>13:40:16.303912 node>1 src>10.0.0.3/33704 inst>55818 ACK(CC) ccRtt:0.155400 ccLoss:0.001972 ccRate:1308.593750 kbps rtt:0.155772 len>36 
+trace>13:40:16.305101 node>1 dst>224.1.2.3/6003 inst>55818 seq>942 DATA obj>55818 blk>13 seg>4 len>1056 
+trace>13:40:16.314059 node>1 dst>224.1.2.3/6003 inst>55818 seq>943 DATA obj>55818 blk>13 seg>5 len>1056 
+trace>13:40:16.323925 node>1 dst>224.1.2.3/6003 inst>55818 seq>944 DATA obj>55818 blk>13 seg>6 len>1056 
+trace>13:40:16.333251 node>1 dst>224.1.2.3/6003 inst>55818 seq>945 DATA obj>55818 blk>13 seg>7 len>1056 
+trace>13:40:16.341035 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:878.906250 kbps rtt:0.213692 len>36 (CLR)
+trace>13:40:16.341201 node>1 dst>224.1.2.3/6003 inst>55818 seq>946 DATA obj>55818 blk>13 seg>8 len>1056 
+trace>13:40:16.350690 node>1 dst>224.1.2.3/6003 inst>55818 seq>947 CMD(CC)  seq>122  rate>964.843750 len>44 
+trace>13:40:16.350813 node>1 dst>224.1.2.3/6003 inst>55818 seq>948 DATA obj>55818 blk>13 seg>9 len>1056 
+trace>13:40:16.359836 node>1 dst>224.1.2.3/6003 inst>55818 seq>949 DATA obj>55818 blk>13 seg>10 len>1056 
+trace>13:40:16.368365 node>1 dst>224.1.2.3/6003 inst>55818 seq>950 DATA obj>55818 blk>13 seg>11 len>1056 
+trace>13:40:16.378667 node>1 dst>224.1.2.3/6003 inst>55818 seq>951 DATA obj>55818 blk>13 seg>12 len>1056 
+trace>13:40:16.386886 node>1 dst>224.1.2.3/6003 inst>55818 seq>952 DATA obj>55818 blk>13 seg>13 len>1056 
+trace>13:40:16.393533 node>1 dst>224.1.2.3/6003 inst>55818 seq>953 DATA obj>55818 blk>13 seg>14 len>1056 
+trace>13:40:16.405677 node>1 dst>224.1.2.3/6003 inst>55818 seq>954 DATA obj>55818 blk>13 seg>15 len>1056 
+trace>13:40:16.412489 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:878.906250 kbps rtt:0.213468 len>36 (CLR)
+trace>13:40:16.412642 node>1 dst>224.1.2.3/6003 inst>55818 seq>955 DATA obj>55818 blk>13 seg>16 len>1056 
+trace>13:40:16.421198 node>1 dst>224.1.2.3/6003 inst>55818 seq>956 CMD(CC)  seq>123  rate>964.843750 len>44 
+trace>13:40:16.421323 node>1 dst>224.1.2.3/6003 inst>55818 seq>957 DATA obj>55818 blk>13 seg>17 len>1056 
+trace>13:40:16.431386 node>1 dst>224.1.2.3/6003 inst>55818 seq>958 DATA obj>55818 blk>13 seg>18 len>1056 
+trace>13:40:16.437693 node>1 dst>224.1.2.3/6003 inst>55818 seq>959 DATA obj>55818 blk>13 seg>19 len>1056 
+trace>13:40:16.449086 node>1 dst>224.1.2.3/6003 inst>55818 seq>960 DATA obj>55818 blk>13 seg>20 len>1056 
+trace>13:40:16.455413 node>1 dst>224.1.2.3/6003 inst>55818 seq>961 DATA obj>55818 blk>13 seg>21 len>1056 
+trace>13:40:16.465075 node>1 dst>224.1.2.3/6003 inst>55818 seq>962 DATA obj>55818 blk>13 seg>22 len>1056 
+trace>13:40:16.474175 node>1 dst>224.1.2.3/6003 inst>55818 seq>963 DATA obj>55818 blk>13 seg>23 len>1056 
+trace>13:40:16.483809 node>1 dst>224.1.2.3/6003 inst>55818 seq>964 DATA obj>55818 blk>13 seg>24 len>1056 
+trace>13:40:16.486019 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001940 ccRate:878.906250 kbps rtt:0.216330 len>36 (CLR)
+trace>13:40:16.490827 node>1 dst>224.1.2.3/6003 inst>55818 seq>965 CMD(CC)  seq>124  rate>958.984375 len>44 
+trace>13:40:16.490955 node>1 dst>224.1.2.3/6003 inst>55818 seq>966 DATA obj>55818 blk>13 seg>25 len>1056 
+trace>13:40:16.499123 node>1 dst>224.1.2.3/6003 inst>55818 seq>967 DATA obj>55818 blk>13 seg>26 len>1056 
+trace>13:40:16.510303 node>1 dst>224.1.2.3/6003 inst>55818 seq>968 DATA obj>55818 blk>13 seg>27 len>1056 
+trace>13:40:16.519136 node>1 dst>224.1.2.3/6003 inst>55818 seq>969 DATA obj>55818 blk>13 seg>28 len>1056 
+trace>13:40:16.527778 node>1 dst>224.1.2.3/6003 inst>55818 seq>970 DATA obj>55818 blk>13 seg>29 len>1056 
+trace>13:40:16.535686 node>1 dst>224.1.2.3/6003 inst>55818 seq>971 DATA obj>55818 blk>13 seg>30 len>1056 
+trace>13:40:16.543333 node>1 dst>224.1.2.3/6003 inst>55818 seq>972 DATA obj>55818 blk>13 seg>31 len>1056 
+trace>13:40:16.551839 node>1 dst>224.1.2.3/6003 inst>55818 seq>973 DATA obj>55818 blk>13 seg>32 len>1056 
+trace>13:40:16.560483 node>1 dst>224.1.2.3/6003 inst>55818 seq>974 CMD(CC)  seq>125  rate>958.984375 len>44 
+trace>13:40:16.561030 node>1 dst>224.1.2.3/6003 inst>55818 seq>975 DATA obj>55818 blk>13 seg>33 len>1056 
+trace>13:40:16.564634 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001905 ccRate:892.578125 kbps rtt:0.213946 len>36 (CLR)
+trace>13:40:16.569812 node>1 dst>224.1.2.3/6003 inst>55818 seq>976 DATA obj>55818 blk>13 seg>34 len>1056 
+trace>13:40:16.580404 node>1 dst>224.1.2.3/6003 inst>55818 seq>977 DATA obj>55818 blk>13 seg>35 len>1056 
+trace>13:40:16.590185 node>1 dst>224.1.2.3/6003 inst>55818 seq>978 DATA obj>55818 blk>13 seg>36 len>1056 
+trace>13:40:16.598171 node>1 dst>224.1.2.3/6003 inst>55818 seq>979 DATA obj>55818 blk>13 seg>37 len>1056 
+trace>13:40:16.605459 node>1 dst>224.1.2.3/6003 inst>55818 seq>980 DATA obj>55818 blk>13 seg>38 len>1056 
+trace>13:40:16.614866 node>1 dst>224.1.2.3/6003 inst>55818 seq>981 DATA obj>55818 blk>13 seg>39 len>1056 
+trace>13:40:16.623344 node>1 dst>224.1.2.3/6003 inst>55818 seq>982 DATA obj>55818 blk>13 seg>40 len>1056 
+trace>13:40:16.631302 node>1 dst>224.1.2.3/6003 inst>55818 seq>983 CMD(CC)  seq>126  rate>966.796875 len>44 
+trace>13:40:16.631429 node>1 dst>224.1.2.3/6003 inst>55818 seq>984 DATA obj>55818 blk>13 seg>41 len>1056 
+trace>13:40:16.636726 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001873 ccRate:898.437500 kbps rtt:0.215531 len>36 (CLR)
+trace>13:40:16.640261 node>1 dst>224.1.2.3/6003 inst>55818 seq>985 DATA obj>55818 blk>13 seg>42 len>1056 
+trace>13:40:16.650294 node>1 dst>224.1.2.3/6003 inst>55818 seq>986 DATA obj>55818 blk>13 seg>43 len>1056 
+trace>13:40:16.660459 node>1 dst>224.1.2.3/6003 inst>55818 seq>987 DATA obj>55818 blk>13 seg>44 len>1056 
+trace>13:40:16.666406 node>1 dst>224.1.2.3/6003 inst>55818 seq>988 DATA obj>55818 blk>13 seg>45 len>1056 
+trace>13:40:16.677152 node>1 dst>224.1.2.3/6003 inst>55818 seq>989 DATA obj>55818 blk>13 seg>46 len>1056 
+trace>13:40:16.686008 node>1 dst>224.1.2.3/6003 inst>55818 seq>990 DATA obj>55818 blk>13 seg>47 len>1056 
+trace>13:40:16.694548 node>1 dst>224.1.2.3/6003 inst>55818 seq>991 DATA obj>55818 blk>13 seg>48 len>1056 
+trace>13:40:16.701629 node>1 dst>224.1.2.3/6003 inst>55818 seq>992 DATA obj>55818 blk>13 seg>49 len>1056 
+trace>13:40:16.707817 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001842 ccRate:906.250000 kbps rtt:0.216980 len>36 (CLR)
+trace>13:40:16.710271 node>1 dst>224.1.2.3/6003 inst>55818 seq>993 CMD(CC)  seq>127  rate>970.703125 len>44 
+trace>13:40:16.710402 node>1 dst>224.1.2.3/6003 inst>55818 seq>994 DATA obj>55818 blk>13 seg>50 len>1056 
+trace>13:40:16.722154 node>1 dst>224.1.2.3/6003 inst>55818 seq>995 DATA obj>55818 blk>13 seg>51 len>1056 
+trace>13:40:16.727474 node>1 dst>224.1.2.3/6003 inst>55818 seq>996 DATA obj>55818 blk>13 seg>52 len>1056 
+trace>13:40:16.736803 node>1 dst>224.1.2.3/6003 inst>55818 seq>997 DATA obj>55818 blk>13 seg>53 len>1056 
+trace>13:40:16.746440 node>1 dst>224.1.2.3/6003 inst>55818 seq>998 DATA obj>55818 blk>13 seg>54 len>1056 
+trace>13:40:16.753004 node>1 dst>224.1.2.3/6003 inst>55818 seq>999 DATA obj>55818 blk>13 seg>55 len>1056 
+trace>13:40:16.762959 node>1 dst>224.1.2.3/6003 inst>55818 seq>1000 DATA obj>55818 blk>13 seg>56 len>1056 
+trace>13:40:16.770192 node>1 dst>224.1.2.3/6003 inst>55818 seq>1001 DATA obj>55818 blk>13 seg>57 len>1056 
+trace>13:40:16.777588 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001812 ccRate:912.109375 kbps rtt:0.217096 len>36 (CLR)
+trace>13:40:16.778621 node>1 dst>224.1.2.3/6003 inst>55818 seq>1002 CMD(CC)  seq>128  rate>986.328125 len>44 
+trace>13:40:16.778928 node>1 dst>224.1.2.3/6003 inst>55818 seq>1003 DATA obj>55818 blk>13 seg>58 len>1056 
+trace>13:40:16.787487 node>1 dst>224.1.2.3/6003 inst>55818 seq>1004 DATA obj>55818 blk>13 seg>59 len>1056 
+trace>13:40:16.796100 node>1 dst>224.1.2.3/6003 inst>55818 seq>1005 DATA obj>55818 blk>13 seg>60 len>1056 
+trace>13:40:16.805441 node>1 dst>224.1.2.3/6003 inst>55818 seq>1006 DATA obj>55818 blk>14 seg>0 len>1056 
+trace>13:40:16.814777 node>1 dst>224.1.2.3/6003 inst>55818 seq>1007 DATA obj>55818 blk>14 seg>1 len>1056 
+trace>13:40:16.822494 node>1 dst>224.1.2.3/6003 inst>55818 seq>1008 DATA obj>55818 blk>14 seg>2 len>1056 
+trace>13:40:16.830457 node>1 dst>224.1.2.3/6003 inst>55818 seq>1009 DATA obj>55818 blk>14 seg>3 len>1056 
+trace>13:40:16.839027 node>1 dst>224.1.2.3/6003 inst>55818 seq>1010 DATA obj>55818 blk>14 seg>4 len>1056 
+trace>13:40:16.847681 node>1 dst>224.1.2.3/6003 inst>55818 seq>1011 DATA obj>55818 blk>14 seg>5 len>1056 
+trace>13:40:16.847713 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001783 ccRate:919.921875 kbps rtt:0.216391 len>36 (CLR)
+trace>13:40:16.855752 node>1 dst>224.1.2.3/6003 inst>55818 seq>1012 CMD(CC)  seq>129  rate>994.140625 len>44 
+trace>13:40:16.855869 node>1 dst>224.1.2.3/6003 inst>55818 seq>1013 DATA obj>55818 blk>14 seg>6 len>1056 
+trace>13:40:16.864559 node>1 dst>224.1.2.3/6003 inst>55818 seq>1014 DATA obj>55818 blk>14 seg>7 len>1056 
+trace>13:40:16.872632 node>1 dst>224.1.2.3/6003 inst>55818 seq>1015 DATA obj>55818 blk>14 seg>8 len>1056 
+trace>13:40:16.881263 node>1 dst>224.1.2.3/6003 inst>55818 seq>1016 DATA obj>55818 blk>14 seg>9 len>1056 
+trace>13:40:16.889796 node>1 dst>224.1.2.3/6003 inst>55818 seq>1017 DATA obj>55818 blk>14 seg>10 len>1056 
+trace>13:40:16.898203 node>1 dst>224.1.2.3/6003 inst>55818 seq>1018 DATA obj>55818 blk>14 seg>11 len>1056 
+trace>13:40:16.907156 node>1 dst>224.1.2.3/6003 inst>55818 seq>1019 DATA obj>55818 blk>14 seg>12 len>1056 
+trace>13:40:16.915580 node>1 dst>224.1.2.3/6003 inst>55818 seq>1020 DATA obj>55818 blk>14 seg>13 len>1056 
+trace>13:40:16.924064 node>1 dst>224.1.2.3/6003 inst>55818 seq>1021 CMD(CC)  seq>130  rate>1003.906250 len>44 
+trace>13:40:16.924187 node>1 dst>224.1.2.3/6003 inst>55818 seq>1022 DATA obj>55818 blk>14 seg>14 len>1056 
+trace>13:40:16.929091 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001751 ccRate:931.640625 kbps rtt:0.218812 len>36 (CLR)
+trace>13:40:16.932748 node>1 dst>224.1.2.3/6003 inst>55818 seq>1023 DATA obj>55818 blk>14 seg>15 len>1056 
+trace>13:40:16.941167 node>1 dst>224.1.2.3/6003 inst>55818 seq>1024 DATA obj>55818 blk>14 seg>16 len>1056 
+trace>13:40:16.949231 node>1 dst>224.1.2.3/6003 inst>55818 seq>1025 DATA obj>55818 blk>14 seg>17 len>1056 
+trace>13:40:16.957545 node>1 dst>224.1.2.3/6003 inst>55818 seq>1026 DATA obj>55818 blk>14 seg>18 len>1056 
+trace>13:40:16.966340 node>1 dst>224.1.2.3/6003 inst>55818 seq>1027 DATA obj>55818 blk>14 seg>19 len>1056 
+trace>13:40:16.975110 node>1 dst>224.1.2.3/6003 inst>55818 seq>1028 DATA obj>55818 blk>14 seg>20 len>1056 
+trace>13:40:16.985758 node>1 dst>224.1.2.3/6003 inst>55818 seq>1029 DATA obj>55818 blk>14 seg>21 len>1056 
+trace>13:40:16.992066 node>1 dst>224.1.2.3/6003 inst>55818 seq>1030 DATA obj>55818 blk>14 seg>22 len>1056 
+trace>13:40:17.000590 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001724 ccRate:937.500000 kbps rtt:0.221957 len>36 (CLR)
+trace>13:40:17.000699 node>1 dst>224.1.2.3/6003 inst>55818 seq>1031 CMD(CC)  seq>131  rate>998.046875 len>44 
+trace>13:40:17.000833 node>1 dst>224.1.2.3/6003 inst>55818 seq>1032 DATA obj>55818 blk>14 seg>23 len>1056 
+trace>13:40:17.011982 node>1 dst>224.1.2.3/6003 inst>55818 seq>1033 DATA obj>55818 blk>14 seg>24 len>1056 
+trace>13:40:17.017292 node>1 dst>224.1.2.3/6003 inst>55818 seq>1034 DATA obj>55818 blk>14 seg>25 len>1056 
+trace>13:40:17.027189 node>1 dst>224.1.2.3/6003 inst>55818 seq>1035 DATA obj>55818 blk>14 seg>26 len>1056 
+trace>13:40:17.033573 node>1 dst>224.1.2.3/6003 inst>55818 seq>1036 DATA obj>55818 blk>14 seg>27 len>1056 
+trace>13:40:17.041867 node>1 dst>224.1.2.3/6003 inst>55818 seq>1037 DATA obj>55818 blk>14 seg>28 len>1056 
+trace>13:40:17.050524 node>1 dst>224.1.2.3/6003 inst>55818 seq>1038 DATA obj>55818 blk>14 seg>29 len>1056 
+trace>13:40:17.059630 node>1 dst>224.1.2.3/6003 inst>55818 seq>1039 DATA obj>55818 blk>14 seg>30 len>1056 
+trace>13:40:17.068143 node>1 dst>224.1.2.3/6003 inst>55818 seq>1040 CMD(CC)  seq>132  rate>1007.812500 len>44 
+trace>13:40:17.068283 node>1 dst>224.1.2.3/6003 inst>55818 seq>1041 DATA obj>55818 blk>14 seg>31 len>1056 
+trace>13:40:17.076974 node>1 dst>224.1.2.3/6003 inst>55818 seq>1042 DATA obj>55818 blk>14 seg>32 len>1056 
+trace>13:40:17.080755 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001695 ccRate:949.218750 kbps rtt:0.224979 len>36 (CLR)
+trace>13:40:17.085176 node>1 dst>224.1.2.3/6003 inst>55818 seq>1043 DATA obj>55818 blk>14 seg>33 len>1056 
+trace>13:40:17.093413 node>1 dst>224.1.2.3/6003 inst>55818 seq>1044 DATA obj>55818 blk>14 seg>34 len>1056 
+trace>13:40:17.101933 node>1 dst>224.1.2.3/6003 inst>55818 seq>1045 DATA obj>55818 blk>14 seg>35 len>1056 
+trace>13:40:17.110043 node>1 dst>224.1.2.3/6003 inst>55818 seq>1046 DATA obj>55818 blk>14 seg>36 len>1056 
+trace>13:40:17.118352 node>1 dst>224.1.2.3/6003 inst>55818 seq>1047 DATA obj>55818 blk>14 seg>37 len>1056 
+trace>13:40:17.126510 node>1 dst>224.1.2.3/6003 inst>55818 seq>1048 DATA obj>55818 blk>14 seg>38 len>1056 
+trace>13:40:17.134968 node>1 dst>224.1.2.3/6003 inst>55818 seq>1049 DATA obj>55818 blk>14 seg>39 len>1056 
+trace>13:40:17.143226 node>1 dst>224.1.2.3/6003 inst>55818 seq>1050 CMD(CC)  seq>133  rate>1000.000000 len>44 
+trace>13:40:17.143725 node>1 dst>224.1.2.3/6003 inst>55818 seq>1051 DATA obj>55818 blk>14 seg>40 len>1056 
+trace>13:40:17.151376 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001669 ccRate:955.078125 kbps rtt:0.227295 len>36 (CLR)
+trace>13:40:17.152286 node>1 dst>224.1.2.3/6003 inst>55818 seq>1052 DATA obj>55818 blk>14 seg>41 len>1056 
+trace>13:40:17.160597 node>1 dst>224.1.2.3/6003 inst>55818 seq>1053 DATA obj>55818 blk>14 seg>42 len>1056 
+trace>13:40:17.169063 node>1 dst>224.1.2.3/6003 inst>55818 seq>1054 DATA obj>55818 blk>14 seg>43 len>1056 
+trace>13:40:17.177972 node>1 dst>224.1.2.3/6003 inst>55818 seq>1055 DATA obj>55818 blk>14 seg>44 len>1056 
+trace>13:40:17.186273 node>1 dst>224.1.2.3/6003 inst>55818 seq>1056 DATA obj>55818 blk>14 seg>45 len>1056 
+trace>13:40:17.194582 node>1 dst>224.1.2.3/6003 inst>55818 seq>1057 DATA obj>55818 blk>14 seg>46 len>1056 
+trace>13:40:17.203003 node>1 dst>224.1.2.3/6003 inst>55818 seq>1058 DATA obj>55818 blk>14 seg>47 len>1056 
+trace>13:40:17.211169 node>1 dst>224.1.2.3/6003 inst>55818 seq>1059 CMD(CC)  seq>134  rate>1000.000000 len>44 
+trace>13:40:17.211654 node>1 dst>224.1.2.3/6003 inst>55818 seq>1060 DATA obj>55818 blk>14 seg>48 len>1056 
+trace>13:40:17.220418 node>1 dst>224.1.2.3/6003 inst>55818 seq>1061 DATA obj>55818 blk>14 seg>49 len>1056 
+trace>13:40:17.229645 node>1 dst>224.1.2.3/6003 inst>55818 seq>1062 DATA obj>55818 blk>14 seg>50 len>1056 
+trace>13:40:17.230667 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001642 ccRate:964.843750 kbps rtt:0.229996 len>36 (CLR)
+trace>13:40:17.237887 node>1 dst>224.1.2.3/6003 inst>55818 seq>1063 DATA obj>55818 blk>14 seg>51 len>1056 
+trace>13:40:17.246048 node>1 dst>224.1.2.3/6003 inst>55818 seq>1064 DATA obj>55818 blk>14 seg>52 len>1056 
+trace>13:40:17.255045 node>1 dst>224.1.2.3/6003 inst>55818 seq>1065 DATA obj>55818 blk>14 seg>53 len>1056 
+trace>13:40:17.263106 node>1 dst>224.1.2.3/6003 inst>55818 seq>1066 DATA obj>55818 blk>14 seg>54 len>1056 
+trace>13:40:17.271163 node>1 dst>224.1.2.3/6003 inst>55818 seq>1067 DATA obj>55818 blk>14 seg>55 len>1056 
+trace>13:40:17.279183 node>1 dst>224.1.2.3/6003 inst>55818 seq>1068 DATA obj>55818 blk>14 seg>56 len>1056 
+trace>13:40:17.288394 node>1 dst>224.1.2.3/6003 inst>55818 seq>1069 CMD(CC)  seq>135  rate>1001.953125 len>44 
+trace>13:40:17.288517 node>1 dst>224.1.2.3/6003 inst>55818 seq>1070 DATA obj>55818 blk>14 seg>57 len>1056 
+trace>13:40:17.297046 node>1 dst>224.1.2.3/6003 inst>55818 seq>1071 DATA obj>55818 blk>14 seg>58 len>1056 
+trace>13:40:17.301965 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001618 ccRate:970.703125 kbps rtt:0.233814 len>36 (CLR)
+trace>13:40:17.305281 node>1 dst>224.1.2.3/6003 inst>55818 seq>1072 DATA obj>55818 blk>14 seg>59 len>1056 
+trace>13:40:17.314050 node>1 dst>224.1.2.3/6003 inst>55818 seq>1073 DATA obj>55818 blk>14 seg>60 len>1056 
+trace>13:40:17.322456 node>1 dst>224.1.2.3/6003 inst>55818 seq>1074 DATA obj>55818 blk>15 seg>0 len>1056 
+trace>13:40:17.330768 node>1 dst>224.1.2.3/6003 inst>55818 seq>1075 DATA obj>55818 blk>15 seg>1 len>1056 
+trace>13:40:17.338894 node>1 dst>224.1.2.3/6003 inst>55818 seq>1076 DATA obj>55818 blk>15 seg>2 len>1056 
+trace>13:40:17.347297 node>1 dst>224.1.2.3/6003 inst>55818 seq>1077 DATA obj>55818 blk>15 seg>3 len>1056 
+trace>13:40:17.355558 node>1 dst>224.1.2.3/6003 inst>55818 seq>1078 CMD(CC)  seq>136  rate>998.046875 len>44 
+trace>13:40:17.355792 node>1 dst>224.1.2.3/6003 inst>55818 seq>1079 DATA obj>55818 blk>15 seg>4 len>1056 
+trace>13:40:17.364429 node>1 dst>224.1.2.3/6003 inst>55818 seq>1080 DATA obj>55818 blk>15 seg>5 len>1056 
+trace>13:40:17.376591 node>1 dst>224.1.2.3/6003 inst>55818 seq>1081 DATA obj>55818 blk>15 seg>6 len>1056 
+trace>13:40:17.382782 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001592 ccRate:980.468750 kbps rtt:0.239558 len>36 (CLR)
+trace>13:40:17.382949 node>1 dst>224.1.2.3/6003 inst>55818 seq>1082 DATA obj>55818 blk>15 seg>7 len>1056 
+trace>13:40:17.392300 node>1 dst>224.1.2.3/6003 inst>55818 seq>1083 DATA obj>55818 blk>15 seg>8 len>1056 
+trace>13:40:17.399139 node>1 dst>224.1.2.3/6003 inst>55818 seq>1084 DATA obj>55818 blk>15 seg>9 len>1056 
+trace>13:40:17.407425 node>1 dst>224.1.2.3/6003 inst>55818 seq>1085 DATA obj>55818 blk>15 seg>10 len>1056 
+trace>13:40:17.417231 node>1 dst>224.1.2.3/6003 inst>55818 seq>1086 DATA obj>55818 blk>15 seg>11 len>1056 
+trace>13:40:17.424641 node>1 dst>224.1.2.3/6003 inst>55818 seq>1087 DATA obj>55818 blk>15 seg>12 len>1056 
+trace>13:40:17.432376 node>1 dst>224.1.2.3/6003 inst>55818 seq>1088 CMD(CC)  seq>137  rate>990.234375 len>44 
+trace>13:40:17.432840 node>1 dst>224.1.2.3/6003 inst>55818 seq>1089 DATA obj>55818 blk>15 seg>13 len>1056 
+trace>13:40:17.443991 node>1 dst>224.1.2.3/6003 inst>55818 seq>1090 DATA obj>55818 blk>15 seg>14 len>1056 
+trace>13:40:17.450088 node>1 dst>224.1.2.3/6003 inst>55818 seq>1091 DATA obj>55818 blk>15 seg>15 len>1056 
+trace>13:40:17.456155 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001570 ccRate:986.328125 kbps rtt:0.244973 len>36 (CLR)
+trace>13:40:17.458804 node>1 dst>224.1.2.3/6003 inst>55818 seq>1092 DATA obj>55818 blk>15 seg>16 len>1056 
+trace>13:40:17.469063 node>1 dst>224.1.2.3/6003 inst>55818 seq>1093 DATA obj>55818 blk>15 seg>17 len>1056 
+trace>13:40:17.476347 node>1 dst>224.1.2.3/6003 inst>55818 seq>1094 DATA obj>55818 blk>15 seg>18 len>1056 
+trace>13:40:17.485694 node>1 dst>224.1.2.3/6003 inst>55818 seq>1095 DATA obj>55818 blk>15 seg>19 len>1056 
+trace>13:40:17.493376 node>1 dst>224.1.2.3/6003 inst>55818 seq>1096 DATA obj>55818 blk>15 seg>20 len>1056 
+trace>13:40:17.502572 node>1 dst>224.1.2.3/6003 inst>55818 seq>1097 DATA obj>55818 blk>15 seg>21 len>1056 
+trace>13:40:17.511172 node>1 dst>224.1.2.3/6003 inst>55818 seq>1098 CMD(CC)  seq>138  rate>982.421875 len>44 
+trace>13:40:17.511304 node>1 dst>224.1.2.3/6003 inst>55818 seq>1099 DATA obj>55818 blk>15 seg>22 len>1056 
+trace>13:40:17.519016 node>1 dst>224.1.2.3/6003 inst>55818 seq>1100 DATA obj>55818 blk>15 seg>23 len>1056 
+trace>13:40:17.528388 node>1 dst>224.1.2.3/6003 inst>55818 seq>1101 DATA obj>55818 blk>15 seg>24 len>1056 
+trace>13:40:17.533328 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001546 ccRate:996.093750 kbps rtt:0.244925 len>36 (CLR)
+trace>13:40:17.536284 node>1 dst>224.1.2.3/6003 inst>55818 seq>1102 DATA obj>55818 blk>15 seg>25 len>1056 
+trace>13:40:17.545543 node>1 dst>224.1.2.3/6003 inst>55818 seq>1103 DATA obj>55818 blk>15 seg>26 len>1056 
+trace>13:40:17.554318 node>1 dst>224.1.2.3/6003 inst>55818 seq>1104 DATA obj>55818 blk>15 seg>27 len>1056 
+trace>13:40:17.561795 node>1 dst>224.1.2.3/6003 inst>55818 seq>1105 DATA obj>55818 blk>15 seg>28 len>1056 
+trace>13:40:17.571429 node>1 dst>224.1.2.3/6003 inst>55818 seq>1106 DATA obj>55818 blk>15 seg>29 len>1056 
+trace>13:40:17.579448 node>1 dst>224.1.2.3/6003 inst>55818 seq>1107 CMD(CC)  seq>139  rate>986.328125 len>44 
+trace>13:40:17.579541 node>1 dst>224.1.2.3/6003 inst>55818 seq>1108 DATA obj>55818 blk>15 seg>30 len>1056 
+trace>13:40:17.588709 node>1 dst>224.1.2.3/6003 inst>55818 seq>1109 DATA obj>55818 blk>15 seg>31 len>1056 
+trace>13:40:17.596400 node>1 dst>224.1.2.3/6003 inst>55818 seq>1110 DATA obj>55818 blk>15 seg>32 len>1056 
+trace>13:40:17.605155 node>1 dst>224.1.2.3/6003 inst>55818 seq>1111 DATA obj>55818 blk>15 seg>33 len>1056 
+trace>13:40:17.606845 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001524 ccRate:1000.000000 kbps rtt:0.251270 len>36 (CLR)
+trace>13:40:17.614103 node>1 dst>224.1.2.3/6003 inst>55818 seq>1112 DATA obj>55818 blk>15 seg>34 len>1056 
+trace>13:40:17.622175 node>1 dst>224.1.2.3/6003 inst>55818 seq>1113 DATA obj>55818 blk>15 seg>35 len>1056 
+trace>13:40:17.633028 node>1 dst>224.1.2.3/6003 inst>55818 seq>1114 DATA obj>55818 blk>15 seg>36 len>1056 
+trace>13:40:17.640735 node>1 dst>224.1.2.3/6003 inst>55818 seq>1115 DATA obj>55818 blk>15 seg>37 len>1056 
+trace>13:40:17.651506 node>1 dst>224.1.2.3/6003 inst>55818 seq>1116 DATA obj>55818 blk>15 seg>38 len>1056 
+trace>13:40:17.657247 node>1 dst>224.1.2.3/6003 inst>55818 seq>1117 CMD(CC)  seq>140  rate>976.562500 len>36 
+trace>13:40:17.657332 node>1 dst>224.1.2.3/6003 inst>55818 seq>1118 DATA obj>55818 blk>15 seg>39 len>1056 
+trace>13:40:17.666481 node>1 dst>224.1.2.3/6003 inst>55818 seq>1119 DATA obj>55818 blk>15 seg>40 len>1056 
+trace>13:40:17.676696 node>1 dst>224.1.2.3/6003 inst>55818 seq>1120 DATA obj>55818 blk>15 seg>41 len>1056 
+trace>13:40:17.685946 node>1 dst>224.1.2.3/6003 inst>55818 seq>1121 DATA obj>55818 blk>15 seg>42 len>1056 
+trace>13:40:17.686652 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001502 ccRate:1011.718750 kbps rtt:0.254251 len>36 (CLR)
+trace>13:40:17.693858 node>1 dst>224.1.2.3/6003 inst>55818 seq>1122 DATA obj>55818 blk>15 seg>43 len>1056 
+trace>13:40:17.701244 node>1 dst>224.1.2.3/6003 inst>55818 seq>1123 DATA obj>55818 blk>15 seg>44 len>1056 
+trace>13:40:17.711771 node>1 dst>224.1.2.3/6003 inst>55818 seq>1124 DATA obj>55818 blk>15 seg>45 len>1056 
+trace>13:40:17.719546 node>1 dst>224.1.2.3/6003 inst>55818 seq>1125 DATA obj>55818 blk>15 seg>46 len>1056 
+trace>13:40:17.729384 node>1 dst>224.1.2.3/6003 inst>55818 seq>1126 DATA obj>55818 blk>15 seg>47 len>1056 
+trace>13:40:17.736040 node>1 dst>224.1.2.3/6003 inst>55818 seq>1127 CMD(CC)  seq>141  rate>974.609375 len>36 
+trace>13:40:17.736181 node>1 dst>224.1.2.3/6003 inst>55818 seq>1128 DATA obj>55818 blk>15 seg>48 len>1056 
+trace>13:40:17.745091 node>1 dst>224.1.2.3/6003 inst>55818 seq>1129 DATA obj>55818 blk>15 seg>49 len>1056 
+trace>13:40:17.754041 node>1 dst>224.1.2.3/6003 inst>55818 seq>1130 DATA obj>55818 blk>15 seg>50 len>1056 
+trace>13:40:17.762699 node>1 dst>224.1.2.3/6003 inst>55818 seq>1131 DATA obj>55818 blk>15 seg>51 len>1056 
+trace>13:40:17.767124 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001479 ccRate:1021.484375 kbps rtt:0.255938 len>36 (CLR)
+trace>13:40:17.770757 node>1 dst>224.1.2.3/6003 inst>55818 seq>1132 DATA obj>55818 blk>15 seg>52 len>1056 
+trace>13:40:17.779284 node>1 dst>224.1.2.3/6003 inst>55818 seq>1133 DATA obj>55818 blk>15 seg>53 len>1056 
+trace>13:40:17.788045 node>1 dst>224.1.2.3/6003 inst>55818 seq>1134 DATA obj>55818 blk>15 seg>54 len>1056 
+trace>13:40:17.796183 node>1 dst>224.1.2.3/6003 inst>55818 seq>1135 DATA obj>55818 blk>15 seg>55 len>1056 
+trace>13:40:17.805355 node>1 dst>224.1.2.3/6003 inst>55818 seq>1136 DATA obj>55818 blk>15 seg>56 len>1056 
+trace>13:40:17.814170 node>1 dst>224.1.2.3/6003 inst>55818 seq>1137 CMD(CC)  seq>142  rate>972.656250 len>36 
+trace>13:40:17.814297 node>1 dst>224.1.2.3/6003 inst>55818 seq>1138 DATA obj>55818 blk>15 seg>57 len>1056 
+trace>13:40:17.823256 node>1 dst>224.1.2.3/6003 inst>55818 seq>1139 DATA obj>55818 blk>15 seg>58 len>1056 
+trace>13:40:17.831112 node>1 dst>224.1.2.3/6003 inst>55818 seq>1140 DATA obj>55818 blk>15 seg>59 len>1056 
+trace>13:40:17.837317 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001460 ccRate:1025.390625 kbps rtt:0.257855 len>36 (CLR)
+norm: End of tx file list reached.
+trace>13:40:17.840226 node>1 dst>224.1.2.3/6003 inst>55818 seq>1141 DATA obj>55818 blk>15 seg>60 len>608 
+trace>13:40:17.844995 node>1 dst>224.1.2.3/6003 inst>55818 seq>1142 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:17.887228 node>1 dst>224.1.2.3/6003 inst>55818 seq>1143 CMD(CC)  seq>143  rate>970.703125 len>36 
+trace>13:40:17.917807 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.246600 ccLoss:0.001439 ccRate:957.031250 kbps rtt:0.260557 len>36 (CLR)
+trace>13:40:17.946947 node>1 src>10.0.0.4/50274 inst>55818 ACK(CC) ccRtt:0.133300 ccLoss:0.001441 ccRate:1859.375000 kbps rtt:0.294923 len>36 
+trace>13:40:17.998448 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.246600 ccLoss:0.001418 ccRate:966.796875 kbps rtt:0.262392 len>36 (CLR)
+trace>13:40:18.034076 node>1 src>10.0.0.3/33704 inst>55818 ACK(CC) ccRtt:0.155400 ccLoss:0.001397 ccRate:1556.640625 kbps rtt:0.213597 len>36 
+trace>13:40:18.081619 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.246600 ccLoss:0.001399 ccRate:972.656250 kbps rtt:0.267440 len>36 (CLR)
+trace>13:40:18.114935 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.246600 ccLoss:0.001387 ccRate:886.718750 kbps rtt:0.227719 len>36 (CLR)
+trace>13:40:18.387854 node>1 dst>224.1.2.3/6003 inst>55818 seq>1144 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:18.388001 node>1 dst>224.1.2.3/6003 inst>55818 seq>1145 CMD(CC)  seq>144  rate>1023.437500 len>52 
+trace>13:40:18.514141 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.246600 ccLoss:0.001383 ccRate:211.718750 kbps rtt:0.126121 len>36 (CLR)
+trace>13:40:18.969633 node>1 dst>224.1.2.3/6003 inst>55818 seq>1146 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:18.970195 node>1 dst>224.1.2.3/6003 inst>55818 seq>1147 CMD(CC)  seq>145  rate>285.156250 len>52 
+trace>13:40:19.089931 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.246600 ccLoss:0.001379 ccRate:1.996094 kbps rtt:0.119712 len>36 (CLR)
+trace>13:40:19.547216 node>1 dst>224.1.2.3/6003 inst>55818 seq>1148 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:19.568230 node>1 dst>224.1.2.3/6003 inst>55818 seq>1149 CMD(CC)  seq>146  rate>8.183594 len>52 
+trace>13:40:19.679987 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.228400 ccLoss:0.001376 ccRate:3.337891 kbps rtt:0.111789 len>36 (CLR)
+trace>13:40:19.948374 node>1 src>10.0.0.4/50274 inst>55818 ACK(CC) ccRtt:0.155400 ccLoss:0.001376 ccRate:3.337891 kbps rtt:0.111771 len>36 
+trace>13:40:21.685185 node>1 dst>224.1.2.3/6003 inst>55818 seq>1150 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:21.710406 node>1 dst>224.1.2.3/6003 inst>55818 seq>1151 CMD(CC)  seq>147  rate>8.183594 len>52 
+trace>13:40:21.821167 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.211400 ccLoss:0.001372 ccRate:3.337891 kbps rtt:0.110746 len>36 (CLR)
+trace>13:40:23.823190 node>1 dst>224.1.2.3/6003 inst>55818 seq>1152 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:23.845821 node>1 dst>224.1.2.3/6003 inst>55818 seq>1153 CMD(CC)  seq>148  rate>8.183594 len>52 
+trace>13:40:23.964089 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.211400 ccLoss:0.001368 ccRate:3.337891 kbps rtt:0.118245 len>36 (CLR)
+trace>13:40:25.961386 node>1 dst>224.1.2.3/6003 inst>55818 seq>1154 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:25.983942 node>1 dst>224.1.2.3/6003 inst>55818 seq>1155 CMD(CC)  seq>149  rate>8.183594 len>52 
+trace>13:40:26.100685 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.195800 ccLoss:0.001364 ccRate:3.337891 kbps rtt:0.116763 len>36 (CLR)
+trace>13:40:28.099496 node>1 dst>224.1.2.3/6003 inst>55818 seq>1156 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:28.123936 node>1 dst>224.1.2.3/6003 inst>55818 seq>1157 CMD(CC)  seq>150  rate>8.183594 len>52 
+trace>13:40:28.237229 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.195800 ccLoss:0.001361 ccRate:3.337891 kbps rtt:0.113331 len>36 (CLR)
+trace>13:40:29.379936 node>1 src>10.0.0.3/33704 inst>55818 ACK(CC) ccRtt:0.155400 ccLoss:0.001361 ccRate:1.996094 kbps rtt:0.019614 len>36 
+trace>13:40:30.228481 node>1 dst>224.1.2.3/6003 inst>55818 seq>1158 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:30.253278 node>1 dst>224.1.2.3/6003 inst>55818 seq>1159 CMD(CC)  seq>151  rate>8.183594 len>60 
+trace>13:40:30.272500 node>1 src>10.0.0.3/33704 inst>55818 ACK(CC) ccRtt:0.143900 ccLoss:0.001357 ccRate:1.996094 kbps rtt:0.019254 len>36 (CLR)
+trace>13:40:32.362335 node>1 dst>224.1.2.3/6003 inst>55818 seq>1160 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:32.381927 node>1 dst>224.1.2.3/6003 inst>55818 seq>1161 CMD(CC)  seq>152  rate>8.183594 len>60 
+trace>13:40:32.396792 node>1 src>10.0.0.3/33704 inst>55818 ACK(CC) ccRtt:0.133300 ccLoss:0.001353 ccRate:1.996094 kbps rtt:0.014872 len>36 (CLR)
+trace>13:40:34.221152 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.181300 ccLoss:0.001353 ccRate:3.337891 kbps rtt:0.119356 len>36 
+trace>13:40:34.500549 node>1 dst>224.1.2.3/6003 inst>55818 seq>1162 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:34.524623 node>1 dst>224.1.2.3/6003 inst>55818 seq>1163 CMD(CC)  seq>153  rate>8.183594 len>60 
+trace>13:40:34.544683 node>1 src>10.0.0.3/33704 inst>55818 ACK(CC) ccRtt:0.123400 ccLoss:0.001350 ccRate:1.996094 kbps rtt:0.020082 len>36 (CLR)
+trace>13:40:36.637058 node>1 dst>224.1.2.3/6003 inst>55818 seq>1164 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:36.662493 node>1 dst>224.1.2.3/6003 inst>55818 seq>1165 CMD(CC)  seq>154  rate>8.183594 len>60 
+trace>13:40:36.682029 node>1 src>10.0.0.3/33704 inst>55818 ACK(CC) ccRtt:0.114300 ccLoss:0.001346 ccRate:1.996094 kbps rtt:0.019562 len>36 (CLR)
+trace>13:40:38.502872 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.114300 ccLoss:0.001346 ccRate:1.996094 kbps rtt:0.019115 len>36 
+trace>13:40:38.770377 node>1 dst>224.1.2.3/6003 inst>55818 seq>1166 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:38.794472 node>1 dst>224.1.2.3/6003 inst>55818 seq>1167 CMD(CC)  seq>155  rate>8.183594 len>60 
+trace>13:40:38.813689 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.105800 ccLoss:0.001342 ccRate:1.996094 kbps rtt:0.019241 len>36 (CLR)
+trace>13:40:40.906825 node>1 dst>224.1.2.3/6003 inst>55818 seq>1168 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:40.929834 node>1 dst>224.1.2.3/6003 inst>55818 seq>1169 CMD(CC)  seq>156  rate>8.183594 len>60 
+trace>13:40:40.947385 node>1 src>10.0.0.2/35163 inst>55818 ACK(CC) ccRtt:0.097980 ccLoss:0.001339 ccRate:1.996094 kbps rtt:0.017550 len>36 (CLR)
+trace>13:40:42.045547 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.181300 ccLoss:0.001339 ccRate:0.530859 kbps rtt:0.115859 len>36 
+trace>13:40:42.048375 node>1 src>10.0.0.3/33704 inst>55818 ACK(CC) ccRtt:0.105800 ccLoss:0.001339 ccRate:1.996094 kbps rtt:0.017329 len>36 
+trace>13:40:43.044922 node>1 dst>224.1.2.3/6003 inst>55818 seq>1170 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:43.070203 node>1 dst>224.1.2.3/6003 inst>55818 seq>1171 CMD(CC)  seq>157  rate>8.183594 len>68 
+trace>13:40:43.187691 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.167900 ccLoss:0.001335 ccRate:0.597656 kbps rtt:0.117471 len>36 (CLR)
+trace>13:40:45.183124 node>1 dst>224.1.2.3/6003 inst>55818 seq>1172 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:45.204507 node>1 dst>224.1.2.3/6003 inst>55818 seq>1173 CMD(CC)  seq>158  rate>8.183594 len>68 
+trace>13:40:45.322683 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.167900 ccLoss:0.001332 ccRate:0.658789 kbps rtt:0.118183 len>36 (CLR)
+trace>13:40:47.057714 node>1 src>10.0.0.4/50274 inst>55818 ACK(CC) ccRtt:0.143900 ccLoss:0.001332 ccRate:0.658789 kbps rtt:0.121500 len>36 
+trace>13:40:47.314289 node>1 dst>224.1.2.3/6003 inst>55818 seq>1174 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:47.339192 node>1 dst>224.1.2.3/6003 inst>55818 seq>1175 CMD(CC)  seq>159  rate>8.183594 len>68 
+trace>13:40:47.460565 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.167900 ccLoss:0.001328 ccRate:0.660156 kbps rtt:0.121354 len>36 (CLR)
+trace>13:40:49.451644 node>1 dst>224.1.2.3/6003 inst>55818 seq>1176 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:49.472925 node>1 dst>224.1.2.3/6003 inst>55818 seq>1177 CMD(CC)  seq>160  rate>8.183594 len>68 
+trace>13:40:49.587265 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.155400 ccLoss:0.001325 ccRate:1.158203 kbps rtt:0.114344 len>36 (CLR)
+trace>13:40:50.843617 node>1 src>10.0.0.3/33704 inst>55818 ACK(CC) ccRtt:0.097980 ccLoss:0.001325 ccRate:1.996094 kbps rtt:0.016901 len>36 
+trace>13:40:51.585946 node>1 dst>224.1.2.3/6003 inst>55818 seq>1178 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:51.606994 node>1 dst>224.1.2.3/6003 inst>55818 seq>1179 CMD(CC)  seq>161  rate>8.183594 len>68 
+trace>13:40:51.721475 node>1 src>10.0.0.5/55402 inst>55818 ACK(CC) ccRtt:0.155400 ccLoss:0.001321 ccRate:1.158203 kbps rtt:0.114456 len>36 (CLR)
+trace>13:40:53.718248 node>1 dst>224.1.2.3/6003 inst>55818 seq>1180 CMD(FLUSH)  obj>55818 blk>15 seg>60 len>20 
+trace>13:40:53.738775 node>1 dst>224.1.2.3/6003 inst>55818 seq>1181 CMD(CC)  seq>162  rate>8.183594 len>68 
+norm: transmit flushing completed, exiting.

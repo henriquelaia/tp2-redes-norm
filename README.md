@@ -11,7 +11,8 @@ Grupo: Henrique Laia, Alexandre Santos, Daniel Basílio.
 
 Laboratório a funcionar. Feitas com 5 repetições no Mininet: fiabilidade com perdas, receptores
 em condições diferentes, FEC, supressão de NACK e factor de backoff. Feita a
-análise das mensagens numa captura. Por fazer: controlo de congestionamento no Mininet e o póster.
+análise das mensagens numa captura, comparação entre FEC e reenvio de originais, e controlo de
+congestionamento (com filas longas e curtas). Póster A0 em LaTeX em [`poster/latex/`](poster/latex/).
 Detalhe e divisão de tarefas em [`docs/PLANO.md`](docs/PLANO.md).
 
 ## O que está aqui
@@ -27,7 +28,10 @@ Detalhe e divisão de tarefas em [`docs/PLANO.md`](docs/PLANO.md).
 | `scripts/analisar.py`, `graficos.py` | Extraem métricas dos registos e desenham os gráficos (correm dentro do contentor) |
 | `scripts/figura_supressao.py`, `figura_mensagens.py` | Figuras feitas a partir das capturas (NACK por receptor; mensagens ao longo do tempo) |
 | `resultados/` | Evidências: por experiência, `tx.log`, `rxN.log`, `cap.pcap`, `resumo.json` |
-| `poster/` | Póster científico: rascunhos das secções (Metodologia, Mecanismos, Mensagens) |
+| `scripts/fec_vs_retx.py`, `figura_fec_retx.py` | Por bloco, quantos segmentos custaria reparar reenviando originais e com paridade |
+| `scripts/figura_cc.py` | E4: taxa de envio com NORM-CC e duração da fase de *flush* |
+| `scripts/figuras_poster.sh` | Gera as figuras com letra maior para o póster, em `resultados/poster/` |
+| `poster/` | Póster científico: rascunhos das secções e o póster final em `poster/latex/` |
 | `docs/GUIA-E2-E3.md` | Guia de estudo da FEC e da supressão de NACK |
 
 ## Como correr
@@ -48,6 +52,15 @@ REP=3 scripts/campanha.sh perdas               # ou: fec | supressao | cc | toda
 têm de existir no núcleo Linux usado pelo Docker. O núcleo 5.15 do WSL2 não os tem: nesse caso o
 `scripts/mininet.sh` pára com uma mensagem de erro, em vez de correr sem perdas. Testado em macOS
 (Apple Silicon); em Windows os scripts arrancam, mas o cenário B precisa de um núcleo com `netem`.
+
+### Gerar o póster
+
+```bash
+scripts/figuras_poster.sh        # figuras do póster (Docker), em resultados/poster/
+poster/latex/construir.sh        # compila poster/latex/poster.pdf (precisa do tectonic)
+```
+
+O póster é A0 vertical (841 × 1189 mm), como o regulamento dos pósteres da UBI.
 
 ### Ver o tráfego no Wireshark
 
@@ -90,7 +103,7 @@ receptor. As métricas vêm do *trace* do próprio `norm` (cada mensagem enviada
 | 20 % | 9/9 | 14,9 | 1,32 | 25 |
 | 30 % | 9/9 | 17,6 | 1,57 | 29 |
 
-Toda a reparação foi feita com segmentos de paridade (FEC), nunca reenviando os originais.
+Em todas as experiências a reparação foi feita só com segmentos de paridade (FEC): a paridade disponível por bloco (32) chegou sempre, por isso não foi preciso reenviar originais. O NORM pode reenviá-los (RFC 5740, §5.4.2), mas só depois de esgotar a paridade ou quando se perde um bloco inteiro.
 
 ### Cenário B (Mininet)
 
@@ -112,16 +125,16 @@ A causa está nos `tx.log`: o emissor tem taxa fixa (2 Mbit/s) e intercala as re
 dados novos, por isso o último segmento original sai aos 8,1 s sem perdas e muito mais tarde
 com 30 %; o ramo bom termina cerca de 0,15 s depois disso (entre 10,1 e 10,9 s nas 5 repetições).
 
-**Atraso do ramo mau** (`mn-atraso`, 10 % de perdas no ramo mau, 5 repetições por ponto)
+**Atraso do ramo mau** (`mn-atraso`, 10 % de perdas no ramo mau, 10 repetições por ponto)
 
 ![mn-atraso](resultados/mn-atraso.png)
 
 | Atraso da ligação do ramo mau | Íntegros | Tempo ramo bom (s) | Tempo ramo mau (s) | Pacotes DATA / mínimo | NACK (total) |
 |---|---|---|---|---|---|
-| 10 ms | 20/20 | 9,0 | 12,7 | 1,11 | 7,2 |
-| 50 ms | 20/20 | 8,9 | 13,4 | 1,12 | 7,6 |
-| 100 ms | 20/20 | 8,9 | 14,0 | 1,11 | 7,0 |
-| 200 ms | 20/20 | 8,5 | 17,8 | 1,11 | 4,8 |
+| 10 ms | 40/40 | 8,9 | 13,0 | 1,11 | 7,6 |
+| 50 ms | 40/40 | 8,9 | 13,2 | 1,12 | 7,4 |
+| 100 ms | 40/40 | 8,9 | 13,4 | 1,11 | 6,8 |
+| 200 ms | 40/40 | 8,6 | 19,5 | 1,11 | 5,1 |
 
 O atraso só penaliza o ramo que o tem: o custo em pacotes mantém-se e o ramo bom não é afectado.
 
@@ -168,6 +181,30 @@ Análise completa em [`poster/mecanismos-fec-nack.md`](poster/mecanismos-fec-nac
 Cada ciclo de reparação vê-se na captura: NACK, pausa nos dados originais, rajada de paridade.
 Análise em [`poster/mensagens.md`](poster/mensagens.md).
 
+**Paridade contra reenvio de originais** (`scripts/fec_vs_retx.py`, a partir das campanhas `perdas` e `mn-perdas`)
+
+![fec-vs-retx](resultados/fec-vs-retx.png)
+
+Para cada bloco conta-se, por receptor, quantos originais se perderam. Reenviar originais em
+multicast custa a **união** dessas perdas; com paridade basta o **máximo** (qualquer segmento de
+paridade substitui qualquer original). Com perdas independentes (cenário A) a paridade precisa de
+quase metade: com 10 % de perdas, 260 segmentos contra 526. Com perdas partilhadas (cenário B) os
+receptores perdem os mesmos pacotes e as duas estratégias custam o mesmo.
+
+**Controlo de congestionamento** (`mn-cc`, 5 repetições, e `mn-cc-fila`, 3 repetições; 1 MB, sem perdas configuradas)
+
+![cc-filas](resultados/cc-filas.png)
+
+| Ligações | Íntegros | Último receptor, fila 1000 (s) | Emissor termina, fila 1000 (s) | Último receptor, fila 20 (s) | Emissor termina, fila 20 (s) |
+|---|---|---|---|---|---|
+| 0,5 Mbit/s | 20/20 · 12/12 | 20,7 | 180–192 | 22,5 | 59–61 |
+| 1 Mbit/s | 20/20 · 12/12 | 12,5 | 89–98 | 13,1 | 47–51 |
+| 2 Mbit/s | 20/20 · 12/12 | 9,1 | 52–57 | 9,4 | 43–45 |
+
+Com a fila de 1000 pacotes o ficheiro inteiro cabe na fila: não há perdas, os receptores anunciam
+o dobro da taxa que recebem (arranque lento) e o emissor envia a cerca do dobro da capacidade.
+Com 20 pacotes há perdas (≈0,2 %) e a taxa segue a capacidade da ligação.
+
 ## Limitações conhecidas
 
 - Nos dois cenários o multicast é inundado ao nível 2 (bridges); não há routers nem encaminhamento multicast (IGMP *snooping*, PIM).
@@ -175,7 +212,14 @@ Análise em [`poster/mensagens.md`](poster/mensagens.md).
 - As perdas e o atraso de uma ligação aplicam-se nos dois sentidos: os NACK também se perdem.
 - As perdas são independentes por pacote; não se testaram perdas em rajada.
 - Entre 10 e 100 ms de atraso as diferenças ficam dentro da variação entre repetições
-  (11,3–16,5 s no ramo mau), porque o GRTT anunciado pelo emissor (0,17–0,23 s) é maior do que
+  (11,0–17,6 s no ramo mau, 10 repetições), porque o GRTT anunciado pelo emissor (0,17–0,23 s) é maior do que
   o RTT real e é ele que fixa o backoff dos NACK. Só com 200 ms o ramo mau fica claramente mais lento.
-- Com `--cc on`, os dados chegam em poucos segundos mas o emissor demora ~1,5 min a terminar a
-  fase de *flush* (a taxa cai para ~8 kbit/s). Ainda por explicar.
+- Com `--cc on` e filas de 1000 pacotes, o ficheiro de 1 MB (977 segmentos) cabe inteiro na fila:
+  nunca há perdas, e o NORM-CC fica no arranque lento, em que cada receptor anuncia o dobro da taxa
+  que recebe (RFC 5740, §5.5.2.3). O emissor envia a cerca do dobro da capacidade e o excesso espera
+  na fila. Com filas de 20 pacotes (`mn-cc-fila`) já há perdas e a taxa segue a capacidade.
+- Com `--cc on`, depois dos dados a taxa recebida cai para zero e o emissor desce ao mínimo
+  (≈1,3 kbit/s; `rate>` no *trace* está em kbit/s). O GRTT anunciado passa a ser o tempo de enviar
+  um pacote a essa taxa e os 20 `CMD(FLUSH)`, espaçados de 2·GRTT, demoram minutos: o emissor
+  termina 180–192 s depois do primeiro DATA a 0,5 Mbit/s, 89–98 s a 1 Mbit/s e 52–57 s a 2 Mbit/s
+  (5 repetições), quando os receptores já tinham o ficheiro aos 20, 13 e 9 s.

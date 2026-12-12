@@ -1,0 +1,79 @@
+{
+  "parametros": {
+    "nome": "mn-cc-2-r5",
+    "ambiente": "mininet",
+    "receptores": "4",
+    "ramos": "bom,bom,mau,mau",
+    "sha256": "7cccc72ca3013a9b1b7d88a43d2d80a9126e8e75e3a253f8eae45aade156f575",
+    "por_ramo": "2",
+    "perda_bom": "0",
+    "perda_mau": "0.0",
+    "atraso_bom": "5ms",
+    "atraso_mau": "50ms",
+    "largura": "2.0",
+    "tamanho": "1000000",
+    "taxa": "2000000",
+    "cc": "on",
+    "bloco": "64",
+    "paridade": "32",
+    "auto": "0",
+    "backoff": "4",
+    "fila": "None"
+  },
+  "segmentos_do_ficheiro": 977,
+  "data_enviados": 977,
+  "data_originais": 977,
+  "data_retransmitidos": 0,
+  "data_paridade": 0,
+  "sobrecarga": 1.0,
+  "nacks_enviados_total": 0,
+  "nacks_suprimidos_total": 0,
+  "nacks_recebidos_emissor": 0,
+  "duracao_media_s": 8.952,
+  "duracao_max_s": 8.977,
+  "receptores_integros": 4,
+  "receptores": 4,
+  "mensagens_enviadas_emissor": {
+    "CMD(CC)": 70,
+    "INFO": 1,
+    "DATA": 977,
+    "CMD(FLUSH)": 20
+  },
+  "mensagens_recebidas_emissor": {
+    "ACK(CC)": 81
+  },
+  "por_receptor": [
+    {
+      "nome": "rx1",
+      "nacks": 0,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.931,
+      "integro": true,
+      "descartados": 0
+    },
+    {
+      "nome": "rx2",
+      "nacks": 0,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.924,
+      "integro": true,
+      "descartados": 0
+    },
+    {
+      "nome": "rx3",
+      "nacks": 0,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.977,
+      "integro": true,
+      "descartados": 0
+    },
+    {
+      "nome": "rx4",
+      "nacks": 0,
+      "nacks_suprimidos": 0,
+      "duracao_s": 8.977,
+      "integro": true,
+      "descartados": 0
+    }
+  ]
+}

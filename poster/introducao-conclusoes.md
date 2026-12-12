@@ -28,8 +28,8 @@ chamada **implosão de feedback**.
 - **Controlo de congestionamento** (NORM-CC), para conviver com o TCP na mesma rede.
 - **Sem ligação.** Não há *handshake*; um receptor pode juntar-se a meio da transmissão.
 
-**Onde se usa.** Distribuição de ficheiros e de fluxos de dados para grupos, redes sem fios e
-tácticas com perdas elevadas, e ligações por satélite ou com canal de retorno limitado. A
+**Onde se usa.** Distribuição de ficheiros e de fluxos de dados para grupos, ligações com perdas
+elevadas e ligações por satélite ou com canal de retorno limitado. A
 implementação de referência é do Naval Research Laboratory (EUA) e o ZeroMQ inclui um
 transporte NORM.
 
@@ -47,8 +47,8 @@ NORM, com um só NACK e uma reparação de paridade que serve a todos.
 1. **Fiável até 30 % de perdas.** O ficheiro chegou íntegro (SHA-256) a todos os receptores em
    todas as execuções. O custo cresce com a perda: 1,11× os pacotes mínimos com 10 % e 1,47×
    com 30 %.
-2. **Reparar é enviar paridade.** Nenhum segmento original foi reenviado em nenhuma experiência:
-   toda a reparação foi feita com Reed–Solomon.
+2. **Reparar é enviar paridade.** Em nenhuma experiência foi preciso reenviar originais: a paridade
+   disponível por bloco chegou sempre. O NORM só reenvia originais quando a esgota (RFC 5740, §5.4.2).
 3. **A FEC proactiva troca largura de banda por tempo.** Com 12 segmentos de paridade por bloco
    os NACK caem de 7,6 para 1,0 e o ramo mau termina 3,5 s mais cedo, mas todos recebem 19 % de
    pacotes a mais, incluindo quem não perde nada.

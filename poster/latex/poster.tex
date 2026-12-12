@@ -1,0 +1,283 @@
+% Póster A0 (841 x 1189 mm, vertical), como pede o regulamento dos pósteres da UBI.
+% Compilar: poster/latex/construir.sh  (copia as figuras de resultados/poster/ e corre o tectonic)
+\documentclass{article}
+\usepackage[paperwidth=841mm,paperheight=1189mm,margin=0mm]{geometry}
+\usepackage{libertinus}
+\usepackage{graphicx,xcolor,tikz,array,booktabs,enumitem,ragged2e}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\graphicspath{{img/}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\definecolor{ubi}{HTML}{00246B}     % azul do logótipo da UBI
+\definecolor{tinta}{HTML}{222222}
+\definecolor{azul}{HTML}{2A6FB0}    % as mesmas cores das figuras
+\definecolor{laranja}{HTML}{D9730D}
+\definecolor{cinza}{HTML}{6B6B6B}
+\definecolor{linha}{HTML}{C9CED8}
+\color{tinta}
+
+% tamanhos (pt) pensados para ler a 1,5 m
+\newcommand{\corpo}{\fontsize{24}{31.5}\selectfont}
+\newcommand{\pequeno}{\fontsize{20.5}{26}\selectfont}
+\newcommand{\legenda}{\fontsize{19.5}{25}\selectfont}
+
+% título de secção: número e nome em versaletes, filete fino por baixo
+\newcommand{\seccao}[2]{%
+  \par\vspace{8mm}%
+  {\fontsize{38}{44}\selectfont\color{ubi}\textbf{#1}\enspace\textsc{#2}\par}%
+  \vspace{4mm}{\color{ubi}\rule{\linewidth}{1.6pt}}\par\vspace{5mm}}
+\newcommand{\sub}[1]{\par\vspace{5mm}{\fontsize{28}{34}\selectfont\color{ubi}\textbf{#1}\par}\vspace{3mm}}
+\newcommand{\figura}[3][\linewidth]{% largura, ficheiro, legenda
+  \par\vspace{4mm}\includegraphics[width=#1]{#2}\par\vspace{2mm}%
+  {\legenda\color{cinza}#3\par}\vspace{3mm}}
+\newcommand{\destaque}[1]{\textbf{\color{ubi}#1}}
+
+\setlist{leftmargin=1.1em,itemsep=4mm,topsep=3mm,parsep=0pt,label={\color{ubi}\textbullet}}
+
+\newlength{\margem}\setlength{\margem}{30mm}
+\newlength{\inter}\setlength{\inter}{24mm}
+\newlength{\trescol}\setlength{\trescol}{\dimexpr(841mm-2\margem-2\inter)/3\relax}
+\newlength{\duascol}\setlength{\duascol}{\dimexpr(841mm-2\margem-\inter)/2\relax}
+
+\begin{document}
+\corpo
+% ------------------------------------------------------------------ cabeçalho
+\noindent\begin{tikzpicture}[remember picture,overlay]
+  \fill[ubi] (current page.north west) rectangle ([yshift=-130mm]current page.north east);
+  \node[anchor=north west,inner sep=0] at ([xshift=\margem,yshift=-29mm]current page.north west)
+    {\includegraphics[height=72mm]{logo-ubi-branco.pdf}};
+  \node[anchor=north west,inner sep=0,text width=560mm,align=left,text=white]
+    at ([xshift=250mm,yshift=-19mm]current page.north west) {%
+    {\fontsize{82}{90}\selectfont\textbf{NORM: multicast fiável por NACK}\par}
+    \vspace{5mm}
+    {\fontsize{38}{46}\selectfont FEC, supressão de NACK e controlo de congestionamento\\
+     medidos na implementação de referência (RFC~5740)\par}
+    \vspace{9mm}
+    {\fontsize{30}{36}\selectfont\textbf{Henrique Laia\quad·\quad Alexandre Santos\quad·\quad Daniel Basílio}\par}
+    \vspace{3mm}
+    {\fontsize{24}{30}\selectfont Departamento de Informática, Universidade da Beira Interior\quad—\quad Trabalho Prático~2, dezembro de 2026\par}};
+\end{tikzpicture}
+\vspace*{121mm}
+
+\hspace*{\margem}%
+% ================================================================== linha 1: três colunas
+\begin{minipage}[t]{\trescol}
+\seccao{1}{Introdução e objetivos}
+Enviar o mesmo ficheiro a muitos receptores pede \textbf{multicast}, que corre sobre UDP e perde
+pacotes. Confirmar cada pacote, como no TCP, não escala: com $N$ receptores chegam ao emissor
+$N$ confirmações por pacote (\emph{implosão de feedback}).
+
+\sub{A resposta do NORM}
+\begin{itemize}
+  \item Os receptores \textbf{só falam quando lhes falta algo} (NACK).
+  \item O emissor repara com \textbf{paridade Reed–Solomon}: o mesmo pacote serve a receptores
+        que perderam pacotes diferentes.
+  \item Antes de pedir, cada receptor \textbf{espera um tempo aleatório}; quem ouve um NACK
+        que já cobre a sua falta cala-se.
+  \item Taxa ajustada à rede (NORM-CC, baseado no TFMCC) e sem \emph{handshake}.
+\end{itemize}
+Usado para distribuir ficheiros e fluxos a grupos, em ligações com perdas ou com pouco canal de
+retorno (p.\,ex.\ satélite); o ZeroMQ tem um transporte NORM.
+
+\sub{Perguntas do trabalho}
+\begin{enumerate}[label={\color{ubi}\textbf{Q\arabic*}},leftmargin=1.9em]
+  \item O ficheiro chega íntegro com perdas? Quanto custa?
+  \item A paridade poupa tráfego face a reenviar originais?
+  \item O feedback cresce com o tamanho do grupo?
+  \item Como se comporta o controlo de congestionamento?
+\end{enumerate}
+\end{minipage}%
+\hspace{\inter}%
+\begin{minipage}[t]{\trescol}
+\seccao{2}{Arquitetura e mecanismos}
+O emissor parte cada objeto (ficheiro, bloco de memória ou fluxo) em \textbf{blocos} de $k$
+segmentos e calcula até $n-k$ segmentos de paridade por bloco. Recebendo \emph{quaisquer} $k$
+dos $n$, o bloco recupera-se.
+
+\par\vspace{6mm}
+\begin{tikzpicture}[x=10.4mm,y=10mm,
+    seg/.style={draw=white,line width=1.2pt,minimum width=10.4mm,minimum height=13mm,inner sep=0}]
+  \foreach \i in {0,...,9} \node[seg,fill=azul] at (\i,0) {};
+  \node at (10.6,0) {\large$\cdots$};
+  \foreach \i in {12,...,15} \node[seg,fill=laranja] at (\i,0) {};
+  \node at (16.6,0) {\large$\cdots$};
+  \draw[ubi,line width=1.5pt] (-0.5,-1.2) -- (11.3,-1.2) node[midway,below=1mm,text=tinta]
+     {\pequeno $k=64$ segmentos do ficheiro (1024\,B)};
+  \draw[laranja,line width=1.5pt] (11.5,1.2) -- (17.2,1.2) node[midway,above=1mm,text=tinta]
+     {\pequeno até 32 de paridade};
+\end{tikzpicture}
+
+\sub{Um ciclo de reparação}
+\begin{enumerate}[label={\color{ubi}\textbf{\arabic*}},leftmargin=1.3em]
+  \item No fim de um bloco ou ao receber \texttt{CMD(FLUSH)}, o receptor vê o que lhe falta.
+  \item Espera um tempo aleatório (exponencial truncada) até $K\cdot\mathrm{GRTT}$, com $K=4$;
+        se ouvir um NACK que cubra a falta, não envia o seu.
+  \item O emissor junta os NACK durante $(K+1)\cdot\mathrm{GRTT}$ e responde com paridade
+        ainda não enviada. Só reenvia originais se a paridade não chegar ou faltar um bloco inteiro.
+  \item No fim dos dados repete \texttt{CMD(FLUSH)} a cada $2\cdot\mathrm{GRTT}$, 20 vezes,
+        para revelar perdas na cauda.
+\end{enumerate}
+O \textbf{GRTT} (maior RTT do grupo) mede-se com \texttt{CMD(CC)}/\texttt{ACK(CC)} e vai em todas
+as mensagens do emissor, com o $K$ e o tamanho do grupo: o receptor não precisa de configuração.
+
+\sub{Mensagens}
+{\pequeno
+\begin{tabular}{@{}>{\ttfamily}l l l@{}}
+\toprule
+\normalfont\textbf{Tipo} & \textbf{Quem} & \textbf{Para quê}\\
+\midrule
+INFO (1)     & emissor   & nome e parâmetros da FEC\\
+DATA (2)     & emissor   & segmentos originais e de paridade\\
+CMD (3)      & emissor   & FLUSH, CC, REPAIR\_ADV, …\\
+NACK (4)     & receptor  & pede o que falta (multicast)\\
+ACK (5)      & receptor  & resposta ao \texttt{CMD(CC)}: RTT e taxa\\
+\bottomrule
+\end{tabular}\par}
+\end{minipage}%
+\hspace{\inter}%
+\begin{minipage}[t]{\trescol}
+\seccao{3}{Metodologia}
+Implementação de referência do NRL (\texttt{norm}, \emph{commit} \texttt{ddad2f1}), sem mudar o
+protocolo. Nosso: o cenário, a automação, as métricas e a análise.
+
+\par\vspace{6mm}
+\begin{tikzpicture}[x=10mm,y=8mm,
+    no/.style={draw=ubi,line width=1.4pt,fill=white,minimum width=26mm,minimum height=13mm,font=\pequeno},
+    sw/.style={draw=ubi,line width=1.4pt,fill=ubi!8,circle,minimum size=13mm,inner sep=0,font=\pequeno}]
+  \node[no] (tx) at (0,0) {emissor};
+  \node[sw] (s1) at (6.5,0) {s1};
+  \node[sw] (s2) at (12.5,3.6) {s2};
+  \node[sw] (s3) at (12.5,-3.6) {s3};
+  \node[no] (r1) at (19.5,5.2) {rx1};  \node[no] (r2) at (19.5,2.0) {rx2};
+  \node[no] (r3) at (19.5,-2.0) {rx3}; \node[no] (r4) at (19.5,-5.2) {rx4};
+  \draw[line width=1.4pt] (tx)--(s1) (s2)--(r1) (s2)--(r2) (s3)--(r3) (s3)--(r4);
+  \draw[line width=2.2pt,azul] (s1)--(s2) node[midway,above left=0mm,font=\pequeno,align=right] {ramo bom\\5\,ms, 0\,\%};
+  \draw[line width=2.2pt,laranja] (s1)--(s3) node[midway,below left=0mm,font=\pequeno,align=right] {ramo mau\\50\,ms, $p$\,\%};
+  \node[font=\pequeno,text=cinza,below=1mm of r4] {(E3: até 8)};
+\end{tikzpicture}
+
+\par\vspace{5mm}
+{\pequeno
+\begin{tabular}{@{}p{40mm}p{\dimexpr\linewidth-44mm\relax}@{}}
+\toprule
+Rede       & Mininet em Docker; 10\,Mbit/s (\texttt{tc htb}), atraso e perda com \texttt{netem}\\
+Perdas     & na ligação s1–s3: \textbf{as mesmas} para todo o ramo mau\\
+Controlo   & Docker, 3 receptores com perdas \textbf{independentes} (\texttt{iptables})\\
+Ficheiro   & 2\,MB = 1954 segmentos; emissor a 2\,Mbit/s (NORM-CC só no E4)\\
+FEC        & Reed–Solomon, 64 + até 32 por bloco\\
+Repetições & 5 por ponto (controlo: 3)\\
+\bottomrule
+\end{tabular}\par}
+
+\sub{O que se mede}
+\begin{itemize}
+  \item \textbf{Integridade}: SHA-256 em cada receptor.
+  \item \textbf{Tempo}: do 1.º DATA ao ficheiro completo.
+  \item \textbf{Custo}: DATA enviados ÷ 1954; NACK (\emph{trace} do \texttt{norm}).
+  \item \textbf{Mensagens}: \texttt{tcpdump} no ramo mau, lido no Wireshark.
+\end{itemize}
+\end{minipage}
+
+% ================================================================== linha 2: resultados, duas colunas
+\vspace{6mm}
+\hspace*{\margem}\begin{minipage}{\dimexpr841mm-2\margem\relax}\seccao{4}{Resultados e discussão}\end{minipage}
+
+\hspace*{\margem}%
+\begin{minipage}[t]{\duascol}
+\sub{E1 — Fiabilidade e custo com perdas (Q1)}
+\destaque{1140 de 1140} receções íntegras em 187 execuções, até 30\,\% de perdas. Os pacotes a mais
+crescem com a perda (1,11× com 10\,\%, 1,47× com 30\,\%). O ramo bom só atrasa
+2,2\,s com 30\,\% no outro ramo: as reparações ocupam a taxa fixa do emissor.
+\figura{mn-perdas.png}{Fig.~1. Ramo mau com perda $p$; média de 5 execuções, barra = mínimo–máximo.
+Sem supressão = NACK enviados + suprimidos.}
+
+\sub{E2 — Paridade contra reenvio de originais (Q2)}
+Para cada bloco contámos os originais perdidos por receptor. Reenviar originais em multicast
+custa a \emph{união} das perdas; com paridade basta o \emph{máximo}. Com perdas independentes a
+paridade poupa \destaque{quase metade}; com perdas partilhadas as duas coincidem.
+\figura{fec-vs-retx.png}{Fig.~2. Mínimo teórico de cada estratégia, calculado das perdas
+registadas, e paridade que o emissor enviou de facto.}
+{\pequeno
+\begin{tabular}{@{}l r r r r@{}}
+\toprule
+Paridade proativa por bloco        & 0     & 8     & 12    & 16\\
+\midrule
+Tempo no ramo mau (s)              & 13,4  & 11,3  & 9,9   & 10,4\\
+NACK enviados                      & 7,6   & 5,6   & 1,0   & 0\\
+DATA enviados / mínimo             & 1,11  & 1,14  & 1,19  & 1,25\\
+\bottomrule
+\end{tabular}\par}
+\vspace{2mm}{\legenda\color{cinza}Tab.~1. Paridade enviada sem esperar por NACK (\texttt{auto}), 10\,\% de perda. Menos espera, mais tráfego para todos.\par}
+\end{minipage}%
+\hspace{\inter}%
+\begin{minipage}[t]{\duascol}
+\sub{E3 — Supressão de NACK (Q3)}
+De 1 para 8 receptores atrás da mesma ligação, os NACK enviados ficam entre
+\destaque{5,8 e 7,4}; os suprimidos sobem de 0 para 47. Sem a espera aleatória ($K=0$),
+os 8 pedem ao mesmo tempo: 187 NACK.
+\figura{supressao-captura-v2.png}{Fig.~3. NACK capturados num receptor do ramo mau
+(8 receptores, 5\,\% de perda). Esquerda: $K=4$; direita: $K=0$.}
+
+
+{\pequeno
+\begin{tabular}{@{}l r r r r r@{}}
+\toprule
+Factor de espera $K$                & 0     & 1     & 2     & 4     & 8\\
+\midrule
+NACK enviados                      & 187   & 14,4  & 10,2  & 6,4   & 4,4\\
+Tempo no ramo mau (s)              & 9,5   & 9,8   & 10,2  & 11,1  & 14,6\\
+\bottomrule
+\end{tabular}\par}
+\vspace{2mm}{\legenda\color{cinza}Tab.~2. A supressão custa tempo: cada pedido espera até $K\cdot$GRTT.\par}
+
+\sub{E4 — Controlo de congestionamento (Q4)}
+Com filas de 1000 pacotes o ficheiro (977 segmentos) cabe todo na fila: nunca há perdas e cada
+receptor anuncia o dobro da taxa que recebe (arranque lento do TFMCC). O emissor envia ao
+\destaque{dobro da capacidade} e o excesso espera na fila. Com filas de \destaque{20 pacotes} há
+perdas (0,2\,\%) e a taxa passa a seguir a capacidade. Nos dois casos, sem dados a taxa recebida
+cai a zero, o emissor desce ao mínimo e os 20 \texttt{CMD(FLUSH)} arrastam-se.
+\figura{cc-filas.png}{Fig.~4. NORM-CC ligado, ficheiro de 1\,MB. Uma execução de cada; nas outras repetições
+o emissor termina aos 180–192, 89–98 e 52–57\,s (fila 1000, 5×) e aos 59–61, 47–51 e 43–45\,s (fila 20, 3×).}
+\end{minipage}
+
+% ================================================================== linha 3: conclusões, limitações, referências
+\vspace{4mm}
+\hspace*{\margem}%
+\begin{minipage}[t]{\trescol}
+\seccao{5}{Conclusões}
+\begin{enumerate}[label={\color{ubi}\textbf{\arabic*}},leftmargin=1.3em,itemsep=2.5mm]
+  \item Íntegro até 30\,\% de perdas; o custo cresce com a perda.
+  \item A paridade vale mais quando cada receptor perde pacotes diferentes.
+  \item A supressão mantém o feedback quase constante, à custa de tempo.
+  \item Paridade proativa: menos NACK e espera, mais tráfego.
+  \item O GRTT dita as esperas: 10–100\,ms de atraso dão 13,0–13,4\,s; 200\,ms, 19,5\,s.
+  \item O NORM-CC só sai do arranque lento com perdas.
+\end{enumerate}
+\end{minipage}%
+\hspace{\inter}%
+\begin{minipage}[t]{\trescol}
+\seccao{6}{Limitações}
+\begin{itemize}
+  \item Multicast inundado na camada 2: sem routers nem IGMP/PIM.
+  \item Perdas aleatórias, sem rajadas; até 16 receptores; um emissor.
+  \item E4 sem tráfego TCP a competir e com um ficheiro pequeno (1\,MB).
+  \item Tempos absolutos dependem da máquina (tudo num portátil).
+\end{itemize}
+\end{minipage}%
+\hspace{\inter}%
+\begin{minipage}[t]{\trescol}
+\seccao{7}{Referências}
+{\legenda
+\begin{enumerate}[label={[\arabic*]},leftmargin=1.6em,itemsep=2mm]
+  \item B. Adamson et al., \emph{NORM Transport Protocol}, RFC 5740, IETF, 2009.
+  \item B. Adamson et al., \emph{Multicast NACK Building Blocks}, RFC 5401, IETF, 2008.
+  \item J. Lacan et al., \emph{Reed–Solomon FEC Schemes}, RFC 5510, IETF, 2009.
+  \item J. Widmer, M. Handley, \emph{TFMCC}, RFC 4654, IETF, 2006.
+  \item J. Nonnenmacher, E. Biersack, Scalable feedback for large groups, \emph{IEEE/ACM ToN} 7(3), 1999.
+  \item U.S. NRL, \emph{NORM}, \texttt{github.com/USNavalResearchLaboratory/norm}.
+  \item B. Lantz et al., A network in a laptop (Mininet), \emph{ACM HotNets}, 2010.
+\end{enumerate}
+Código, registos e capturas: \texttt{github.com/henriquelaia/tp2-redes-norm}\par}
+\end{minipage}
+\end{document}

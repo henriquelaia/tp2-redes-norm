@@ -1,0 +1,1197 @@
+Proto Warn: ProtoSocket::EnableRecvDstAddr() setsocktopt(IPV6_PKTINFO) error: Protocol not available
+trace>13:18:13.293640 node>11 src>10.0.0.1/38041 inst>49268 seq>0 CMD(CC)  seq>0  rate>8.183594 len>28 
+trace>13:18:13.324673 node>11 src>10.0.0.1/38041 inst>49268 seq>1 INFO obj>49268 len>37 
+Proto Info: 13:18:13.324719 start rx object>49268 sender>1
+trace>13:18:13.362593 node>11 src>10.0.0.1/38041 inst>49268 seq>2 DATA obj>49268 blk>0 seg>0 len>1056 
+trace>13:18:14.394594 node>11 src>10.0.0.1/38041 inst>49268 seq>3 CMD(CC)  seq>1  rate>8.183594 len>28 
+trace>13:18:14.416607 node>11 src>10.0.0.1/38041 inst>49268 seq>4 DATA obj>49268 blk>0 seg>1 len>1056 
+trace>13:18:15.364353 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.266300 ccLoss:0.000000 ccRate:30.957031 kbps rtt:0.131565 len>36 
+trace>13:18:15.457402 node>11 src>10.0.0.1/38041 inst>49268 seq>5 CMD(CC)  seq>2  rate>16.386719 len>36 
+trace>13:18:15.466494 node>11 src>10.0.0.1/38041 inst>49268 seq>6 DATA obj>49268 blk>0 seg>2 len>1056 
+trace>13:18:15.571965 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.133300 ccLoss:0.000000 ccRate:30.957031 kbps rtt:0.124571 len>36 (CLR)
+trace>13:18:15.797450 node>11 src>10.0.0.1/38041 inst>49268 seq>7 CMD(CC)  seq>3  rate>16.386719 len>36 
+trace>13:18:15.797496 node>11 src>10.0.0.1/38041 inst>49268 seq>8 DATA obj>49268 blk>0 seg>3 len>1056 
+trace>13:18:15.914458 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.133300 ccLoss:0.000000 ccRate:30.957031 kbps rtt:0.126593 len>36 (CLR)
+trace>13:18:16.075386 node>11 src>10.0.0.1/38041 inst>49268 seq>9 CMD(CC)  seq>4  rate>30.957031 len>36 
+trace>13:18:16.084434 node>11 src>10.0.0.1/38041 inst>49268 seq>10 DATA obj>49268 blk>0 seg>4 len>1056 
+trace>13:18:16.194355 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.133300 ccLoss:0.000000 ccRate:30.957031 kbps rtt:0.128591 len>36 (CLR)
+trace>13:18:16.354383 node>11 src>10.0.0.1/38041 inst>49268 seq>11 CMD(CC)  seq>5  rate>30.957031 len>36 
+trace>13:18:16.364790 node>11 src>10.0.0.1/38041 inst>49268 seq>12 DATA obj>49268 blk>0 seg>5 len>1056 
+trace>13:18:16.470808 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.133300 ccLoss:0.000000 ccRate:31.484375 kbps rtt:0.124558 len>36 (CLR)
+trace>13:18:16.643892 node>11 src>10.0.0.1/38041 inst>49268 seq>13 CMD(CC)  seq>6  rate>31.484375 len>36 
+trace>13:18:16.643992 node>11 src>10.0.0.1/38041 inst>49268 seq>14 DATA obj>49268 blk>0 seg>6 len>1056 
+trace>13:18:16.758638 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.133300 ccLoss:0.000000 ccRate:62.617188 kbps rtt:0.124394 len>36 (CLR)
+trace>13:18:16.916201 node>11 src>10.0.0.1/38041 inst>49268 seq>15 CMD(CC)  seq>7  rate>62.617188 len>36 
+trace>13:18:16.916252 node>11 src>10.0.0.1/38041 inst>49268 seq>16 DATA obj>49268 blk>0 seg>7 len>1056 
+trace>13:18:17.038999 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.123400 ccLoss:0.000000 ccRate:62.617188 kbps rtt:0.131522 len>36 (CLR)
+trace>13:18:17.053970 node>11 src>10.0.0.1/38041 inst>49268 seq>17 CMD(CC)  seq>8  rate>62.617188 len>36 
+trace>13:18:17.054004 node>11 src>10.0.0.1/38041 inst>49268 seq>18 DATA obj>49268 blk>0 seg>8 len>1056 
+trace>13:18:17.164121 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.123400 ccLoss:0.000000 ccRate:62.617188 kbps rtt:0.119442 len>36 (CLR)
+trace>13:18:17.190932 node>11 src>10.0.0.1/38041 inst>49268 seq>19 CMD(CC)  seq>9  rate>62.617188 len>36 
+trace>13:18:17.193893 node>11 src>10.0.0.1/38041 inst>49268 seq>20 DATA obj>49268 blk>0 seg>9 len>1056 
+trace>13:18:17.309128 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.123400 ccLoss:0.000000 ccRate:75.800781 kbps rtt:0.126737 len>36 (CLR)
+trace>13:18:17.339044 node>11 src>10.0.0.1/38041 inst>49268 seq>21 CMD(CC)  seq>10  rate>62.617188 len>36 
+trace>13:18:17.339106 node>11 src>10.0.0.1/38041 inst>49268 seq>22 DATA obj>49268 blk>0 seg>10 len>1056 
+trace>13:18:17.445904 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.123400 ccLoss:0.000000 ccRate:123.828125 kbps rtt:0.117309 len>36 (CLR)
+trace>13:18:17.445982 node>11 src>10.0.0.1/38041 inst>49268 seq>23 CMD(CC)  seq>11  rate>75.800781 len>36 
+trace>13:18:17.447276 node>11 src>10.0.0.1/38041 inst>49268 seq>24 DATA obj>49268 blk>0 seg>11 len>1056 
+trace>13:18:17.562073 node>11 src>10.0.0.1/38041 inst>49268 seq>25 CMD(CC)  seq>12  rate>123.828125 len>36 
+trace>13:18:17.562115 node>11 src>10.0.0.1/38041 inst>49268 seq>26 DATA obj>49268 blk>0 seg>12 len>1056 
+trace>13:18:17.565698 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.123400 ccLoss:0.000000 ccRate:123.828125 kbps rtt:0.127886 len>36 (CLR)
+trace>13:18:17.636299 node>11 src>10.0.0.1/38041 inst>49268 seq>27 DATA obj>49268 blk>0 seg>13 len>1056 
+trace>13:18:17.672881 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.123400 ccLoss:0.000000 ccRate:135.937500 kbps rtt:0.118713 len>36 (CLR)
+trace>13:18:17.702826 node>11 src>10.0.0.1/38041 inst>49268 seq>28 CMD(CC)  seq>13  rate>123.828125 len>36 
+trace>13:18:17.702857 node>11 src>10.0.0.1/38041 inst>49268 seq>29 DATA obj>49268 blk>0 seg>14 len>1056 
+trace>13:18:17.763978 node>11 src>10.0.0.1/38041 inst>49268 seq>30 DATA obj>49268 blk>0 seg>15 len>1056 
+trace>13:18:17.822647 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.123400 ccLoss:0.000000 ccRate:187.890625 kbps rtt:0.128925 len>36 (CLR)
+trace>13:18:17.824483 node>11 src>10.0.0.1/38041 inst>49268 seq>31 CMD(CC)  seq>14  rate>135.937500 len>36 
+trace>13:18:17.825661 node>11 src>10.0.0.1/38041 inst>49268 seq>32 DATA obj>49268 blk>0 seg>16 len>1056 
+trace>13:18:17.882430 node>11 src>10.0.0.1/38041 inst>49268 seq>33 DATA obj>49268 blk>0 seg>17 len>1056 
+trace>13:18:17.925456 node>11 src>10.0.0.1/38041 inst>49268 seq>34 CMD(CC)  seq>15  rate>187.890625 len>36 
+trace>13:18:17.925503 node>11 src>10.0.0.1/38041 inst>49268 seq>35 DATA obj>49268 blk>0 seg>18 len>1056 
+trace>13:18:17.931682 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.123400 ccLoss:0.000000 ccRate:250.390625 kbps rtt:0.114903 len>36 (CLR)
+trace>13:18:17.968300 node>11 src>10.0.0.1/38041 inst>49268 seq>36 DATA obj>49268 blk>0 seg>19 len>1056 
+trace>13:18:18.002673 node>11 src>10.0.0.1/38041 inst>49268 seq>37 DATA obj>49268 blk>0 seg>20 len>1056 
+trace>13:18:18.030264 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.123400 ccLoss:0.000000 ccRate:310.937500 kbps rtt:0.115313 len>36 (CLR)
+trace>13:18:18.032617 node>11 src>10.0.0.1/38041 inst>49268 seq>38 CMD(CC)  seq>16  rate>250.390625 len>36 
+trace>13:18:18.032649 node>11 src>10.0.0.1/38041 inst>49268 seq>39 DATA obj>49268 blk>0 seg>21 len>1056 
+trace>13:18:18.060284 node>11 src>10.0.0.1/38041 inst>49268 seq>40 DATA obj>49268 blk>0 seg>22 len>1056 
+trace>13:18:18.087548 node>11 src>10.0.0.1/38041 inst>49268 seq>41 DATA obj>49268 blk>0 seg>23 len>1056 
+trace>13:18:18.116532 node>11 src>10.0.0.1/38041 inst>49268 seq>42 DATA obj>49268 blk>0 seg>24 len>1056 
+trace>13:18:18.139861 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.123400 ccLoss:0.000000 ccRate:387.109375 kbps rtt:0.114902 len>36 (CLR)
+trace>13:18:18.139907 node>11 src>10.0.0.1/38041 inst>49268 seq>43 CMD(CC)  seq>17  rate>310.937500 len>36 
+trace>13:18:18.139926 node>11 src>10.0.0.1/38041 inst>49268 seq>44 DATA obj>49268 blk>0 seg>25 len>1056 
+trace>13:18:18.177655 node>11 src>10.0.0.1/38041 inst>49268 seq>45 DATA obj>49268 blk>0 seg>26 len>1056 
+trace>13:18:18.191565 node>11 src>10.0.0.1/38041 inst>49268 seq>46 DATA obj>49268 blk>0 seg>27 len>1056 
+trace>13:18:18.216554 node>11 src>10.0.0.1/38041 inst>49268 seq>47 DATA obj>49268 blk>0 seg>28 len>1056 
+trace>13:18:18.234221 node>11 src>10.0.0.1/38041 inst>49268 seq>48 DATA obj>49268 blk>0 seg>29 len>1056 
+trace>13:18:18.243995 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.123400 ccLoss:0.000000 ccRate:532.226562 kbps rtt:0.112414 len>36 (CLR)
+trace>13:18:18.257920 node>11 src>10.0.0.1/38041 inst>49268 seq>49 CMD(CC)  seq>18  rate>532.226562 len>36 
+trace>13:18:18.257979 node>11 src>10.0.0.1/38041 inst>49268 seq>50 DATA obj>49268 blk>0 seg>30 len>1056 
+trace>13:18:18.275365 node>11 src>10.0.0.1/38041 inst>49268 seq>51 DATA obj>49268 blk>0 seg>31 len>1056 
+trace>13:18:18.287965 node>11 src>10.0.0.1/38041 inst>49268 seq>52 DATA obj>49268 blk>0 seg>32 len>1056 
+trace>13:18:18.306230 node>11 src>10.0.0.1/38041 inst>49268 seq>53 DATA obj>49268 blk>0 seg>33 len>1056 
+trace>13:18:18.319347 node>11 src>10.0.0.1/38041 inst>49268 seq>54 DATA obj>49268 blk>0 seg>34 len>1056 
+trace>13:18:18.334514 node>11 src>10.0.0.1/38041 inst>49268 seq>55 DATA obj>49268 blk>0 seg>35 len>1056 
+trace>13:18:18.353994 node>11 src>10.0.0.1/38041 inst>49268 seq>56 DATA obj>49268 blk>0 seg>36 len>1056 
+trace>13:18:18.360273 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.123400 ccLoss:0.000000 ccRate:714.648438 kbps rtt:0.112636 len>36 (CLR)
+trace>13:18:18.367428 node>11 src>10.0.0.1/38041 inst>49268 seq>57 DATA obj>49268 blk>0 seg>37 len>1056 
+trace>13:18:18.380157 node>11 src>10.0.0.1/38041 inst>49268 seq>58 CMD(CC)  seq>19  rate>714.648438 len>36 
+trace>13:18:18.380191 node>11 src>10.0.0.1/38041 inst>49268 seq>59 DATA obj>49268 blk>0 seg>38 len>1056 
+trace>13:18:18.390980 node>11 src>10.0.0.1/38041 inst>49268 seq>60 DATA obj>49268 blk>0 seg>39 len>1056 
+trace>13:18:18.402978 node>11 src>10.0.0.1/38041 inst>49268 seq>61 DATA obj>49268 blk>0 seg>40 len>1056 
+trace>13:18:18.416505 node>11 src>10.0.0.1/38041 inst>49268 seq>62 DATA obj>49268 blk>0 seg>41 len>1056 
+trace>13:18:18.426406 node>11 src>10.0.0.1/38041 inst>49268 seq>63 DATA obj>49268 blk>0 seg>42 len>1056 
+trace>13:18:18.438346 node>11 src>10.0.0.1/38041 inst>49268 seq>64 DATA obj>49268 blk>0 seg>43 len>1056 
+trace>13:18:18.451239 node>11 src>10.0.0.1/38041 inst>49268 seq>65 DATA obj>49268 blk>0 seg>44 len>1056 
+trace>13:18:18.462961 node>11 src>10.0.0.1/38041 inst>49268 seq>66 DATA obj>49268 blk>0 seg>45 len>1056 
+trace>13:18:18.473802 node>11 src>10.0.0.1/38041 inst>49268 seq>67 DATA obj>49268 blk>0 seg>46 len>1056 
+trace>13:18:18.483781 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.123400 ccLoss:0.000000 ccRate:972.656250 kbps rtt:0.112935 len>36 (CLR)
+trace>13:18:18.485221 node>11 src>10.0.0.1/38041 inst>49268 seq>68 CMD(CC)  seq>20  rate>714.648438 len>36 
+trace>13:18:18.485255 node>11 src>10.0.0.1/38041 inst>49268 seq>69 DATA obj>49268 blk>0 seg>47 len>1056 
+trace>13:18:18.498438 node>11 src>10.0.0.1/38041 inst>49268 seq>70 DATA obj>49268 blk>0 seg>48 len>1056 
+trace>13:18:18.508415 node>11 src>10.0.0.1/38041 inst>49268 seq>71 DATA obj>49268 blk>0 seg>49 len>1056 
+trace>13:18:18.516860 node>11 src>10.0.0.1/38041 inst>49268 seq>72 DATA obj>49268 blk>0 seg>50 len>1056 
+trace>13:18:18.524444 node>11 src>10.0.0.1/38041 inst>49268 seq>73 DATA obj>49268 blk>0 seg>51 len>1056 
+trace>13:18:18.532415 node>11 src>10.0.0.1/38041 inst>49268 seq>74 DATA obj>49268 blk>0 seg>52 len>1056 
+trace>13:18:18.542167 node>11 src>10.0.0.1/38041 inst>49268 seq>75 DATA obj>49268 blk>0 seg>53 len>1056 
+trace>13:18:18.550310 node>11 src>10.0.0.1/38041 inst>49268 seq>76 DATA obj>49268 blk>0 seg>54 len>1056 
+trace>13:18:18.558504 node>11 src>10.0.0.1/38041 inst>49268 seq>77 DATA obj>49268 blk>0 seg>55 len>1056 
+trace>13:18:18.567279 node>11 src>10.0.0.1/38041 inst>49268 seq>78 DATA obj>49268 blk>0 seg>56 len>1056 
+trace>13:18:18.577374 node>11 src>10.0.0.1/38041 inst>49268 seq>79 DATA obj>49268 blk>0 seg>57 len>1056 
+trace>13:18:18.584629 node>11 src>10.0.0.1/38041 inst>49268 seq>80 DATA obj>49268 blk>0 seg>58 len>1056 
+trace>13:18:18.589373 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.123400 ccLoss:0.000000 ccRate:1322.265625 kbps rtt:0.112210 len>36 (CLR)
+trace>13:18:18.592268 node>11 src>10.0.0.1/38041 inst>49268 seq>81 DATA obj>49268 blk>0 seg>59 len>1056 
+trace>13:18:18.599390 node>11 src>10.0.0.1/38041 inst>49268 seq>82 CMD(CC)  seq>21  rate>1322.265625 len>36 
+trace>13:18:18.599421 node>11 src>10.0.0.1/38041 inst>49268 seq>83 DATA obj>49268 blk>0 seg>60 len>1056 
+trace>13:18:18.605690 node>11 src>10.0.0.1/38041 inst>49268 seq>84 DATA obj>49268 blk>0 seg>61 len>1056 
+trace>13:18:18.611768 node>11 src>10.0.0.1/38041 inst>49268 seq>85 DATA obj>49268 blk>1 seg>0 len>1056 
+trace>13:18:18.620599 node>11 src>10.0.0.1/38041 inst>49268 seq>86 DATA obj>49268 blk>1 seg>1 len>1056 
+trace>13:18:18.629431 node>11 src>10.0.0.1/38041 inst>49268 seq>87 DATA obj>49268 blk>1 seg>2 len>1056 
+trace>13:18:18.637758 node>11 src>10.0.0.1/38041 inst>49268 seq>88 DATA obj>49268 blk>1 seg>3 len>1056 
+trace>13:18:18.646201 node>11 src>10.0.0.1/38041 inst>49268 seq>89 DATA obj>49268 blk>1 seg>4 len>1056 
+trace>13:18:18.655648 node>11 src>10.0.0.1/38041 inst>49268 seq>90 DATA obj>49268 blk>1 seg>5 len>1056 
+trace>13:18:18.663882 node>11 src>10.0.0.1/38041 inst>49268 seq>91 DATA obj>49268 blk>1 seg>6 len>1056 
+trace>13:18:18.672620 node>11 src>10.0.0.1/38041 inst>49268 seq>92 DATA obj>49268 blk>1 seg>7 len>1056 
+trace>13:18:18.681917 node>11 src>10.0.0.1/38041 inst>49268 seq>93 DATA obj>49268 blk>1 seg>8 len>1056 
+trace>13:18:18.690093 node>11 src>10.0.0.1/38041 inst>49268 seq>94 DATA obj>49268 blk>1 seg>9 len>1056 
+trace>13:18:18.698962 node>11 src>10.0.0.1/38041 inst>49268 seq>95 DATA obj>49268 blk>1 seg>10 len>1056 
+trace>13:18:18.707805 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.114300 ccLoss:0.000000 ccRate:1810.546875 kbps rtt:0.116577 len>36 (CLR)
+trace>13:18:18.708412 node>11 src>10.0.0.1/38041 inst>49268 seq>96 DATA obj>49268 blk>1 seg>11 len>1056 
+trace>13:18:18.717082 node>11 src>10.0.0.1/38041 inst>49268 seq>97 DATA obj>49268 blk>1 seg>12 len>1056 
+trace>13:18:18.726279 node>11 src>10.0.0.1/38041 inst>49268 seq>98 DATA obj>49268 blk>1 seg>13 len>1056 
+trace>13:18:18.734957 node>11 src>10.0.0.1/38041 inst>49268 seq>99 DATA obj>49268 blk>1 seg>14 len>1056 
+trace>13:18:18.743449 node>11 src>10.0.0.1/38041 inst>49268 seq>100 DATA obj>49268 blk>1 seg>15 len>1056 
+trace>13:18:18.752283 node>11 src>10.0.0.1/38041 inst>49268 seq>101 CMD(CC)  seq>22  rate>1810.546875 len>36 
+trace>13:18:18.753110 node>11 src>10.0.0.1/38041 inst>49268 seq>102 DATA obj>49268 blk>1 seg>16 len>1056 
+trace>13:18:18.761854 node>11 src>10.0.0.1/38041 inst>49268 seq>103 DATA obj>49268 blk>1 seg>17 len>1056 
+trace>13:18:18.770478 node>11 src>10.0.0.1/38041 inst>49268 seq>104 DATA obj>49268 blk>1 seg>18 len>1056 
+trace>13:18:18.779672 node>11 src>10.0.0.1/38041 inst>49268 seq>105 DATA obj>49268 blk>1 seg>19 len>1056 
+trace>13:18:18.788224 node>11 src>10.0.0.1/38041 inst>49268 seq>106 DATA obj>49268 blk>1 seg>20 len>1056 
+trace>13:18:18.796859 node>11 src>10.0.0.1/38041 inst>49268 seq>107 DATA obj>49268 blk>1 seg>21 len>1056 
+trace>13:18:18.805578 node>11 src>10.0.0.1/38041 inst>49268 seq>108 DATA obj>49268 blk>1 seg>22 len>1056 
+trace>13:18:18.814440 node>11 src>10.0.0.1/38041 inst>49268 seq>109 DATA obj>49268 blk>1 seg>23 len>1056 
+trace>13:18:18.823389 node>11 src>10.0.0.1/38041 inst>49268 seq>110 DATA obj>49268 blk>1 seg>24 len>1056 
+trace>13:18:18.832239 node>11 src>10.0.0.1/38041 inst>49268 seq>111 DATA obj>49268 blk>1 seg>25 len>1056 
+trace>13:18:18.840696 node>11 src>10.0.0.1/38041 inst>49268 seq>112 DATA obj>49268 blk>1 seg>26 len>1056 
+trace>13:18:18.849561 node>11 src>10.0.0.1/38041 inst>49268 seq>113 DATA obj>49268 blk>1 seg>27 len>1056 
+trace>13:18:18.858296 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.114300 ccLoss:0.000000 ccRate:2074.218750 kbps rtt:0.152888 len>36 (CLR)
+trace>13:18:18.858991 node>11 src>10.0.0.1/38041 inst>49268 seq>114 DATA obj>49268 blk>1 seg>28 len>1056 
+trace>13:18:18.867794 node>11 src>10.0.0.1/38041 inst>49268 seq>115 DATA obj>49268 blk>1 seg>29 len>1056 
+trace>13:18:18.876608 node>11 src>10.0.0.1/38041 inst>49268 seq>116 DATA obj>49268 blk>1 seg>30 len>1056 
+trace>13:18:18.885256 node>11 src>10.0.0.1/38041 inst>49268 seq>117 DATA obj>49268 blk>1 seg>31 len>1056 
+trace>13:18:18.894109 node>11 src>10.0.0.1/38041 inst>49268 seq>118 DATA obj>49268 blk>1 seg>32 len>1056 
+trace>13:18:18.903052 node>11 src>10.0.0.1/38041 inst>49268 seq>119 DATA obj>49268 blk>1 seg>33 len>1056 
+trace>13:18:18.911723 node>11 src>10.0.0.1/38041 inst>49268 seq>120 DATA obj>49268 blk>1 seg>34 len>1056 
+trace>13:18:18.920412 node>11 src>10.0.0.1/38041 inst>49268 seq>121 DATA obj>49268 blk>1 seg>35 len>1056 
+trace>13:18:18.929158 node>11 src>10.0.0.1/38041 inst>49268 seq>122 DATA obj>49268 blk>1 seg>36 len>1056 
+trace>13:18:18.937970 node>11 src>10.0.0.1/38041 inst>49268 seq>123 DATA obj>49268 blk>1 seg>37 len>1056 
+trace>13:18:18.946841 node>11 src>10.0.0.1/38041 inst>49268 seq>124 DATA obj>49268 blk>1 seg>38 len>1056 
+trace>13:18:18.955562 node>11 src>10.0.0.1/38041 inst>49268 seq>125 DATA obj>49268 blk>1 seg>39 len>1056 
+trace>13:18:18.964397 node>11 src>10.0.0.1/38041 inst>49268 seq>126 DATA obj>49268 blk>1 seg>40 len>1056 
+trace>13:18:18.973226 node>11 src>10.0.0.1/38041 inst>49268 seq>127 CMD(CC)  seq>23  rate>1810.546875 len>36 
+trace>13:18:18.973886 node>11 src>10.0.0.1/38041 inst>49268 seq>128 DATA obj>49268 blk>1 seg>41 len>1056 
+trace>13:18:18.982629 node>11 src>10.0.0.1/38041 inst>49268 seq>129 DATA obj>49268 blk>1 seg>42 len>1056 
+trace>13:18:18.992018 node>11 src>10.0.0.1/38041 inst>49268 seq>130 DATA obj>49268 blk>1 seg>43 len>1056 
+trace>13:18:19.000064 node>11 src>10.0.0.1/38041 inst>49268 seq>131 DATA obj>49268 blk>1 seg>44 len>1056 
+trace>13:18:19.008955 node>11 src>10.0.0.1/38041 inst>49268 seq>132 DATA obj>49268 blk>1 seg>45 len>1056 
+trace>13:18:19.017762 node>11 src>10.0.0.1/38041 inst>49268 seq>133 DATA obj>49268 blk>1 seg>46 len>1056 
+trace>13:18:19.027380 node>11 src>10.0.0.1/38041 inst>49268 seq>134 DATA obj>49268 blk>1 seg>47 len>1056 
+trace>13:18:19.035211 node>11 src>10.0.0.1/38041 inst>49268 seq>135 DATA obj>49268 blk>1 seg>48 len>1056 
+trace>13:18:19.044014 node>11 src>10.0.0.1/38041 inst>49268 seq>136 DATA obj>49268 blk>1 seg>49 len>1056 
+trace>13:18:19.052862 node>11 src>10.0.0.1/38041 inst>49268 seq>137 DATA obj>49268 blk>1 seg>50 len>1056 
+trace>13:18:19.061642 node>11 src>10.0.0.1/38041 inst>49268 seq>138 DATA obj>49268 blk>1 seg>51 len>1056 
+trace>13:18:19.070356 node>11 src>10.0.0.1/38041 inst>49268 seq>139 DATA obj>49268 blk>1 seg>52 len>1056 
+trace>13:18:19.079386 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.114300 ccLoss:0.000000 ccRate:1921.875000 kbps rtt:0.257275 len>36 (CLR)
+trace>13:18:19.079818 node>11 src>10.0.0.1/38041 inst>49268 seq>140 DATA obj>49268 blk>1 seg>53 len>1056 
+trace>13:18:19.089208 node>11 src>10.0.0.1/38041 inst>49268 seq>141 DATA obj>49268 blk>1 seg>54 len>1056 
+trace>13:18:19.098461 node>11 src>10.0.0.1/38041 inst>49268 seq>142 DATA obj>49268 blk>1 seg>55 len>1056 
+trace>13:18:19.106308 node>11 src>10.0.0.1/38041 inst>49268 seq>143 DATA obj>49268 blk>1 seg>56 len>1056 
+trace>13:18:19.115223 node>11 src>10.0.0.1/38041 inst>49268 seq>144 DATA obj>49268 blk>1 seg>57 len>1056 
+trace>13:18:19.123875 node>11 src>10.0.0.1/38041 inst>49268 seq>145 DATA obj>49268 blk>1 seg>58 len>1056 
+trace>13:18:19.133112 node>11 src>10.0.0.1/38041 inst>49268 seq>146 DATA obj>49268 blk>1 seg>59 len>1056 
+trace>13:18:19.142240 node>11 src>10.0.0.1/38041 inst>49268 seq>147 DATA obj>49268 blk>1 seg>60 len>1056 
+trace>13:18:19.151308 node>11 src>10.0.0.1/38041 inst>49268 seq>148 DATA obj>49268 blk>2 seg>0 len>1056 
+trace>13:18:19.159614 node>11 src>10.0.0.1/38041 inst>49268 seq>149 DATA obj>49268 blk>2 seg>1 len>1056 
+trace>13:18:19.168193 node>11 src>10.0.0.1/38041 inst>49268 seq>150 DATA obj>49268 blk>2 seg>2 len>1056 
+trace>13:18:19.177026 node>11 src>10.0.0.1/38041 inst>49268 seq>151 DATA obj>49268 blk>2 seg>3 len>1056 
+trace>13:18:19.185392 node>11 src>10.0.0.1/38041 inst>49268 seq>152 DATA obj>49268 blk>2 seg>4 len>1056 
+trace>13:18:19.195146 node>11 src>10.0.0.1/38041 inst>49268 seq>153 DATA obj>49268 blk>2 seg>5 len>1056 
+trace>13:18:19.203279 node>11 src>10.0.0.1/38041 inst>49268 seq>154 CMD(CC)  seq>24  rate>2074.218750 len>36 
+trace>13:18:19.203315 node>11 src>10.0.0.1/38041 inst>49268 seq>155 DATA obj>49268 blk>2 seg>6 len>1056 
+trace>13:18:19.212514 node>11 src>10.0.0.1/38041 inst>49268 seq>156 DATA obj>49268 blk>2 seg>7 len>1056 
+trace>13:18:19.222110 node>11 src>10.0.0.1/38041 inst>49268 seq>157 DATA obj>49268 blk>2 seg>8 len>1056 
+trace>13:18:19.230159 node>11 src>10.0.0.1/38041 inst>49268 seq>158 DATA obj>49268 blk>2 seg>9 len>1056 
+trace>13:18:19.238878 node>11 src>10.0.0.1/38041 inst>49268 seq>159 DATA obj>49268 blk>2 seg>10 len>1056 
+trace>13:18:19.247902 node>11 src>10.0.0.1/38041 inst>49268 seq>160 DATA obj>49268 blk>2 seg>11 len>1056 
+trace>13:18:19.256392 node>11 src>10.0.0.1/38041 inst>49268 seq>161 DATA obj>49268 blk>2 seg>12 len>1056 
+trace>13:18:19.265009 node>11 src>10.0.0.1/38041 inst>49268 seq>162 DATA obj>49268 blk>2 seg>13 len>1056 
+trace>13:18:19.274176 node>11 src>10.0.0.1/38041 inst>49268 seq>163 DATA obj>49268 blk>2 seg>14 len>1056 
+trace>13:18:19.282378 node>11 src>10.0.0.1/38041 inst>49268 seq>164 DATA obj>49268 blk>2 seg>15 len>1056 
+trace>13:18:19.291333 node>11 src>10.0.0.1/38041 inst>49268 seq>165 DATA obj>49268 blk>2 seg>16 len>1056 
+trace>13:18:19.301079 node>11 src>10.0.0.1/38041 inst>49268 seq>166 DATA obj>49268 blk>2 seg>17 len>1056 
+trace>13:18:19.309045 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.123400 ccLoss:0.000000 ccRate:1929.687500 kbps rtt:0.377554 len>36 (CLR)
+trace>13:18:19.309401 node>11 src>10.0.0.1/38041 inst>49268 seq>167 DATA obj>49268 blk>2 seg>18 len>1056 
+trace>13:18:19.318167 node>11 src>10.0.0.1/38041 inst>49268 seq>168 DATA obj>49268 blk>2 seg>19 len>1056 
+trace>13:18:19.327533 node>11 src>10.0.0.1/38041 inst>49268 seq>169 DATA obj>49268 blk>2 seg>20 len>1056 
+trace>13:18:19.335756 node>11 src>10.0.0.1/38041 inst>49268 seq>170 DATA obj>49268 blk>2 seg>21 len>1056 
+trace>13:18:19.344671 node>11 src>10.0.0.1/38041 inst>49268 seq>171 DATA obj>49268 blk>2 seg>22 len>1056 
+trace>13:18:19.353646 node>11 src>10.0.0.1/38041 inst>49268 seq>172 DATA obj>49268 blk>2 seg>23 len>1056 
+trace>13:18:19.362814 node>11 src>10.0.0.1/38041 inst>49268 seq>173 DATA obj>49268 blk>2 seg>24 len>1056 
+trace>13:18:19.371150 node>11 src>10.0.0.1/38041 inst>49268 seq>174 DATA obj>49268 blk>2 seg>25 len>1056 
+trace>13:18:19.379890 node>11 src>10.0.0.1/38041 inst>49268 seq>175 DATA obj>49268 blk>2 seg>26 len>1056 
+trace>13:18:19.388444 node>11 src>10.0.0.1/38041 inst>49268 seq>176 DATA obj>49268 blk>2 seg>27 len>1056 
+trace>13:18:19.397716 node>11 src>10.0.0.1/38041 inst>49268 seq>177 DATA obj>49268 blk>2 seg>28 len>1056 
+trace>13:18:19.406378 node>11 src>10.0.0.1/38041 inst>49268 seq>178 DATA obj>49268 blk>2 seg>29 len>1056 
+trace>13:18:19.415357 node>11 src>10.0.0.1/38041 inst>49268 seq>179 DATA obj>49268 blk>2 seg>30 len>1056 
+trace>13:18:19.423637 node>11 src>10.0.0.1/38041 inst>49268 seq>180 DATA obj>49268 blk>2 seg>31 len>1056 
+trace>13:18:19.432651 node>11 src>10.0.0.1/38041 inst>49268 seq>181 DATA obj>49268 blk>2 seg>32 len>1056 
+trace>13:18:19.441613 node>11 src>10.0.0.1/38041 inst>49268 seq>182 DATA obj>49268 blk>2 seg>33 len>1056 
+trace>13:18:19.451882 node>11 src>10.0.0.1/38041 inst>49268 seq>183 DATA obj>49268 blk>2 seg>34 len>1056 
+trace>13:18:19.458810 node>11 src>10.0.0.1/38041 inst>49268 seq>184 CMD(CC)  seq>25  rate>2074.218750 len>36 
+trace>13:18:19.459372 node>11 src>10.0.0.1/38041 inst>49268 seq>185 DATA obj>49268 blk>2 seg>35 len>1056 
+trace>13:18:19.468682 node>11 src>10.0.0.1/38041 inst>49268 seq>186 DATA obj>49268 blk>2 seg>36 len>1056 
+trace>13:18:19.477158 node>11 src>10.0.0.1/38041 inst>49268 seq>187 DATA obj>49268 blk>2 seg>37 len>1056 
+trace>13:18:19.486125 node>11 src>10.0.0.1/38041 inst>49268 seq>188 DATA obj>49268 blk>2 seg>38 len>1056 
+trace>13:18:19.494511 node>11 src>10.0.0.1/38041 inst>49268 seq>189 DATA obj>49268 blk>2 seg>39 len>1056 
+trace>13:18:19.503801 node>11 src>10.0.0.1/38041 inst>49268 seq>190 DATA obj>49268 blk>2 seg>40 len>1056 
+trace>13:18:19.512447 node>11 src>10.0.0.1/38041 inst>49268 seq>191 DATA obj>49268 blk>2 seg>41 len>1056 
+trace>13:18:19.521452 node>11 src>10.0.0.1/38041 inst>49268 seq>192 DATA obj>49268 blk>2 seg>42 len>1056 
+trace>13:18:19.530198 node>11 src>10.0.0.1/38041 inst>49268 seq>193 DATA obj>49268 blk>2 seg>43 len>1056 
+trace>13:18:19.538852 node>11 src>10.0.0.1/38041 inst>49268 seq>194 DATA obj>49268 blk>2 seg>44 len>1056 
+trace>13:18:19.547763 node>11 src>10.0.0.1/38041 inst>49268 seq>195 DATA obj>49268 blk>2 seg>45 len>1056 
+trace>13:18:19.556585 node>11 src>10.0.0.1/38041 inst>49268 seq>196 DATA obj>49268 blk>2 seg>46 len>1056 
+trace>13:18:19.564932 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.123400 ccLoss:0.000000 ccRate:1929.687500 kbps rtt:0.514939 len>36 (CLR)
+trace>13:18:19.565501 node>11 src>10.0.0.1/38041 inst>49268 seq>197 DATA obj>49268 blk>2 seg>47 len>1056 
+trace>13:18:19.574677 node>11 src>10.0.0.1/38041 inst>49268 seq>198 DATA obj>49268 blk>2 seg>48 len>1056 
+trace>13:18:19.583418 node>11 src>10.0.0.1/38041 inst>49268 seq>199 DATA obj>49268 blk>2 seg>49 len>1056 
+trace>13:18:19.592346 node>11 src>10.0.0.1/38041 inst>49268 seq>200 DATA obj>49268 blk>2 seg>50 len>1056 
+trace>13:18:19.600745 node>11 src>10.0.0.1/38041 inst>49268 seq>201 DATA obj>49268 blk>2 seg>51 len>1056 
+trace>13:18:19.609828 node>11 src>10.0.0.1/38041 inst>49268 seq>202 DATA obj>49268 blk>2 seg>52 len>1056 
+trace>13:18:19.618540 node>11 src>10.0.0.1/38041 inst>49268 seq>203 DATA obj>49268 blk>2 seg>53 len>1056 
+trace>13:18:19.627335 node>11 src>10.0.0.1/38041 inst>49268 seq>204 DATA obj>49268 blk>2 seg>54 len>1056 
+trace>13:18:19.636171 node>11 src>10.0.0.1/38041 inst>49268 seq>205 DATA obj>49268 blk>2 seg>55 len>1056 
+trace>13:18:19.644609 node>11 src>10.0.0.1/38041 inst>49268 seq>206 DATA obj>49268 blk>2 seg>56 len>1056 
+trace>13:18:19.653449 node>11 src>10.0.0.1/38041 inst>49268 seq>207 DATA obj>49268 blk>2 seg>57 len>1056 
+trace>13:18:19.662512 node>11 src>10.0.0.1/38041 inst>49268 seq>208 DATA obj>49268 blk>2 seg>58 len>1056 
+trace>13:18:19.671384 node>11 src>10.0.0.1/38041 inst>49268 seq>209 DATA obj>49268 blk>2 seg>59 len>1056 
+trace>13:18:19.680058 node>11 src>10.0.0.1/38041 inst>49268 seq>210 DATA obj>49268 blk>2 seg>60 len>1056 
+trace>13:18:19.688988 node>11 src>10.0.0.1/38041 inst>49268 seq>211 DATA obj>49268 blk>3 seg>0 len>1056 
+trace>13:18:19.697317 node>11 src>10.0.0.1/38041 inst>49268 seq>212 CMD(CC)  seq>26  rate>1921.875000 len>36 
+trace>13:18:19.697815 node>11 src>10.0.0.1/38041 inst>49268 seq>213 DATA obj>49268 blk>3 seg>1 len>1056 
+trace>13:18:19.706551 node>11 src>10.0.0.1/38041 inst>49268 seq>214 DATA obj>49268 blk>3 seg>2 len>1056 
+trace>13:18:19.715371 node>11 src>10.0.0.1/38041 inst>49268 seq>215 DATA obj>49268 blk>3 seg>3 len>1056 
+trace>13:18:19.724106 node>11 src>10.0.0.1/38041 inst>49268 seq>216 DATA obj>49268 blk>3 seg>4 len>1056 
+trace>13:18:19.732958 node>11 src>10.0.0.1/38041 inst>49268 seq>217 DATA obj>49268 blk>3 seg>5 len>1056 
+trace>13:18:19.741723 node>11 src>10.0.0.1/38041 inst>49268 seq>218 DATA obj>49268 blk>3 seg>6 len>1056 
+trace>13:18:19.750565 node>11 src>10.0.0.1/38041 inst>49268 seq>219 DATA obj>49268 blk>3 seg>7 len>1056 
+trace>13:18:19.759260 node>11 src>10.0.0.1/38041 inst>49268 seq>220 DATA obj>49268 blk>3 seg>8 len>1056 
+trace>13:18:19.768204 node>11 src>10.0.0.1/38041 inst>49268 seq>221 DATA obj>49268 blk>3 seg>9 len>1056 
+trace>13:18:19.776946 node>11 src>10.0.0.1/38041 inst>49268 seq>222 DATA obj>49268 blk>3 seg>10 len>1056 
+trace>13:18:19.785676 node>11 src>10.0.0.1/38041 inst>49268 seq>223 DATA obj>49268 blk>3 seg>11 len>1056 
+trace>13:18:19.794487 node>11 src>10.0.0.1/38041 inst>49268 seq>224 DATA obj>49268 blk>3 seg>12 len>1056 
+trace>13:18:19.803188 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.133300 ccLoss:0.000000 ccRate:1939.453125 kbps rtt:0.636071 len>36 (CLR)
+trace>13:18:19.804028 node>11 src>10.0.0.1/38041 inst>49268 seq>225 DATA obj>49268 blk>3 seg>13 len>1056 
+trace>13:18:19.812780 node>11 src>10.0.0.1/38041 inst>49268 seq>226 DATA obj>49268 blk>3 seg>14 len>1056 
+trace>13:18:19.821391 node>11 src>10.0.0.1/38041 inst>49268 seq>227 DATA obj>49268 blk>3 seg>15 len>1056 
+trace>13:18:19.830408 node>11 src>10.0.0.1/38041 inst>49268 seq>228 DATA obj>49268 blk>3 seg>16 len>1056 
+trace>13:18:19.839294 node>11 src>10.0.0.1/38041 inst>49268 seq>229 DATA obj>49268 blk>3 seg>17 len>1056 
+trace>13:18:19.847896 node>11 src>10.0.0.1/38041 inst>49268 seq>230 DATA obj>49268 blk>3 seg>18 len>1056 
+trace>13:18:19.857082 node>11 src>10.0.0.1/38041 inst>49268 seq>231 DATA obj>49268 blk>3 seg>19 len>1056 
+trace>13:18:19.865831 node>11 src>10.0.0.1/38041 inst>49268 seq>232 DATA obj>49268 blk>3 seg>20 len>1056 
+trace>13:18:19.874346 node>11 src>10.0.0.1/38041 inst>49268 seq>233 DATA obj>49268 blk>3 seg>21 len>1056 
+trace>13:18:19.883371 node>11 src>10.0.0.1/38041 inst>49268 seq>234 DATA obj>49268 blk>3 seg>22 len>1056 
+trace>13:18:19.892282 node>11 src>10.0.0.1/38041 inst>49268 seq>235 DATA obj>49268 blk>3 seg>23 len>1056 
+trace>13:18:19.900952 node>11 src>10.0.0.1/38041 inst>49268 seq>236 DATA obj>49268 blk>3 seg>24 len>1056 
+trace>13:18:19.909520 node>11 src>10.0.0.1/38041 inst>49268 seq>237 DATA obj>49268 blk>3 seg>25 len>1056 
+trace>13:18:19.918350 node>11 src>10.0.0.1/38041 inst>49268 seq>238 DATA obj>49268 blk>3 seg>26 len>1056 
+trace>13:18:19.927347 node>11 src>10.0.0.1/38041 inst>49268 seq>239 DATA obj>49268 blk>3 seg>27 len>1056 
+trace>13:18:19.935556 node>11 src>10.0.0.1/38041 inst>49268 seq>240 DATA obj>49268 blk>3 seg>28 len>1056 
+trace>13:18:19.944812 node>11 src>10.0.0.1/38041 inst>49268 seq>241 DATA obj>49268 blk>3 seg>29 len>1056 
+trace>13:18:19.953410 node>11 src>10.0.0.1/38041 inst>49268 seq>242 CMD(CC)  seq>27  rate>1921.875000 len>36 
+trace>13:18:19.953846 node>11 src>10.0.0.1/38041 inst>49268 seq>243 DATA obj>49268 blk>3 seg>30 len>1056 
+trace>13:18:19.962924 node>11 src>10.0.0.1/38041 inst>49268 seq>244 DATA obj>49268 blk>3 seg>31 len>1056 
+trace>13:18:19.971409 node>11 src>10.0.0.1/38041 inst>49268 seq>245 DATA obj>49268 blk>3 seg>32 len>1056 
+trace>13:18:19.980472 node>11 src>10.0.0.1/38041 inst>49268 seq>246 DATA obj>49268 blk>3 seg>33 len>1056 
+trace>13:18:19.989154 node>11 src>10.0.0.1/38041 inst>49268 seq>247 DATA obj>49268 blk>3 seg>34 len>1056 
+trace>13:18:19.997991 node>11 src>10.0.0.1/38041 inst>49268 seq>248 DATA obj>49268 blk>3 seg>35 len>1056 
+trace>13:18:20.006897 node>11 src>10.0.0.1/38041 inst>49268 seq>249 DATA obj>49268 blk>3 seg>36 len>1056 
+trace>13:18:20.015745 node>11 src>10.0.0.1/38041 inst>49268 seq>250 DATA obj>49268 blk>3 seg>37 len>1056 
+trace>13:18:20.024490 node>11 src>10.0.0.1/38041 inst>49268 seq>251 DATA obj>49268 blk>3 seg>38 len>1056 
+trace>13:18:20.033382 node>11 src>10.0.0.1/38041 inst>49268 seq>252 DATA obj>49268 blk>3 seg>39 len>1056 
+trace>13:18:20.042137 node>11 src>10.0.0.1/38041 inst>49268 seq>253 DATA obj>49268 blk>3 seg>40 len>1056 
+trace>13:18:20.050848 node>11 src>10.0.0.1/38041 inst>49268 seq>254 DATA obj>49268 blk>3 seg>41 len>1056 
+trace>13:18:20.059362 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.133300 ccLoss:0.000000 ccRate:1923.828125 kbps rtt:0.765117 len>36 (CLR)
+trace>13:18:20.059897 node>11 src>10.0.0.1/38041 inst>49268 seq>255 DATA obj>49268 blk>3 seg>42 len>1056 
+trace>13:18:20.068991 node>11 src>10.0.0.1/38041 inst>49268 seq>256 DATA obj>49268 blk>3 seg>43 len>1056 
+trace>13:18:20.077787 node>11 src>10.0.0.1/38041 inst>49268 seq>257 DATA obj>49268 blk>3 seg>44 len>1056 
+trace>13:18:20.086429 node>11 src>10.0.0.1/38041 inst>49268 seq>258 DATA obj>49268 blk>3 seg>45 len>1056 
+trace>13:18:20.095274 node>11 src>10.0.0.1/38041 inst>49268 seq>259 DATA obj>49268 blk>3 seg>46 len>1056 
+trace>13:18:20.104629 node>11 src>10.0.0.1/38041 inst>49268 seq>260 DATA obj>49268 blk>3 seg>47 len>1056 
+trace>13:18:20.112481 node>11 src>10.0.0.1/38041 inst>49268 seq>261 DATA obj>49268 blk>3 seg>48 len>1056 
+trace>13:18:20.121774 node>11 src>10.0.0.1/38041 inst>49268 seq>262 DATA obj>49268 blk>3 seg>49 len>1056 
+trace>13:18:20.130614 node>11 src>10.0.0.1/38041 inst>49268 seq>263 DATA obj>49268 blk>3 seg>50 len>1056 
+trace>13:18:20.139310 node>11 src>10.0.0.1/38041 inst>49268 seq>264 DATA obj>49268 blk>3 seg>51 len>1056 
+trace>13:18:20.148674 node>11 src>10.0.0.1/38041 inst>49268 seq>265 DATA obj>49268 blk>3 seg>52 len>1056 
+trace>13:18:20.156856 node>11 src>10.0.0.1/38041 inst>49268 seq>266 DATA obj>49268 blk>3 seg>53 len>1056 
+trace>13:18:20.165144 node>11 src>10.0.0.1/38041 inst>49268 seq>267 DATA obj>49268 blk>3 seg>54 len>1056 
+trace>13:18:20.175066 node>11 src>10.0.0.1/38041 inst>49268 seq>268 DATA obj>49268 blk>3 seg>55 len>1056 
+trace>13:18:20.183450 node>11 src>10.0.0.1/38041 inst>49268 seq>269 DATA obj>49268 blk>3 seg>56 len>1056 
+trace>13:18:20.192175 node>11 src>10.0.0.1/38041 inst>49268 seq>270 DATA obj>49268 blk>3 seg>57 len>1056 
+trace>13:18:20.202749 node>11 src>10.0.0.1/38041 inst>49268 seq>271 DATA obj>49268 blk>3 seg>58 len>1056 
+trace>13:18:20.211570 node>11 src>10.0.0.1/38041 inst>49268 seq>272 DATA obj>49268 blk>3 seg>59 len>1056 
+trace>13:18:20.219435 node>11 src>10.0.0.1/38041 inst>49268 seq>273 CMD(CC)  seq>28  rate>1929.687500 len>36 
+trace>13:18:20.219446 node>11 src>10.0.0.1/38041 inst>49268 seq>274 DATA obj>49268 blk>3 seg>60 len>1056 
+trace>13:18:20.227748 node>11 src>10.0.0.1/38041 inst>49268 seq>275 DATA obj>49268 blk>4 seg>0 len>1056 
+trace>13:18:20.236497 node>11 src>10.0.0.1/38041 inst>49268 seq>276 DATA obj>49268 blk>4 seg>1 len>1056 
+trace>13:18:20.245055 node>11 src>10.0.0.1/38041 inst>49268 seq>277 DATA obj>49268 blk>4 seg>2 len>1056 
+trace>13:18:20.254147 node>11 src>10.0.0.1/38041 inst>49268 seq>278 DATA obj>49268 blk>4 seg>3 len>1056 
+trace>13:18:20.263207 node>11 src>10.0.0.1/38041 inst>49268 seq>279 DATA obj>49268 blk>4 seg>4 len>1056 
+trace>13:18:20.271877 node>11 src>10.0.0.1/38041 inst>49268 seq>280 DATA obj>49268 blk>4 seg>5 len>1056 
+trace>13:18:20.280254 node>11 src>10.0.0.1/38041 inst>49268 seq>281 DATA obj>49268 blk>4 seg>6 len>1056 
+trace>13:18:20.288988 node>11 src>10.0.0.1/38041 inst>49268 seq>282 DATA obj>49268 blk>4 seg>7 len>1056 
+trace>13:18:20.298112 node>11 src>10.0.0.1/38041 inst>49268 seq>283 DATA obj>49268 blk>4 seg>8 len>1056 
+trace>13:18:20.307158 node>11 src>10.0.0.1/38041 inst>49268 seq>284 DATA obj>49268 blk>4 seg>9 len>1056 
+trace>13:18:20.315894 node>11 src>10.0.0.1/38041 inst>49268 seq>285 DATA obj>49268 blk>4 seg>10 len>1056 
+trace>13:18:20.324191 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.155400 ccLoss:0.000000 ccRate:1945.312500 kbps rtt:0.898105 len>36 (CLR)
+trace>13:18:20.324585 node>11 src>10.0.0.1/38041 inst>49268 seq>286 DATA obj>49268 blk>4 seg>11 len>1056 
+trace>13:18:20.334309 node>11 src>10.0.0.1/38041 inst>49268 seq>287 DATA obj>49268 blk>4 seg>12 len>1056 
+trace>13:18:20.342598 node>11 src>10.0.0.1/38041 inst>49268 seq>288 DATA obj>49268 blk>4 seg>13 len>1056 
+trace>13:18:20.351172 node>11 src>10.0.0.1/38041 inst>49268 seq>289 DATA obj>49268 blk>4 seg>14 len>1056 
+trace>13:18:20.359903 node>11 src>10.0.0.1/38041 inst>49268 seq>290 DATA obj>49268 blk>4 seg>15 len>1056 
+trace>13:18:20.368780 node>11 src>10.0.0.1/38041 inst>49268 seq>291 DATA obj>49268 blk>4 seg>16 len>1056 
+trace>13:18:20.377440 node>11 src>10.0.0.1/38041 inst>49268 seq>292 DATA obj>49268 blk>4 seg>17 len>1056 
+trace>13:18:20.386379 node>11 src>10.0.0.1/38041 inst>49268 seq>293 DATA obj>49268 blk>4 seg>18 len>1056 
+trace>13:18:20.395055 node>11 src>10.0.0.1/38041 inst>49268 seq>294 DATA obj>49268 blk>4 seg>19 len>1056 
+trace>13:18:20.403575 node>11 src>10.0.0.1/38041 inst>49268 seq>295 DATA obj>49268 blk>4 seg>20 len>1056 
+trace>13:18:20.412295 node>11 src>10.0.0.1/38041 inst>49268 seq>296 DATA obj>49268 blk>4 seg>21 len>1056 
+trace>13:18:20.421091 node>11 src>10.0.0.1/38041 inst>49268 seq>297 DATA obj>49268 blk>4 seg>22 len>1056 
+trace>13:18:20.430204 node>11 src>10.0.0.1/38041 inst>49268 seq>298 DATA obj>49268 blk>4 seg>23 len>1056 
+trace>13:18:20.439301 node>11 src>10.0.0.1/38041 inst>49268 seq>299 DATA obj>49268 blk>4 seg>24 len>1056 
+trace>13:18:20.447972 node>11 src>10.0.0.1/38041 inst>49268 seq>300 DATA obj>49268 blk>4 seg>25 len>1056 
+trace>13:18:20.448760 node>11 dst>224.1.2.3/6003 inst>49268 ACK(CC) ccRtt:0.266300 ccLoss:0.000000 ccRate:1919.921875 kbps rtt:0.793397 len>36 
+trace>13:18:20.456722 node>11 src>10.0.0.1/38041 inst>49268 seq>301 DATA obj>49268 blk>4 seg>26 len>1056 
+trace>13:18:20.465520 node>11 src>10.0.0.1/38041 inst>49268 seq>302 DATA obj>49268 blk>4 seg>27 len>1056 
+trace>13:18:20.474073 node>11 src>10.0.0.1/38041 inst>49268 seq>303 DATA obj>49268 blk>4 seg>28 len>1056 
+trace>13:18:20.483079 node>11 src>10.0.0.1/38041 inst>49268 seq>304 DATA obj>49268 blk>4 seg>29 len>1056 
+trace>13:18:20.491795 node>11 src>10.0.0.1/38041 inst>49268 seq>305 DATA obj>49268 blk>4 seg>30 len>1056 
+trace>13:18:20.500616 node>11 src>10.0.0.1/38041 inst>49268 seq>306 DATA obj>49268 blk>4 seg>31 len>1056 
+trace>13:18:20.509499 node>11 src>10.0.0.1/38041 inst>49268 seq>307 DATA obj>49268 blk>4 seg>32 len>1056 
+trace>13:18:20.518360 node>11 src>10.0.0.1/38041 inst>49268 seq>308 DATA obj>49268 blk>4 seg>33 len>1056 
+trace>13:18:20.526559 node>11 src>10.0.0.4/36535 inst>49268 ACK(CC) ccRtt:0.266300 ccLoss:0.000000 ccRate:1923.828125 kbps rtt:0.902983 len>36 
+trace>13:18:20.527386 node>11 src>10.0.0.1/38041 inst>49268 seq>309 CMD(CC)  seq>29  rate>1929.687500 len>36 
+trace>13:18:20.527908 node>11 src>10.0.0.1/38041 inst>49268 seq>310 DATA obj>49268 blk>4 seg>34 len>1056 
+trace>13:18:20.536992 node>11 src>10.0.0.1/38041 inst>49268 seq>311 DATA obj>49268 blk>4 seg>35 len>1056 
+trace>13:18:20.545987 node>11 src>10.0.0.1/38041 inst>49268 seq>312 DATA obj>49268 blk>4 seg>36 len>1056 
+trace>13:18:20.554552 node>11 src>10.0.0.1/38041 inst>49268 seq>313 DATA obj>49268 blk>4 seg>37 len>1056 
+trace>13:18:20.563319 node>11 src>10.0.0.1/38041 inst>49268 seq>314 DATA obj>49268 blk>4 seg>38 len>1056 
+trace>13:18:20.572338 node>11 src>10.0.0.1/38041 inst>49268 seq>315 DATA obj>49268 blk>4 seg>39 len>1056 
+trace>13:18:20.581005 node>11 src>10.0.0.1/38041 inst>49268 seq>316 DATA obj>49268 blk>4 seg>40 len>1056 
+trace>13:18:20.589867 node>11 src>10.0.0.1/38041 inst>49268 seq>317 DATA obj>49268 blk>4 seg>41 len>1056 
+trace>13:18:20.598388 node>11 src>10.0.0.1/38041 inst>49268 seq>318 DATA obj>49268 blk>4 seg>42 len>1056 
+trace>13:18:20.607170 node>11 src>10.0.0.1/38041 inst>49268 seq>319 DATA obj>49268 blk>4 seg>43 len>1056 
+trace>13:18:20.616428 node>11 src>10.0.0.1/38041 inst>49268 seq>320 DATA obj>49268 blk>4 seg>44 len>1056 
+trace>13:18:20.624734 node>11 src>10.0.0.1/38041 inst>49268 seq>321 DATA obj>49268 blk>4 seg>45 len>1056 
+trace>13:18:20.633743 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.195800 ccLoss:0.000000 ccRate:1925.781250 kbps rtt:1.054188 len>36 (CLR)
+trace>13:18:20.633779 node>11 src>10.0.0.1/38041 inst>49268 seq>322 DATA obj>49268 blk>4 seg>46 len>1056 
+trace>13:18:20.643224 node>11 src>10.0.0.1/38041 inst>49268 seq>323 DATA obj>49268 blk>4 seg>47 len>1056 
+trace>13:18:20.651995 node>11 src>10.0.0.1/38041 inst>49268 seq>324 DATA obj>49268 blk>4 seg>48 len>1056 
+trace>13:18:20.661211 node>11 src>10.0.0.1/38041 inst>49268 seq>325 DATA obj>49268 blk>4 seg>49 len>1056 
+trace>13:18:20.669814 node>11 src>10.0.0.1/38041 inst>49268 seq>326 DATA obj>49268 blk>4 seg>50 len>1056 
+trace>13:18:20.678431 node>11 src>10.0.0.1/38041 inst>49268 seq>327 DATA obj>49268 blk>4 seg>51 len>1056 
+trace>13:18:20.687165 node>11 src>10.0.0.1/38041 inst>49268 seq>328 DATA obj>49268 blk>4 seg>52 len>1056 
+trace>13:18:20.696565 node>11 src>10.0.0.1/38041 inst>49268 seq>329 DATA obj>49268 blk>4 seg>53 len>1056 
+trace>13:18:20.705029 node>11 src>10.0.0.1/38041 inst>49268 seq>330 DATA obj>49268 blk>4 seg>54 len>1056 
+trace>13:18:20.713663 node>11 src>10.0.0.1/38041 inst>49268 seq>331 DATA obj>49268 blk>4 seg>55 len>1056 
+trace>13:18:20.722337 node>11 src>10.0.0.1/38041 inst>49268 seq>332 DATA obj>49268 blk>4 seg>56 len>1056 
+trace>13:18:20.731079 node>11 src>10.0.0.1/38041 inst>49268 seq>333 DATA obj>49268 blk>4 seg>57 len>1056 
+trace>13:18:20.740450 node>11 src>10.0.0.1/38041 inst>49268 seq>334 DATA obj>49268 blk>4 seg>58 len>1056 
+trace>13:18:20.748866 node>11 src>10.0.0.1/38041 inst>49268 seq>335 DATA obj>49268 blk>4 seg>59 len>1056 
+trace>13:18:20.757617 node>11 src>10.0.0.1/38041 inst>49268 seq>336 DATA obj>49268 blk>4 seg>60 len>1056 
+trace>13:18:20.766177 node>11 src>10.0.0.1/38041 inst>49268 seq>337 DATA obj>49268 blk>5 seg>0 len>1056 
+trace>13:18:20.775718 node>11 src>10.0.0.1/38041 inst>49268 seq>338 DATA obj>49268 blk>5 seg>1 len>1056 
+trace>13:18:20.784201 node>11 src>10.0.0.1/38041 inst>49268 seq>339 DATA obj>49268 blk>5 seg>2 len>1056 
+trace>13:18:20.792760 node>11 src>10.0.0.1/38041 inst>49268 seq>340 DATA obj>49268 blk>5 seg>3 len>1056 
+trace>13:18:20.801484 node>11 src>10.0.0.1/38041 inst>49268 seq>341 DATA obj>49268 blk>5 seg>4 len>1056 
+trace>13:18:20.810220 node>11 src>10.0.0.1/38041 inst>49268 seq>342 DATA obj>49268 blk>5 seg>5 len>1056 
+trace>13:18:20.819498 node>11 src>10.0.0.1/38041 inst>49268 seq>343 DATA obj>49268 blk>5 seg>6 len>1056 
+trace>13:18:20.828021 node>11 src>10.0.0.1/38041 inst>49268 seq>344 DATA obj>49268 blk>5 seg>7 len>1056 
+trace>13:18:20.836627 node>11 src>10.0.0.1/38041 inst>49268 seq>345 DATA obj>49268 blk>5 seg>8 len>1056 
+trace>13:18:20.845302 node>11 src>10.0.0.1/38041 inst>49268 seq>346 DATA obj>49268 blk>5 seg>9 len>1056 
+trace>13:18:20.853721 node>11 src>10.0.0.1/38041 inst>49268 seq>347 DATA obj>49268 blk>5 seg>10 len>1056 
+trace>13:18:20.862713 node>11 src>10.0.0.1/38041 inst>49268 seq>348 DATA obj>49268 blk>5 seg>11 len>1056 
+trace>13:18:20.871285 node>11 src>10.0.0.1/38041 inst>49268 seq>349 DATA obj>49268 blk>5 seg>12 len>1056 
+trace>13:18:20.880511 node>11 src>10.0.0.1/38041 inst>49268 seq>350 DATA obj>49268 blk>5 seg>13 len>1056 
+trace>13:18:20.889235 node>11 src>10.0.0.1/38041 inst>49268 seq>351 DATA obj>49268 blk>5 seg>14 len>1056 
+trace>13:18:20.898080 node>11 src>10.0.0.1/38041 inst>49268 seq>352 DATA obj>49268 blk>5 seg>15 len>1056 
+trace>13:18:20.906103 node>11 src>10.0.0.1/38041 inst>49268 seq>353 CMD(CC)  seq>30  rate>1929.687500 len>36 
+trace>13:18:20.907019 node>11 src>10.0.0.1/38041 inst>49268 seq>354 DATA obj>49268 blk>5 seg>16 len>1056 
+trace>13:18:20.916221 node>11 src>10.0.0.1/38041 inst>49268 seq>355 DATA obj>49268 blk>5 seg>17 len>1056 
+trace>13:18:20.925018 node>11 src>10.0.0.1/38041 inst>49268 seq>356 DATA obj>49268 blk>5 seg>18 len>1056 
+trace>13:18:20.933552 node>11 src>10.0.0.1/38041 inst>49268 seq>357 DATA obj>49268 blk>5 seg>19 len>1056 
+trace>13:18:20.942211 node>11 src>10.0.0.1/38041 inst>49268 seq>358 DATA obj>49268 blk>5 seg>20 len>1056 
+trace>13:18:20.951512 node>11 src>10.0.0.1/38041 inst>49268 seq>359 DATA obj>49268 blk>5 seg>21 len>1056 
+trace>13:18:20.960713 node>11 src>10.0.0.1/38041 inst>49268 seq>360 DATA obj>49268 blk>5 seg>22 len>1056 
+trace>13:18:20.969295 node>11 src>10.0.0.1/38041 inst>49268 seq>361 DATA obj>49268 blk>5 seg>23 len>1056 
+trace>13:18:20.977382 node>11 src>10.0.0.1/38041 inst>49268 seq>362 DATA obj>49268 blk>5 seg>24 len>1056 
+trace>13:18:20.986783 node>11 src>10.0.0.1/38041 inst>49268 seq>363 DATA obj>49268 blk>5 seg>25 len>1056 
+trace>13:18:20.994852 node>11 src>10.0.0.1/38041 inst>49268 seq>364 DATA obj>49268 blk>5 seg>26 len>1056 
+trace>13:18:21.004442 node>11 src>10.0.0.1/38041 inst>49268 seq>365 DATA obj>49268 blk>5 seg>27 len>1056 
+trace>13:18:21.012611 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.195800 ccLoss:0.000000 ccRate:1929.687500 kbps rtt:1.245232 len>36 (CLR)
+trace>13:18:21.012829 node>11 src>10.0.0.1/38041 inst>49268 seq>366 DATA obj>49268 blk>5 seg>28 len>1056 
+trace>13:18:21.022803 node>11 src>10.0.0.1/38041 inst>49268 seq>367 DATA obj>49268 blk>5 seg>29 len>1056 
+trace>13:18:21.030375 node>11 src>10.0.0.1/38041 inst>49268 seq>368 DATA obj>49268 blk>5 seg>30 len>1056 
+trace>13:18:21.040065 node>11 src>10.0.0.1/38041 inst>49268 seq>369 DATA obj>49268 blk>5 seg>31 len>1056 
+trace>13:18:21.048599 node>11 src>10.0.0.1/38041 inst>49268 seq>370 DATA obj>49268 blk>5 seg>32 len>1056 
+trace>13:18:21.057999 node>11 src>10.0.0.1/38041 inst>49268 seq>371 DATA obj>49268 blk>5 seg>33 len>1056 
+trace>13:18:21.066356 node>11 src>10.0.0.1/38041 inst>49268 seq>372 DATA obj>49268 blk>5 seg>34 len>1056 
+trace>13:18:21.075231 node>11 src>10.0.0.1/38041 inst>49268 seq>373 DATA obj>49268 blk>5 seg>35 len>1056 
+trace>13:18:21.083952 node>11 src>10.0.0.1/38041 inst>49268 seq>374 DATA obj>49268 blk>5 seg>36 len>1056 
+trace>13:18:21.093062 node>11 src>10.0.0.1/38041 inst>49268 seq>375 DATA obj>49268 blk>5 seg>37 len>1056 
+trace>13:18:21.101734 node>11 src>10.0.0.1/38041 inst>49268 seq>376 DATA obj>49268 blk>5 seg>38 len>1056 
+trace>13:18:21.110357 node>11 src>10.0.0.1/38041 inst>49268 seq>377 DATA obj>49268 blk>5 seg>39 len>1056 
+trace>13:18:21.118352 node>11 src>10.0.0.1/38041 inst>49268 seq>378 DATA obj>49268 blk>5 seg>40 len>1056 
+trace>13:18:21.127671 node>11 src>10.0.0.1/38041 inst>49268 seq>379 DATA obj>49268 blk>5 seg>41 len>1056 
+trace>13:18:21.137046 node>11 src>10.0.0.1/38041 inst>49268 seq>380 DATA obj>49268 blk>5 seg>42 len>1056 
+trace>13:18:21.144964 node>11 src>10.0.0.1/38041 inst>49268 seq>381 DATA obj>49268 blk>5 seg>43 len>1056 
+trace>13:18:21.153828 node>11 src>10.0.0.1/38041 inst>49268 seq>382 DATA obj>49268 blk>5 seg>44 len>1056 
+trace>13:18:21.163060 node>11 src>10.0.0.1/38041 inst>49268 seq>383 DATA obj>49268 blk>5 seg>45 len>1056 
+trace>13:18:21.171622 node>11 src>10.0.0.1/38041 inst>49268 seq>384 DATA obj>49268 blk>5 seg>46 len>1056 
+trace>13:18:21.180963 node>11 src>10.0.0.1/38041 inst>49268 seq>385 DATA obj>49268 blk>5 seg>47 len>1056 
+trace>13:18:21.188960 node>11 src>10.0.0.1/38041 inst>49268 seq>386 DATA obj>49268 blk>5 seg>48 len>1056 
+trace>13:18:21.199062 node>11 src>10.0.0.1/38041 inst>49268 seq>387 DATA obj>49268 blk>5 seg>49 len>1056 
+trace>13:18:21.206441 node>11 src>10.0.0.1/38041 inst>49268 seq>388 DATA obj>49268 blk>5 seg>50 len>1056 
+trace>13:18:21.216311 node>11 src>10.0.0.1/38041 inst>49268 seq>389 DATA obj>49268 blk>5 seg>51 len>1056 
+trace>13:18:21.224134 node>11 src>10.0.0.1/38041 inst>49268 seq>390 DATA obj>49268 blk>5 seg>52 len>1056 
+trace>13:18:21.234195 node>11 src>10.0.0.1/38041 inst>49268 seq>391 DATA obj>49268 blk>5 seg>53 len>1056 
+trace>13:18:21.243966 node>11 src>10.0.0.1/38041 inst>49268 seq>392 DATA obj>49268 blk>5 seg>54 len>1056 
+trace>13:18:21.252416 node>11 src>10.0.0.1/38041 inst>49268 seq>393 DATA obj>49268 blk>5 seg>55 len>1056 
+trace>13:18:21.259104 node>11 src>10.0.0.1/38041 inst>49268 seq>394 DATA obj>49268 blk>5 seg>56 len>1056 
+trace>13:18:21.270906 node>11 src>10.0.0.1/38041 inst>49268 seq>395 DATA obj>49268 blk>5 seg>57 len>1056 
+Proto Info: REPORT time>13:18:21.274288 node>11 ***************************************
+Proto Info: Remote sender>1 grtt>0.620700 sec loss>0.000000
+Proto Info:    rxRate>  308.417 kbps rx_goodput>  298.189 kbps
+Proto Info:    rxObjects> completed>0 pending>1 failed>0
+Proto Info:    fecBufferUsage> current>59392 peak>63488 overuns>0
+Proto Info:    strBufferUsage> current>0 peak>0 overuns>0
+Proto Info:    resyncs>0 nacks>0 suppressed>0
+Proto Info: ***************************************************************************
+trace>13:18:21.276898 node>11 src>10.0.0.1/38041 inst>49268 seq>396 DATA obj>49268 blk>5 seg>58 len>1056 
+trace>13:18:21.287840 node>11 src>10.0.0.1/38041 inst>49268 seq>397 CMD(CC)  seq>31  rate>1939.453125 len>36 
+trace>13:18:21.287871 node>11 src>10.0.0.1/38041 inst>49268 seq>398 DATA obj>49268 blk>5 seg>59 len>1056 
+trace>13:18:21.294840 node>11 src>10.0.0.1/38041 inst>49268 seq>399 DATA obj>49268 blk>5 seg>60 len>1056 
+trace>13:18:21.304494 node>11 src>10.0.0.1/38041 inst>49268 seq>400 DATA obj>49268 blk>6 seg>0 len>1056 
+trace>13:18:21.315334 node>11 src>10.0.0.1/38041 inst>49268 seq>401 DATA obj>49268 blk>6 seg>1 len>1056 
+trace>13:18:21.321569 node>11 src>10.0.0.1/38041 inst>49268 seq>402 DATA obj>49268 blk>6 seg>2 len>1056 
+trace>13:18:21.331017 node>11 src>10.0.0.1/38041 inst>49268 seq>403 DATA obj>49268 blk>6 seg>3 len>1056 
+trace>13:18:21.341470 node>11 src>10.0.0.1/38041 inst>49268 seq>404 DATA obj>49268 blk>6 seg>4 len>1056 
+trace>13:18:21.349542 node>11 src>10.0.0.1/38041 inst>49268 seq>405 DATA obj>49268 blk>6 seg>5 len>1056 
+trace>13:18:21.357343 node>11 src>10.0.0.1/38041 inst>49268 seq>406 DATA obj>49268 blk>6 seg>6 len>1056 
+trace>13:18:21.366752 node>11 src>10.0.0.1/38041 inst>49268 seq>407 DATA obj>49268 blk>6 seg>7 len>1056 
+trace>13:18:21.375699 node>11 src>10.0.0.1/38041 inst>49268 seq>408 DATA obj>49268 blk>6 seg>8 len>1056 
+trace>13:18:21.385124 node>11 src>10.0.0.1/38041 inst>49268 seq>409 DATA obj>49268 blk>6 seg>9 len>1056 
+trace>13:18:21.393622 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.246600 ccLoss:0.000000 ccRate:1929.687500 kbps rtt:1.438415 len>36 (CLR)
+trace>13:18:21.393665 node>11 src>10.0.0.1/38041 inst>49268 seq>410 DATA obj>49268 blk>6 seg>10 len>1056 
+trace>13:18:21.401037 node>11 src>10.0.0.1/38041 inst>49268 seq>411 DATA obj>49268 blk>6 seg>11 len>1056 
+trace>13:18:21.411841 node>11 src>10.0.0.1/38041 inst>49268 seq>412 DATA obj>49268 blk>6 seg>12 len>1056 
+trace>13:18:21.419700 node>11 src>10.0.0.1/38041 inst>49268 seq>413 DATA obj>49268 blk>6 seg>13 len>1056 
+trace>13:18:21.427262 node>11 src>10.0.0.1/38041 inst>49268 seq>414 DATA obj>49268 blk>6 seg>14 len>1056 
+trace>13:18:21.435650 node>11 src>10.0.0.1/38041 inst>49268 seq>415 DATA obj>49268 blk>6 seg>15 len>1056 
+trace>13:18:21.444988 node>11 src>10.0.0.1/38041 inst>49268 seq>416 DATA obj>49268 blk>6 seg>16 len>1056 
+trace>13:18:21.453227 node>11 src>10.0.0.1/38041 inst>49268 seq>417 DATA obj>49268 blk>6 seg>17 len>1056 
+trace>13:18:21.462956 node>11 src>10.0.0.1/38041 inst>49268 seq>418 DATA obj>49268 blk>6 seg>18 len>1056 
+trace>13:18:21.471236 node>11 src>10.0.0.1/38041 inst>49268 seq>419 DATA obj>49268 blk>6 seg>19 len>1056 
+trace>13:18:21.481471 node>11 src>10.0.0.1/38041 inst>49268 seq>420 DATA obj>49268 blk>6 seg>20 len>1056 
+trace>13:18:21.488702 node>11 src>10.0.0.1/38041 inst>49268 seq>421 DATA obj>49268 blk>6 seg>21 len>1056 
+trace>13:18:21.499976 node>11 src>10.0.0.1/38041 inst>49268 seq>422 DATA obj>49268 blk>6 seg>22 len>1056 
+trace>13:18:21.508383 node>11 src>10.0.0.1/38041 inst>49268 seq>423 DATA obj>49268 blk>6 seg>23 len>1056 
+trace>13:18:21.515508 node>11 src>10.0.0.1/38041 inst>49268 seq>424 DATA obj>49268 blk>6 seg>24 len>1056 
+trace>13:18:21.524377 node>11 src>10.0.0.1/38041 inst>49268 seq>425 DATA obj>49268 blk>6 seg>25 len>1056 
+trace>13:18:21.532845 node>11 src>10.0.0.1/38041 inst>49268 seq>426 DATA obj>49268 blk>6 seg>26 len>1056 
+trace>13:18:21.542912 node>11 src>10.0.0.1/38041 inst>49268 seq>427 DATA obj>49268 blk>6 seg>27 len>1056 
+trace>13:18:21.550131 node>11 src>10.0.0.1/38041 inst>49268 seq>428 DATA obj>49268 blk>6 seg>28 len>1056 
+trace>13:18:21.562028 node>11 src>10.0.0.1/38041 inst>49268 seq>429 DATA obj>49268 blk>6 seg>29 len>1056 
+trace>13:18:21.568014 node>11 src>10.0.0.1/38041 inst>49268 seq>430 DATA obj>49268 blk>6 seg>30 len>1056 
+trace>13:18:21.578658 node>11 src>10.0.0.1/38041 inst>49268 seq>431 DATA obj>49268 blk>6 seg>31 len>1056 
+trace>13:18:21.585496 node>11 src>10.0.0.1/38041 inst>49268 seq>432 DATA obj>49268 blk>6 seg>32 len>1056 
+trace>13:18:21.594612 node>11 src>10.0.0.1/38041 inst>49268 seq>433 DATA obj>49268 blk>6 seg>33 len>1056 
+trace>13:18:21.605999 node>11 src>10.0.0.1/38041 inst>49268 seq>434 DATA obj>49268 blk>6 seg>34 len>1056 
+trace>13:18:21.611376 node>11 src>10.0.0.1/38041 inst>49268 seq>435 DATA obj>49268 blk>6 seg>35 len>1056 
+trace>13:18:21.621908 node>11 src>10.0.0.1/38041 inst>49268 seq>436 DATA obj>49268 blk>6 seg>36 len>1056 
+trace>13:18:21.630719 node>11 src>10.0.0.1/38041 inst>49268 seq>437 DATA obj>49268 blk>6 seg>37 len>1056 
+trace>13:18:21.637869 node>11 src>10.0.0.1/38041 inst>49268 seq>438 DATA obj>49268 blk>6 seg>38 len>1056 
+trace>13:18:21.646502 node>11 src>10.0.0.1/38041 inst>49268 seq>439 DATA obj>49268 blk>6 seg>39 len>1056 
+trace>13:18:21.655612 node>11 src>10.0.0.1/38041 inst>49268 seq>440 DATA obj>49268 blk>6 seg>40 len>1056 
+trace>13:18:21.664418 node>11 src>10.0.0.1/38041 inst>49268 seq>441 DATA obj>49268 blk>6 seg>41 len>1056 
+trace>13:18:21.673096 node>11 src>10.0.0.1/38041 inst>49268 seq>442 DATA obj>49268 blk>6 seg>42 len>1056 
+trace>13:18:21.681746 node>11 src>10.0.0.1/38041 inst>49268 seq>443 DATA obj>49268 blk>6 seg>43 len>1056 
+trace>13:18:21.690491 node>11 src>10.0.0.1/38041 inst>49268 seq>444 DATA obj>49268 blk>6 seg>44 len>1056 
+trace>13:18:21.699636 node>11 src>10.0.0.1/38041 inst>49268 seq>445 DATA obj>49268 blk>6 seg>45 len>1056 
+trace>13:18:21.708356 node>11 src>10.0.0.1/38041 inst>49268 seq>446 DATA obj>49268 blk>6 seg>46 len>1056 
+trace>13:18:21.716995 node>11 src>10.0.0.1/38041 inst>49268 seq>447 DATA obj>49268 blk>6 seg>47 len>1056 
+trace>13:18:21.725606 node>11 src>10.0.0.1/38041 inst>49268 seq>448 DATA obj>49268 blk>6 seg>48 len>1056 
+trace>13:18:21.734641 node>11 src>10.0.0.1/38041 inst>49268 seq>449 DATA obj>49268 blk>6 seg>49 len>1056 
+trace>13:18:21.743559 node>11 src>10.0.0.1/38041 inst>49268 seq>450 DATA obj>49268 blk>6 seg>50 len>1056 
+trace>13:18:21.752140 node>11 src>10.0.0.1/38041 inst>49268 seq>451 CMD(CC)  seq>32  rate>1923.828125 len>36 
+trace>13:18:21.752666 node>11 src>10.0.0.1/38041 inst>49268 seq>452 DATA obj>49268 blk>6 seg>51 len>1056 
+trace>13:18:21.761892 node>11 src>10.0.0.1/38041 inst>49268 seq>453 DATA obj>49268 blk>6 seg>52 len>1056 
+trace>13:18:21.770533 node>11 src>10.0.0.1/38041 inst>49268 seq>454 DATA obj>49268 blk>6 seg>53 len>1056 
+trace>13:18:21.779401 node>11 src>10.0.0.1/38041 inst>49268 seq>455 DATA obj>49268 blk>6 seg>54 len>1056 
+trace>13:18:21.787781 node>11 src>10.0.0.1/38041 inst>49268 seq>456 DATA obj>49268 blk>6 seg>55 len>1056 
+trace>13:18:21.797044 node>11 src>10.0.0.1/38041 inst>49268 seq>457 DATA obj>49268 blk>6 seg>56 len>1056 
+trace>13:18:21.805776 node>11 src>10.0.0.1/38041 inst>49268 seq>458 DATA obj>49268 blk>6 seg>57 len>1056 
+trace>13:18:21.814429 node>11 src>10.0.0.1/38041 inst>49268 seq>459 DATA obj>49268 blk>6 seg>58 len>1056 
+trace>13:18:21.823008 node>11 src>10.0.0.1/38041 inst>49268 seq>460 DATA obj>49268 blk>6 seg>59 len>1056 
+trace>13:18:21.832155 node>11 src>10.0.0.1/38041 inst>49268 seq>461 DATA obj>49268 blk>6 seg>60 len>1056 
+trace>13:18:21.840955 node>11 src>10.0.0.1/38041 inst>49268 seq>462 DATA obj>49268 blk>7 seg>0 len>1056 
+trace>13:18:21.849452 node>11 src>10.0.0.1/38041 inst>49268 seq>463 DATA obj>49268 blk>7 seg>1 len>1056 
+trace>13:18:21.857893 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.287600 ccLoss:0.000000 ccRate:1921.875000 kbps rtt:1.670807 len>36 (CLR)
+trace>13:18:21.858543 node>11 src>10.0.0.1/38041 inst>49268 seq>464 DATA obj>49268 blk>7 seg>2 len>1056 
+trace>13:18:21.867500 node>11 src>10.0.0.1/38041 inst>49268 seq>465 DATA obj>49268 blk>7 seg>3 len>1056 
+trace>13:18:21.876085 node>11 src>10.0.0.1/38041 inst>49268 seq>466 DATA obj>49268 blk>7 seg>4 len>1056 
+trace>13:18:21.884891 node>11 src>10.0.0.1/38041 inst>49268 seq>467 DATA obj>49268 blk>7 seg>5 len>1056 
+trace>13:18:21.893751 node>11 src>10.0.0.1/38041 inst>49268 seq>468 DATA obj>49268 blk>7 seg>6 len>1056 
+trace>13:18:21.902458 node>11 src>10.0.0.1/38041 inst>49268 seq>469 DATA obj>49268 blk>7 seg>7 len>1056 
+trace>13:18:21.911264 node>11 src>10.0.0.1/38041 inst>49268 seq>470 DATA obj>49268 blk>7 seg>8 len>1056 
+trace>13:18:21.920047 node>11 src>10.0.0.1/38041 inst>49268 seq>471 DATA obj>49268 blk>7 seg>9 len>1056 
+trace>13:18:21.928866 node>11 src>10.0.0.1/38041 inst>49268 seq>472 DATA obj>49268 blk>7 seg>10 len>1056 
+trace>13:18:21.937665 node>11 src>10.0.0.1/38041 inst>49268 seq>473 DATA obj>49268 blk>7 seg>11 len>1056 
+trace>13:18:21.946379 node>11 src>10.0.0.1/38041 inst>49268 seq>474 DATA obj>49268 blk>7 seg>12 len>1056 
+trace>13:18:21.955176 node>11 src>10.0.0.1/38041 inst>49268 seq>475 DATA obj>49268 blk>7 seg>13 len>1056 
+trace>13:18:21.963931 node>11 src>10.0.0.1/38041 inst>49268 seq>476 DATA obj>49268 blk>7 seg>14 len>1056 
+trace>13:18:21.972791 node>11 src>10.0.0.1/38041 inst>49268 seq>477 DATA obj>49268 blk>7 seg>15 len>1056 
+trace>13:18:21.981569 node>11 src>10.0.0.1/38041 inst>49268 seq>478 DATA obj>49268 blk>7 seg>16 len>1056 
+trace>13:18:21.990468 node>11 src>10.0.0.1/38041 inst>49268 seq>479 DATA obj>49268 blk>7 seg>17 len>1056 
+trace>13:18:21.999764 node>11 src>10.0.0.1/38041 inst>49268 seq>480 DATA obj>49268 blk>7 seg>18 len>1056 
+trace>13:18:22.007853 node>11 src>10.0.0.1/38041 inst>49268 seq>481 DATA obj>49268 blk>7 seg>19 len>1056 
+trace>13:18:22.016711 node>11 src>10.0.0.1/38041 inst>49268 seq>482 DATA obj>49268 blk>7 seg>20 len>1056 
+trace>13:18:22.025458 node>11 src>10.0.0.1/38041 inst>49268 seq>483 DATA obj>49268 blk>7 seg>21 len>1056 
+trace>13:18:22.034226 node>11 src>10.0.0.1/38041 inst>49268 seq>484 DATA obj>49268 blk>7 seg>22 len>1056 
+trace>13:18:22.043008 node>11 src>10.0.0.1/38041 inst>49268 seq>485 DATA obj>49268 blk>7 seg>23 len>1056 
+trace>13:18:22.051827 node>11 src>10.0.0.1/38041 inst>49268 seq>486 DATA obj>49268 blk>7 seg>24 len>1056 
+trace>13:18:22.060701 node>11 src>10.0.0.1/38041 inst>49268 seq>487 DATA obj>49268 blk>7 seg>25 len>1056 
+trace>13:18:22.069505 node>11 src>10.0.0.1/38041 inst>49268 seq>488 DATA obj>49268 blk>7 seg>26 len>1056 
+trace>13:18:22.080052 node>11 src>10.0.0.1/38041 inst>49268 seq>489 DATA obj>49268 blk>7 seg>27 len>1056 
+trace>13:18:22.089792 node>11 src>10.0.0.1/38041 inst>49268 seq>490 DATA obj>49268 blk>7 seg>28 len>1056 
+trace>13:18:22.096557 node>11 src>10.0.0.1/38041 inst>49268 seq>491 DATA obj>49268 blk>7 seg>29 len>1056 
+trace>13:18:22.105429 node>11 src>10.0.0.1/38041 inst>49268 seq>492 DATA obj>49268 blk>7 seg>30 len>1056 
+trace>13:18:22.115977 node>11 src>10.0.0.1/38041 inst>49268 seq>493 DATA obj>49268 blk>7 seg>31 len>1056 
+trace>13:18:22.122465 node>11 src>10.0.0.1/38041 inst>49268 seq>494 DATA obj>49268 blk>7 seg>32 len>1056 
+trace>13:18:22.131646 node>11 src>10.0.0.1/38041 inst>49268 seq>495 DATA obj>49268 blk>7 seg>33 len>1056 
+trace>13:18:22.142462 node>11 src>10.0.0.1/38041 inst>49268 seq>496 DATA obj>49268 blk>7 seg>34 len>1056 
+trace>13:18:22.150418 node>11 src>10.0.0.1/38041 inst>49268 seq>497 DATA obj>49268 blk>7 seg>35 len>1056 
+trace>13:18:22.159671 node>11 src>10.0.0.1/38041 inst>49268 seq>498 DATA obj>49268 blk>7 seg>36 len>1056 
+trace>13:18:22.166577 node>11 src>10.0.0.1/38041 inst>49268 seq>499 DATA obj>49268 blk>7 seg>37 len>1056 
+trace>13:18:22.177410 node>11 src>10.0.0.1/38041 inst>49268 seq>500 DATA obj>49268 blk>7 seg>38 len>1056 
+trace>13:18:22.183553 node>11 src>10.0.0.1/38041 inst>49268 seq>501 DATA obj>49268 blk>7 seg>39 len>1056 
+trace>13:18:22.192341 node>11 src>10.0.0.1/38041 inst>49268 seq>502 DATA obj>49268 blk>7 seg>40 len>1056 
+trace>13:18:22.201397 node>11 src>10.0.0.1/38041 inst>49268 seq>503 DATA obj>49268 blk>7 seg>41 len>1056 
+trace>13:18:22.210658 node>11 src>10.0.0.1/38041 inst>49268 seq>504 DATA obj>49268 blk>7 seg>42 len>1056 
+trace>13:18:22.221457 node>11 src>10.0.0.1/38041 inst>49268 seq>505 DATA obj>49268 blk>7 seg>43 len>1056 
+trace>13:18:22.228446 node>11 src>10.0.0.1/38041 inst>49268 seq>506 DATA obj>49268 blk>7 seg>44 len>1056 
+trace>13:18:22.237789 node>11 src>10.0.0.1/38041 inst>49268 seq>507 DATA obj>49268 blk>7 seg>45 len>1056 
+trace>13:18:22.245032 node>11 src>10.0.0.1/38041 inst>49268 seq>508 DATA obj>49268 blk>7 seg>46 len>1056 
+trace>13:18:22.256343 node>11 src>10.0.0.1/38041 inst>49268 seq>509 DATA obj>49268 blk>7 seg>47 len>1056 
+trace>13:18:22.265009 node>11 src>10.0.0.1/38041 inst>49268 seq>510 DATA obj>49268 blk>7 seg>48 len>1056 
+trace>13:18:22.272483 node>11 src>10.0.0.1/38041 inst>49268 seq>511 DATA obj>49268 blk>7 seg>49 len>1056 
+trace>13:18:22.281458 node>11 src>10.0.0.1/38041 inst>49268 seq>512 DATA obj>49268 blk>7 seg>50 len>1056 
+trace>13:18:22.288956 node>11 src>10.0.0.1/38041 inst>49268 seq>513 DATA obj>49268 blk>7 seg>51 len>1056 
+trace>13:18:22.299287 node>11 src>10.0.0.1/38041 inst>49268 seq>514 DATA obj>49268 blk>7 seg>52 len>1056 
+trace>13:18:22.307412 node>11 src>10.0.0.1/38041 inst>49268 seq>515 DATA obj>49268 blk>7 seg>53 len>1056 
+trace>13:18:22.317433 node>11 src>10.0.0.1/38041 inst>49268 seq>516 DATA obj>49268 blk>7 seg>54 len>1056 
+trace>13:18:22.325515 node>11 src>10.0.0.1/38041 inst>49268 seq>517 CMD(CC)  seq>33  rate>1919.921875 len>44 
+trace>13:18:22.325590 node>11 dst>224.1.2.3/6003 inst>49268 ACK(CC) ccRtt:0.844400 ccLoss:0.000000 ccRate:1923.828125 kbps rtt:1.854138 len>36 (CLR)
+trace>13:18:22.325617 node>11 src>10.0.0.1/38041 inst>49268 seq>518 DATA obj>49268 blk>7 seg>55 len>1056 
+trace>13:18:22.333743 node>11 src>10.0.0.1/38041 inst>49268 seq>519 DATA obj>49268 blk>7 seg>56 len>1056 
+trace>13:18:22.345232 node>11 src>10.0.0.1/38041 inst>49268 seq>520 DATA obj>49268 blk>7 seg>57 len>1056 
+trace>13:18:22.351325 node>11 src>10.0.0.1/38041 inst>49268 seq>521 DATA obj>49268 blk>7 seg>58 len>1056 
+trace>13:18:22.360253 node>11 src>10.0.0.1/38041 inst>49268 seq>522 DATA obj>49268 blk>7 seg>59 len>1056 
+trace>13:18:22.369015 node>11 src>10.0.0.1/38041 inst>49268 seq>523 DATA obj>49268 blk>7 seg>60 len>1056 
+trace>13:18:22.378366 node>11 src>10.0.0.1/38041 inst>49268 seq>524 DATA obj>49268 blk>8 seg>0 len>1056 
+trace>13:18:22.386660 node>11 src>10.0.0.1/38041 inst>49268 seq>525 DATA obj>49268 blk>8 seg>1 len>1056 
+trace>13:18:22.397099 node>11 src>10.0.0.1/38041 inst>49268 seq>526 DATA obj>49268 blk>8 seg>2 len>1056 
+trace>13:18:22.404471 node>11 src>10.0.0.1/38041 inst>49268 seq>527 DATA obj>49268 blk>8 seg>3 len>1056 
+trace>13:18:22.414926 node>11 src>10.0.0.1/38041 inst>49268 seq>528 DATA obj>49268 blk>8 seg>4 len>1056 
+trace>13:18:22.421846 node>11 src>10.0.0.1/38041 inst>49268 seq>529 DATA obj>49268 blk>8 seg>5 len>1056 
+trace>13:18:22.430684 node>11 src>10.0.0.1/38041 inst>49268 seq>530 DATA obj>49268 blk>8 seg>6 len>1056 
+trace>13:18:22.439415 node>11 src>10.0.0.1/38041 inst>49268 seq>531 DATA obj>49268 blk>8 seg>7 len>1056 
+trace>13:18:22.450312 node>11 src>10.0.0.1/38041 inst>49268 seq>532 DATA obj>49268 blk>8 seg>8 len>1056 
+trace>13:18:22.458601 node>11 src>10.0.0.1/38041 inst>49268 seq>533 DATA obj>49268 blk>8 seg>9 len>1056 
+trace>13:18:22.467981 node>11 src>10.0.0.1/38041 inst>49268 seq>534 DATA obj>49268 blk>8 seg>10 len>1056 
+trace>13:18:22.474454 node>11 src>10.0.0.1/38041 inst>49268 seq>535 DATA obj>49268 blk>8 seg>11 len>1056 
+trace>13:18:22.483319 node>11 src>10.0.0.1/38041 inst>49268 seq>536 DATA obj>49268 blk>8 seg>12 len>1056 
+trace>13:18:22.494229 node>11 src>10.0.0.1/38041 inst>49268 seq>537 DATA obj>49268 blk>8 seg>13 len>1056 
+trace>13:18:22.502815 node>11 src>10.0.0.1/38041 inst>49268 seq>538 DATA obj>49268 blk>8 seg>14 len>1056 
+trace>13:18:22.509665 node>11 src>10.0.0.1/38041 inst>49268 seq>539 DATA obj>49268 blk>8 seg>15 len>1056 
+trace>13:18:22.520329 node>11 src>10.0.0.1/38041 inst>49268 seq>540 DATA obj>49268 blk>8 seg>16 len>1056 
+trace>13:18:22.528285 node>11 src>10.0.0.1/38041 inst>49268 seq>541 DATA obj>49268 blk>8 seg>17 len>1056 
+trace>13:18:22.538214 node>11 src>10.0.0.1/38041 inst>49268 seq>542 DATA obj>49268 blk>8 seg>18 len>1056 
+trace>13:18:22.544999 node>11 src>10.0.0.1/38041 inst>49268 seq>543 DATA obj>49268 blk>8 seg>19 len>1056 
+trace>13:18:22.555376 node>11 src>10.0.0.1/38041 inst>49268 seq>544 DATA obj>49268 blk>8 seg>20 len>1056 
+trace>13:18:22.563208 node>11 src>10.0.0.1/38041 inst>49268 seq>545 DATA obj>49268 blk>8 seg>21 len>1056 
+trace>13:18:22.573331 node>11 src>10.0.0.1/38041 inst>49268 seq>546 DATA obj>49268 blk>8 seg>22 len>1056 
+trace>13:18:22.580063 node>11 src>10.0.0.1/38041 inst>49268 seq>547 DATA obj>49268 blk>8 seg>23 len>1056 
+trace>13:18:22.590637 node>11 src>10.0.0.1/38041 inst>49268 seq>548 DATA obj>49268 blk>8 seg>24 len>1056 
+trace>13:18:22.597424 node>11 src>10.0.0.1/38041 inst>49268 seq>549 DATA obj>49268 blk>8 seg>25 len>1056 
+trace>13:18:22.608472 node>11 src>10.0.0.1/38041 inst>49268 seq>550 DATA obj>49268 blk>8 seg>26 len>1056 
+trace>13:18:22.615465 node>11 src>10.0.0.1/38041 inst>49268 seq>551 DATA obj>49268 blk>8 seg>27 len>1056 
+trace>13:18:22.623962 node>11 src>10.0.0.1/38041 inst>49268 seq>552 DATA obj>49268 blk>8 seg>28 len>1056 
+trace>13:18:22.632619 node>11 src>10.0.0.1/38041 inst>49268 seq>553 DATA obj>49268 blk>8 seg>29 len>1056 
+trace>13:18:22.643601 node>11 src>10.0.0.1/38041 inst>49268 seq>554 DATA obj>49268 blk>8 seg>30 len>1056 
+trace>13:18:22.650377 node>11 src>10.0.0.1/38041 inst>49268 seq>555 DATA obj>49268 blk>8 seg>31 len>1056 
+trace>13:18:22.661182 node>11 src>10.0.0.1/38041 inst>49268 seq>556 DATA obj>49268 blk>8 seg>32 len>1056 
+trace>13:18:22.668964 node>11 src>10.0.0.1/38041 inst>49268 seq>557 DATA obj>49268 blk>8 seg>33 len>1056 
+trace>13:18:22.678459 node>11 src>10.0.0.1/38041 inst>49268 seq>558 DATA obj>49268 blk>8 seg>34 len>1056 
+trace>13:18:22.686931 node>11 src>10.0.0.1/38041 inst>49268 seq>559 DATA obj>49268 blk>8 seg>35 len>1056 
+trace>13:18:22.694536 node>11 src>10.0.0.1/38041 inst>49268 seq>560 DATA obj>49268 blk>8 seg>36 len>1056 
+trace>13:18:22.705002 node>11 src>10.0.0.1/38041 inst>49268 seq>561 DATA obj>49268 blk>8 seg>37 len>1056 
+trace>13:18:22.712900 node>11 src>10.0.0.1/38041 inst>49268 seq>562 DATA obj>49268 blk>8 seg>38 len>1056 
+trace>13:18:22.721345 node>11 src>10.0.0.1/38041 inst>49268 seq>563 DATA obj>49268 blk>8 seg>39 len>1056 
+trace>13:18:22.731436 node>11 src>10.0.0.1/38041 inst>49268 seq>564 DATA obj>49268 blk>8 seg>40 len>1056 
+trace>13:18:22.739447 node>11 src>10.0.0.1/38041 inst>49268 seq>565 DATA obj>49268 blk>8 seg>41 len>1056 
+trace>13:18:22.749002 node>11 src>10.0.0.1/38041 inst>49268 seq>566 DATA obj>49268 blk>8 seg>42 len>1056 
+trace>13:18:22.756877 node>11 src>10.0.0.1/38041 inst>49268 seq>567 DATA obj>49268 blk>8 seg>43 len>1056 
+trace>13:18:22.766135 node>11 src>10.0.0.1/38041 inst>49268 seq>568 DATA obj>49268 blk>8 seg>44 len>1056 
+trace>13:18:22.773239 node>11 src>10.0.0.1/38041 inst>49268 seq>569 DATA obj>49268 blk>8 seg>45 len>1056 
+trace>13:18:22.784126 node>11 src>10.0.0.1/38041 inst>49268 seq>570 DATA obj>49268 blk>8 seg>46 len>1056 
+trace>13:18:22.791921 node>11 src>10.0.0.1/38041 inst>49268 seq>571 DATA obj>49268 blk>8 seg>47 len>1056 
+trace>13:18:22.801378 node>11 src>10.0.0.1/38041 inst>49268 seq>572 DATA obj>49268 blk>8 seg>48 len>1056 
+trace>13:18:22.809564 node>11 src>10.0.0.1/38041 inst>49268 seq>573 DATA obj>49268 blk>8 seg>49 len>1056 
+trace>13:18:22.818828 node>11 src>10.0.0.1/38041 inst>49268 seq>574 DATA obj>49268 blk>8 seg>50 len>1056 
+trace>13:18:22.827209 node>11 src>10.0.0.1/38041 inst>49268 seq>575 DATA obj>49268 blk>8 seg>51 len>1056 
+trace>13:18:22.836542 node>11 src>10.0.0.1/38041 inst>49268 seq>576 DATA obj>49268 blk>8 seg>52 len>1056 
+trace>13:18:22.844285 node>11 src>10.0.0.1/38041 inst>49268 seq>577 DATA obj>49268 blk>8 seg>53 len>1056 
+trace>13:18:22.853391 node>11 src>10.0.0.1/38041 inst>49268 seq>578 DATA obj>49268 blk>8 seg>54 len>1056 
+trace>13:18:22.863099 node>11 src>10.0.0.1/38041 inst>49268 seq>579 DATA obj>49268 blk>8 seg>55 len>1056 
+trace>13:18:22.870972 node>11 src>10.0.0.1/38041 inst>49268 seq>580 DATA obj>49268 blk>8 seg>56 len>1056 
+trace>13:18:22.879827 node>11 src>10.0.0.1/38041 inst>49268 seq>581 DATA obj>49268 blk>8 seg>57 len>1056 
+trace>13:18:22.888912 node>11 src>10.0.0.1/38041 inst>49268 seq>582 DATA obj>49268 blk>8 seg>58 len>1056 
+trace>13:18:22.897427 node>11 src>10.0.0.1/38041 inst>49268 seq>583 DATA obj>49268 blk>8 seg>59 len>1056 
+trace>13:18:22.906059 node>11 src>10.0.0.1/38041 inst>49268 seq>584 DATA obj>49268 blk>8 seg>60 len>1056 
+trace>13:18:22.915876 node>11 src>10.0.0.1/38041 inst>49268 seq>585 DATA obj>49268 blk>9 seg>0 len>1056 
+trace>13:18:22.922529 node>11 src>10.0.0.1/38041 inst>49268 seq>586 DATA obj>49268 blk>9 seg>1 len>1056 
+trace>13:18:22.933340 node>11 src>10.0.0.1/38041 inst>49268 seq>587 DATA obj>49268 blk>9 seg>2 len>1056 
+trace>13:18:22.940900 node>11 src>10.0.0.1/38041 inst>49268 seq>588 DATA obj>49268 blk>9 seg>3 len>1056 
+trace>13:18:22.950907 node>11 src>10.0.0.1/38041 inst>49268 seq>589 DATA obj>49268 blk>9 seg>4 len>1056 
+trace>13:18:22.958905 node>11 src>10.0.0.1/38041 inst>49268 seq>590 DATA obj>49268 blk>9 seg>5 len>1056 
+trace>13:18:22.967585 node>11 src>10.0.0.1/38041 inst>49268 seq>591 DATA obj>49268 blk>9 seg>6 len>1056 
+trace>13:18:22.976505 node>11 src>10.0.0.1/38041 inst>49268 seq>592 DATA obj>49268 blk>9 seg>7 len>1056 
+trace>13:18:22.985721 node>11 src>10.0.0.1/38041 inst>49268 seq>593 DATA obj>49268 blk>9 seg>8 len>1056 
+trace>13:18:22.995626 node>11 src>10.0.0.1/38041 inst>49268 seq>594 DATA obj>49268 blk>9 seg>9 len>1056 
+trace>13:18:23.001455 node>11 src>10.0.0.1/38041 inst>49268 seq>595 DATA obj>49268 blk>9 seg>10 len>1056 
+trace>13:18:23.012456 node>11 src>10.0.0.1/38041 inst>49268 seq>596 DATA obj>49268 blk>9 seg>11 len>1056 
+trace>13:18:23.020525 node>11 src>10.0.0.1/38041 inst>49268 seq>597 DATA obj>49268 blk>9 seg>12 len>1056 
+trace>13:18:23.028556 node>11 src>10.0.0.1/38041 inst>49268 seq>598 DATA obj>49268 blk>9 seg>13 len>1056 
+trace>13:18:23.037888 node>11 src>10.0.0.1/38041 inst>49268 seq>599 DATA obj>49268 blk>9 seg>14 len>1056 
+trace>13:18:23.045874 node>11 src>10.0.0.1/38041 inst>49268 seq>600 DATA obj>49268 blk>9 seg>15 len>1056 
+trace>13:18:23.054442 node>11 src>10.0.0.1/38041 inst>49268 seq>601 DATA obj>49268 blk>9 seg>16 len>1056 
+trace>13:18:23.063240 node>11 src>10.0.0.1/38041 inst>49268 seq>602 DATA obj>49268 blk>9 seg>17 len>1056 
+trace>13:18:23.073993 node>11 src>10.0.0.1/38041 inst>49268 seq>603 DATA obj>49268 blk>9 seg>18 len>1056 
+trace>13:18:23.081847 node>11 src>10.0.0.1/38041 inst>49268 seq>604 DATA obj>49268 blk>9 seg>19 len>1056 
+trace>13:18:23.091366 node>11 src>10.0.0.1/38041 inst>49268 seq>605 DATA obj>49268 blk>9 seg>20 len>1056 
+trace>13:18:23.099304 node>11 src>10.0.0.1/38041 inst>49268 seq>606 DATA obj>49268 blk>9 seg>21 len>1056 
+trace>13:18:23.107999 node>11 src>10.0.0.1/38041 inst>49268 seq>607 DATA obj>49268 blk>9 seg>22 len>1056 
+trace>13:18:23.115891 node>11 src>10.0.0.1/38041 inst>49268 seq>608 DATA obj>49268 blk>9 seg>23 len>1056 
+trace>13:18:23.126163 node>11 src>10.0.0.1/38041 inst>49268 seq>609 DATA obj>49268 blk>9 seg>24 len>1056 
+trace>13:18:23.134608 node>11 src>10.0.0.1/38041 inst>49268 seq>610 DATA obj>49268 blk>9 seg>25 len>1056 
+trace>13:18:23.142325 node>11 src>10.0.0.1/38041 inst>49268 seq>611 DATA obj>49268 blk>9 seg>26 len>1056 
+trace>13:18:23.153045 node>11 src>10.0.0.1/38041 inst>49268 seq>612 DATA obj>49268 blk>9 seg>27 len>1056 
+trace>13:18:23.160900 node>11 src>10.0.0.1/38041 inst>49268 seq>613 DATA obj>49268 blk>9 seg>28 len>1056 
+trace>13:18:23.169978 node>11 src>10.0.0.1/38041 inst>49268 seq>614 DATA obj>49268 blk>9 seg>29 len>1056 
+trace>13:18:23.178472 node>11 src>10.0.0.1/38041 inst>49268 seq>615 DATA obj>49268 blk>9 seg>30 len>1056 
+trace>13:18:23.188208 node>11 src>10.0.0.1/38041 inst>49268 seq>616 DATA obj>49268 blk>9 seg>31 len>1056 
+trace>13:18:23.195963 node>11 src>10.0.0.1/38041 inst>49268 seq>617 DATA obj>49268 blk>9 seg>32 len>1056 
+trace>13:18:23.204717 node>11 src>10.0.0.1/38041 inst>49268 seq>618 DATA obj>49268 blk>9 seg>33 len>1056 
+trace>13:18:23.214681 node>11 src>10.0.0.1/38041 inst>49268 seq>619 DATA obj>49268 blk>9 seg>34 len>1056 
+trace>13:18:23.221156 node>11 src>10.0.0.1/38041 inst>49268 seq>620 DATA obj>49268 blk>9 seg>35 len>1056 
+trace>13:18:23.230519 node>11 src>10.0.0.1/38041 inst>49268 seq>621 DATA obj>49268 blk>9 seg>36 len>1056 
+trace>13:18:23.240896 node>11 src>10.0.0.1/38041 inst>49268 seq>622 DATA obj>49268 blk>9 seg>37 len>1056 
+trace>13:18:23.248781 node>11 src>10.0.0.1/38041 inst>49268 seq>623 DATA obj>49268 blk>9 seg>38 len>1056 
+trace>13:18:23.256269 node>11 src>10.0.0.1/38041 inst>49268 seq>624 DATA obj>49268 blk>9 seg>39 len>1056 
+trace>13:18:23.267209 node>11 src>10.0.0.1/38041 inst>49268 seq>625 DATA obj>49268 blk>9 seg>40 len>1056 
+trace>13:18:23.273912 node>11 src>10.0.0.1/38041 inst>49268 seq>626 DATA obj>49268 blk>9 seg>41 len>1056 
+trace>13:18:23.284800 node>11 src>10.0.0.1/38041 inst>49268 seq>627 DATA obj>49268 blk>9 seg>42 len>1056 
+trace>13:18:23.291515 node>11 src>10.0.0.1/38041 inst>49268 seq>628 DATA obj>49268 blk>9 seg>43 len>1056 
+trace>13:18:23.302280 node>11 src>10.0.0.1/38041 inst>49268 seq>629 DATA obj>49268 blk>9 seg>44 len>1056 
+trace>13:18:23.310211 node>11 src>10.0.0.1/38041 inst>49268 seq>630 DATA obj>49268 blk>9 seg>45 len>1056 
+trace>13:18:23.318985 node>11 src>10.0.0.1/38041 inst>49268 seq>631 DATA obj>49268 blk>9 seg>46 len>1056 
+trace>13:18:23.328517 node>11 src>10.0.0.1/38041 inst>49268 seq>632 DATA obj>49268 blk>9 seg>47 len>1056 
+trace>13:18:23.336984 node>11 src>10.0.0.1/38041 inst>49268 seq>633 DATA obj>49268 blk>9 seg>48 len>1056 
+trace>13:18:23.345325 node>11 src>10.0.0.1/38041 inst>49268 seq>634 DATA obj>49268 blk>9 seg>49 len>1056 
+trace>13:18:23.354032 node>11 src>10.0.0.1/38041 inst>49268 seq>635 DATA obj>49268 blk>9 seg>50 len>1056 
+trace>13:18:23.363842 node>11 src>10.0.0.1/38041 inst>49268 seq>636 DATA obj>49268 blk>9 seg>51 len>1056 
+trace>13:18:23.372399 node>11 src>10.0.0.1/38041 inst>49268 seq>637 DATA obj>49268 blk>9 seg>52 len>1056 
+trace>13:18:23.379931 node>11 src>10.0.0.1/38041 inst>49268 seq>638 DATA obj>49268 blk>9 seg>53 len>1056 
+trace>13:18:23.390173 node>11 src>10.0.0.1/38041 inst>49268 seq>639 DATA obj>49268 blk>9 seg>54 len>1056 
+trace>13:18:23.398957 node>11 src>10.0.0.1/38041 inst>49268 seq>640 DATA obj>49268 blk>9 seg>55 len>1056 
+trace>13:18:23.407694 node>11 src>10.0.0.1/38041 inst>49268 seq>641 DATA obj>49268 blk>9 seg>56 len>1056 
+trace>13:18:23.416540 node>11 src>10.0.0.1/38041 inst>49268 seq>642 DATA obj>49268 blk>9 seg>57 len>1056 
+trace>13:18:23.425292 node>11 src>10.0.0.1/38041 inst>49268 seq>643 DATA obj>49268 blk>9 seg>58 len>1056 
+trace>13:18:23.431969 node>11 src>10.0.0.1/38041 inst>49268 seq>644 DATA obj>49268 blk>9 seg>59 len>1056 
+trace>13:18:23.441120 node>11 src>10.0.0.1/38041 inst>49268 seq>645 DATA obj>49268 blk>9 seg>60 len>1056 
+trace>13:18:23.450241 node>11 src>10.0.0.1/38041 inst>49268 seq>646 DATA obj>49268 blk>10 seg>0 len>1056 
+trace>13:18:23.460145 node>11 src>10.0.0.1/38041 inst>49268 seq>647 DATA obj>49268 blk>10 seg>1 len>1056 
+trace>13:18:23.468523 node>11 src>10.0.0.1/38041 inst>49268 seq>648 DATA obj>49268 blk>10 seg>2 len>1056 
+trace>13:18:23.476112 node>11 src>10.0.0.1/38041 inst>49268 seq>649 DATA obj>49268 blk>10 seg>3 len>1056 
+trace>13:18:23.485675 node>11 src>10.0.0.1/38041 inst>49268 seq>650 DATA obj>49268 blk>10 seg>4 len>1056 
+trace>13:18:23.494226 node>11 src>10.0.0.1/38041 inst>49268 seq>651 DATA obj>49268 blk>10 seg>5 len>1056 
+trace>13:18:23.503927 node>11 src>10.0.0.1/38041 inst>49268 seq>652 DATA obj>49268 blk>10 seg>6 len>1056 
+trace>13:18:23.511219 node>11 src>10.0.0.1/38041 inst>49268 seq>653 DATA obj>49268 blk>10 seg>7 len>1056 
+trace>13:18:23.520373 node>11 src>10.0.0.1/38041 inst>49268 seq>654 DATA obj>49268 blk>10 seg>8 len>1056 
+trace>13:18:23.529865 node>11 src>10.0.0.1/38041 inst>49268 seq>655 DATA obj>49268 blk>10 seg>9 len>1056 
+trace>13:18:23.539145 node>11 src>10.0.0.1/38041 inst>49268 seq>656 DATA obj>49268 blk>10 seg>10 len>1056 
+trace>13:18:23.547506 node>11 src>10.0.0.1/38041 inst>49268 seq>657 DATA obj>49268 blk>10 seg>11 len>1056 
+trace>13:18:23.555144 node>11 src>10.0.0.1/38041 inst>49268 seq>658 DATA obj>49268 blk>10 seg>12 len>1056 
+trace>13:18:23.565039 node>11 src>10.0.0.1/38041 inst>49268 seq>659 DATA obj>49268 blk>10 seg>13 len>1056 
+trace>13:18:23.574317 node>11 src>10.0.0.1/38041 inst>49268 seq>660 DATA obj>49268 blk>10 seg>14 len>1056 
+trace>13:18:23.582861 node>11 src>10.0.0.1/38041 inst>49268 seq>661 DATA obj>49268 blk>10 seg>15 len>1056 
+trace>13:18:23.591306 node>11 src>10.0.0.1/38041 inst>49268 seq>662 DATA obj>49268 blk>10 seg>16 len>1056 
+trace>13:18:23.600023 node>11 src>10.0.0.1/38041 inst>49268 seq>663 DATA obj>49268 blk>10 seg>17 len>1056 
+trace>13:18:23.609401 node>11 src>10.0.0.1/38041 inst>49268 seq>664 DATA obj>49268 blk>10 seg>18 len>1056 
+trace>13:18:23.616593 node>11 src>10.0.0.1/38041 inst>49268 seq>665 DATA obj>49268 blk>10 seg>19 len>1056 
+trace>13:18:23.626902 node>11 src>10.0.0.1/38041 inst>49268 seq>666 DATA obj>49268 blk>10 seg>20 len>1056 
+trace>13:18:23.634127 node>11 src>10.0.0.1/38041 inst>49268 seq>667 DATA obj>49268 blk>10 seg>21 len>1056 
+trace>13:18:23.643776 node>11 src>10.0.0.1/38041 inst>49268 seq>668 DATA obj>49268 blk>10 seg>22 len>1056 
+trace>13:18:23.653295 node>11 src>10.0.0.1/38041 inst>49268 seq>669 DATA obj>49268 blk>10 seg>23 len>1056 
+trace>13:18:23.661666 node>11 src>10.0.0.1/38041 inst>49268 seq>670 DATA obj>49268 blk>10 seg>24 len>1056 
+trace>13:18:23.670315 node>11 src>10.0.0.1/38041 inst>49268 seq>671 DATA obj>49268 blk>10 seg>25 len>1056 
+trace>13:18:23.679138 node>11 src>10.0.0.1/38041 inst>49268 seq>672 DATA obj>49268 blk>10 seg>26 len>1056 
+trace>13:18:23.686758 node>11 src>10.0.0.1/38041 inst>49268 seq>673 DATA obj>49268 blk>10 seg>27 len>1056 
+trace>13:18:23.696230 node>11 src>10.0.0.1/38041 inst>49268 seq>674 DATA obj>49268 blk>10 seg>28 len>1056 
+trace>13:18:23.704224 node>11 src>10.0.0.1/38041 inst>49268 seq>675 DATA obj>49268 blk>10 seg>29 len>1056 
+trace>13:18:23.714030 node>11 src>10.0.0.1/38041 inst>49268 seq>676 DATA obj>49268 blk>10 seg>30 len>1056 
+trace>13:18:23.722006 node>11 src>10.0.0.1/38041 inst>49268 seq>677 DATA obj>49268 blk>10 seg>31 len>1056 
+trace>13:18:23.731605 node>11 src>10.0.0.1/38041 inst>49268 seq>678 DATA obj>49268 blk>10 seg>32 len>1056 
+trace>13:18:23.739960 node>11 src>10.0.0.1/38041 inst>49268 seq>679 DATA obj>49268 blk>10 seg>33 len>1056 
+trace>13:18:23.749437 node>11 src>10.0.0.1/38041 inst>49268 seq>680 DATA obj>49268 blk>10 seg>34 len>1056 
+trace>13:18:23.757908 node>11 src>10.0.0.1/38041 inst>49268 seq>681 DATA obj>49268 blk>10 seg>35 len>1056 
+trace>13:18:23.765956 node>11 src>10.0.0.1/38041 inst>49268 seq>682 DATA obj>49268 blk>10 seg>36 len>1056 
+trace>13:18:23.775630 node>11 src>10.0.0.1/38041 inst>49268 seq>683 DATA obj>49268 blk>10 seg>37 len>1056 
+trace>13:18:23.784330 node>11 src>10.0.0.1/38041 inst>49268 seq>684 DATA obj>49268 blk>10 seg>38 len>1056 
+trace>13:18:23.793292 node>11 src>10.0.0.1/38041 inst>49268 seq>685 DATA obj>49268 blk>10 seg>39 len>1056 
+trace>13:18:23.802331 node>11 src>10.0.0.1/38041 inst>49268 seq>686 DATA obj>49268 blk>10 seg>40 len>1056 
+trace>13:18:23.811425 node>11 src>10.0.0.1/38041 inst>49268 seq>687 DATA obj>49268 blk>10 seg>41 len>1056 
+trace>13:18:23.820043 node>11 src>10.0.0.1/38041 inst>49268 seq>688 DATA obj>49268 blk>10 seg>42 len>1056 
+trace>13:18:23.828820 node>11 src>10.0.0.1/38041 inst>49268 seq>689 DATA obj>49268 blk>10 seg>43 len>1056 
+trace>13:18:23.837239 node>11 src>10.0.0.1/38041 inst>49268 seq>690 DATA obj>49268 blk>10 seg>44 len>1056 
+trace>13:18:23.845951 node>11 src>10.0.0.1/38041 inst>49268 seq>691 DATA obj>49268 blk>10 seg>45 len>1056 
+trace>13:18:23.855292 node>11 src>10.0.0.1/38041 inst>49268 seq>692 DATA obj>49268 blk>10 seg>46 len>1056 
+trace>13:18:23.864078 node>11 src>10.0.0.1/38041 inst>49268 seq>693 DATA obj>49268 blk>10 seg>47 len>1056 
+trace>13:18:23.871648 node>11 src>10.0.0.1/38041 inst>49268 seq>694 DATA obj>49268 blk>10 seg>48 len>1056 
+trace>13:18:23.881176 node>11 src>10.0.0.1/38041 inst>49268 seq>695 DATA obj>49268 blk>10 seg>49 len>1056 
+trace>13:18:23.889160 node>11 src>10.0.0.1/38041 inst>49268 seq>696 DATA obj>49268 blk>10 seg>50 len>1056 
+trace>13:18:23.899310 node>11 src>10.0.0.1/38041 inst>49268 seq>697 DATA obj>49268 blk>10 seg>51 len>1056 
+trace>13:18:23.907952 node>11 src>10.0.0.1/38041 inst>49268 seq>698 DATA obj>49268 blk>10 seg>52 len>1056 
+trace>13:18:23.916334 node>11 src>10.0.0.1/38041 inst>49268 seq>699 DATA obj>49268 blk>10 seg>53 len>1056 
+trace>13:18:23.925013 node>11 src>10.0.0.1/38041 inst>49268 seq>700 DATA obj>49268 blk>10 seg>54 len>1056 
+trace>13:18:23.934388 node>11 src>10.0.0.1/38041 inst>49268 seq>701 CMD(CC)  seq>34  rate>1923.828125 len>68 
+trace>13:18:23.934421 node>11 src>10.0.0.1/38041 inst>49268 seq>702 DATA obj>49268 blk>10 seg>55 len>1056 
+trace>13:18:23.943952 node>11 src>10.0.0.1/38041 inst>49268 seq>703 DATA obj>49268 blk>10 seg>56 len>1056 
+trace>13:18:23.952305 node>11 src>10.0.0.1/38041 inst>49268 seq>704 DATA obj>49268 blk>10 seg>57 len>1056 
+trace>13:18:23.960745 node>11 src>10.0.0.1/38041 inst>49268 seq>705 DATA obj>49268 blk>10 seg>58 len>1056 
+trace>13:18:23.971036 node>11 src>10.0.0.1/38041 inst>49268 seq>706 DATA obj>49268 blk>10 seg>59 len>1056 
+trace>13:18:23.978340 node>11 src>10.0.0.1/38041 inst>49268 seq>707 DATA obj>49268 blk>10 seg>60 len>1056 
+trace>13:18:23.987448 node>11 src>10.0.0.1/38041 inst>49268 seq>708 DATA obj>49268 blk>11 seg>0 len>1056 
+trace>13:18:23.994998 node>11 src>10.0.0.1/38041 inst>49268 seq>709 DATA obj>49268 blk>11 seg>1 len>1056 
+trace>13:18:24.004501 node>11 src>10.0.0.1/38041 inst>49268 seq>710 DATA obj>49268 blk>11 seg>2 len>1056 
+trace>13:18:24.013764 node>11 src>10.0.0.1/38041 inst>49268 seq>711 DATA obj>49268 blk>11 seg>3 len>1056 
+trace>13:18:24.022533 node>11 src>10.0.0.1/38041 inst>49268 seq>712 DATA obj>49268 blk>11 seg>4 len>1056 
+trace>13:18:24.030094 node>11 src>10.0.0.1/38041 inst>49268 seq>713 DATA obj>49268 blk>11 seg>5 len>1056 
+trace>13:18:24.039842 node>11 src>10.0.0.1/38041 inst>49268 seq>714 DATA obj>49268 blk>11 seg>6 len>1056 
+trace>13:18:24.050081 node>11 src>10.0.0.4/36535 inst>49268 ACK(CC) ccRtt:0.911900 ccLoss:0.000000 ccRate:1923.828125 kbps rtt:2.773469 len>36 (CLR)
+trace>13:18:24.050114 node>11 src>10.0.0.1/38041 inst>49268 seq>715 DATA obj>49268 blk>11 seg>7 len>1056 
+trace>13:18:24.059318 node>11 src>10.0.0.1/38041 inst>49268 seq>716 DATA obj>49268 blk>11 seg>8 len>1056 
+trace>13:18:24.068041 node>11 src>10.0.0.1/38041 inst>49268 seq>717 DATA obj>49268 blk>11 seg>9 len>1056 
+trace>13:18:24.076592 node>11 src>10.0.0.1/38041 inst>49268 seq>718 DATA obj>49268 blk>11 seg>10 len>1056 
+trace>13:18:24.085383 node>11 src>10.0.0.1/38041 inst>49268 seq>719 DATA obj>49268 blk>11 seg>11 len>1056 
+trace>13:18:24.093994 node>11 src>10.0.0.1/38041 inst>49268 seq>720 DATA obj>49268 blk>11 seg>12 len>1056 
+trace>13:18:24.102082 node>11 src>10.0.0.1/38041 inst>49268 seq>721 DATA obj>49268 blk>11 seg>13 len>1056 
+trace>13:18:24.111601 node>11 src>10.0.0.1/38041 inst>49268 seq>722 DATA obj>49268 blk>11 seg>14 len>1056 
+trace>13:18:24.120363 node>11 src>10.0.0.1/38041 inst>49268 seq>723 DATA obj>49268 blk>11 seg>15 len>1056 
+trace>13:18:24.129159 node>11 src>10.0.0.1/38041 inst>49268 seq>724 DATA obj>49268 blk>11 seg>16 len>1056 
+trace>13:18:24.138001 node>11 src>10.0.0.1/38041 inst>49268 seq>725 DATA obj>49268 blk>11 seg>17 len>1056 
+trace>13:18:24.145954 node>11 src>10.0.0.1/38041 inst>49268 seq>726 DATA obj>49268 blk>11 seg>18 len>1056 
+trace>13:18:24.156027 node>11 src>10.0.0.1/38041 inst>49268 seq>727 DATA obj>49268 blk>11 seg>19 len>1056 
+trace>13:18:24.164349 node>11 src>10.0.0.1/38041 inst>49268 seq>728 DATA obj>49268 blk>11 seg>20 len>1056 
+trace>13:18:24.173069 node>11 src>10.0.0.1/38041 inst>49268 seq>729 DATA obj>49268 blk>11 seg>21 len>1056 
+trace>13:18:24.181032 node>11 src>10.0.0.1/38041 inst>49268 seq>730 DATA obj>49268 blk>11 seg>22 len>1056 
+trace>13:18:24.191300 node>11 src>10.0.0.1/38041 inst>49268 seq>731 DATA obj>49268 blk>11 seg>23 len>1056 
+trace>13:18:24.199323 node>11 src>10.0.0.1/38041 inst>49268 seq>732 DATA obj>49268 blk>11 seg>24 len>1056 
+trace>13:18:24.208318 node>11 src>10.0.0.1/38041 inst>49268 seq>733 DATA obj>49268 blk>11 seg>25 len>1056 
+trace>13:18:24.215593 node>11 src>10.0.0.1/38041 inst>49268 seq>734 DATA obj>49268 blk>11 seg>26 len>1056 
+trace>13:18:24.224373 node>11 src>10.0.0.1/38041 inst>49268 seq>735 DATA obj>49268 blk>11 seg>27 len>1056 
+trace>13:18:24.235131 node>11 src>10.0.0.1/38041 inst>49268 seq>736 DATA obj>49268 blk>11 seg>28 len>1056 
+trace>13:18:24.243469 node>11 src>10.0.0.1/38041 inst>49268 seq>737 DATA obj>49268 blk>11 seg>29 len>1056 
+trace>13:18:24.252123 node>11 src>10.0.0.1/38041 inst>49268 seq>738 DATA obj>49268 blk>11 seg>30 len>1056 
+trace>13:18:24.261003 node>11 src>10.0.0.1/38041 inst>49268 seq>739 DATA obj>49268 blk>11 seg>31 len>1056 
+trace>13:18:24.270407 node>11 src>10.0.0.1/38041 inst>49268 seq>740 DATA obj>49268 blk>11 seg>32 len>1056 
+trace>13:18:24.276883 node>11 src>10.0.0.1/38041 inst>49268 seq>741 DATA obj>49268 blk>11 seg>33 len>1056 
+trace>13:18:24.285682 node>11 src>10.0.0.1/38041 inst>49268 seq>742 DATA obj>49268 blk>11 seg>34 len>1056 
+trace>13:18:24.294920 node>11 src>10.0.0.1/38041 inst>49268 seq>743 DATA obj>49268 blk>11 seg>35 len>1056 
+trace>13:18:24.304867 node>11 src>10.0.0.1/38041 inst>49268 seq>744 DATA obj>49268 blk>11 seg>36 len>1056 
+trace>13:18:24.314223 node>11 src>10.0.0.1/38041 inst>49268 seq>745 DATA obj>49268 blk>11 seg>37 len>1056 
+trace>13:18:24.322656 node>11 src>10.0.0.1/38041 inst>49268 seq>746 DATA obj>49268 blk>11 seg>38 len>1056 
+trace>13:18:24.331167 node>11 src>10.0.0.1/38041 inst>49268 seq>747 DATA obj>49268 blk>11 seg>39 len>1056 
+trace>13:18:24.339950 node>11 src>10.0.0.1/38041 inst>49268 seq>748 DATA obj>49268 blk>11 seg>40 len>1056 
+trace>13:18:24.349545 node>11 src>10.0.0.1/38041 inst>49268 seq>749 DATA obj>49268 blk>11 seg>41 len>1056 
+trace>13:18:24.357776 node>11 src>10.0.0.1/38041 inst>49268 seq>750 DATA obj>49268 blk>11 seg>42 len>1056 
+trace>13:18:24.364740 node>11 src>10.0.0.1/38041 inst>49268 seq>751 DATA obj>49268 blk>11 seg>43 len>1056 
+trace>13:18:24.373490 node>11 src>10.0.0.1/38041 inst>49268 seq>752 DATA obj>49268 blk>11 seg>44 len>1056 
+trace>13:18:24.383892 node>11 src>10.0.0.1/38041 inst>49268 seq>753 DATA obj>49268 blk>11 seg>45 len>1056 
+trace>13:18:24.393404 node>11 src>10.0.0.1/38041 inst>49268 seq>754 DATA obj>49268 blk>11 seg>46 len>1056 
+trace>13:18:24.400318 node>11 src>10.0.0.1/38041 inst>49268 seq>755 DATA obj>49268 blk>11 seg>47 len>1056 
+trace>13:18:24.409522 node>11 src>10.0.0.1/38041 inst>49268 seq>756 DATA obj>49268 blk>11 seg>48 len>1056 
+trace>13:18:24.419012 node>11 src>10.0.0.1/38041 inst>49268 seq>757 DATA obj>49268 blk>11 seg>49 len>1056 
+trace>13:18:24.428715 node>11 src>10.0.0.1/38041 inst>49268 seq>758 DATA obj>49268 blk>11 seg>50 len>1056 
+trace>13:18:24.435271 node>11 src>10.0.0.1/38041 inst>49268 seq>759 DATA obj>49268 blk>11 seg>51 len>1056 
+trace>13:18:24.445685 node>11 src>10.0.0.1/38041 inst>49268 seq>760 DATA obj>49268 blk>11 seg>52 len>1056 
+trace>13:18:24.453154 node>11 src>10.0.0.1/38041 inst>49268 seq>761 DATA obj>49268 blk>11 seg>53 len>1056 
+trace>13:18:24.461524 node>11 src>10.0.0.1/38041 inst>49268 seq>762 DATA obj>49268 blk>11 seg>54 len>1056 
+trace>13:18:24.471793 node>11 src>10.0.0.1/38041 inst>49268 seq>763 DATA obj>49268 blk>11 seg>55 len>1056 
+trace>13:18:24.480979 node>11 src>10.0.0.1/38041 inst>49268 seq>764 DATA obj>49268 blk>11 seg>56 len>1056 
+trace>13:18:24.489381 node>11 src>10.0.0.1/38041 inst>49268 seq>765 DATA obj>49268 blk>11 seg>57 len>1056 
+trace>13:18:24.498900 node>11 src>10.0.0.1/38041 inst>49268 seq>766 DATA obj>49268 blk>11 seg>58 len>1056 
+trace>13:18:24.506773 node>11 src>10.0.0.1/38041 inst>49268 seq>767 DATA obj>49268 blk>11 seg>59 len>1056 
+trace>13:18:24.516302 node>11 src>10.0.0.1/38041 inst>49268 seq>768 DATA obj>49268 blk>11 seg>60 len>1056 
+trace>13:18:24.524513 node>11 src>10.0.0.1/38041 inst>49268 seq>769 DATA obj>49268 blk>12 seg>0 len>1056 
+trace>13:18:24.533466 node>11 src>10.0.0.1/38041 inst>49268 seq>770 DATA obj>49268 blk>12 seg>1 len>1056 
+trace>13:18:24.541956 node>11 src>10.0.0.1/38041 inst>49268 seq>771 DATA obj>49268 blk>12 seg>2 len>1056 
+trace>13:18:24.551391 node>11 src>10.0.0.1/38041 inst>49268 seq>772 DATA obj>49268 blk>12 seg>3 len>1056 
+trace>13:18:24.560247 node>11 src>10.0.0.1/38041 inst>49268 seq>773 DATA obj>49268 blk>12 seg>4 len>1056 
+trace>13:18:24.568873 node>11 src>10.0.0.1/38041 inst>49268 seq>774 DATA obj>49268 blk>12 seg>5 len>1056 
+trace>13:18:24.576489 node>11 src>10.0.0.1/38041 inst>49268 seq>775 DATA obj>49268 blk>12 seg>6 len>1056 
+trace>13:18:24.586434 node>11 src>10.0.0.1/38041 inst>49268 seq>776 DATA obj>49268 blk>12 seg>7 len>1056 
+trace>13:18:24.595345 node>11 src>10.0.0.1/38041 inst>49268 seq>777 DATA obj>49268 blk>12 seg>8 len>1056 
+trace>13:18:24.603729 node>11 src>10.0.0.1/38041 inst>49268 seq>778 DATA obj>49268 blk>12 seg>9 len>1056 
+trace>13:18:24.613576 node>11 src>10.0.0.1/38041 inst>49268 seq>779 DATA obj>49268 blk>12 seg>10 len>1056 
+trace>13:18:24.620959 node>11 src>10.0.0.1/38041 inst>49268 seq>780 DATA obj>49268 blk>12 seg>11 len>1056 
+trace>13:18:24.629698 node>11 src>10.0.0.1/38041 inst>49268 seq>781 DATA obj>49268 blk>12 seg>12 len>1056 
+trace>13:18:24.639873 node>11 src>10.0.0.1/38041 inst>49268 seq>782 DATA obj>49268 blk>12 seg>13 len>1056 
+trace>13:18:24.648585 node>11 src>10.0.0.1/38041 inst>49268 seq>783 DATA obj>49268 blk>12 seg>14 len>1056 
+trace>13:18:24.657484 node>11 src>10.0.0.1/38041 inst>49268 seq>784 DATA obj>49268 blk>12 seg>15 len>1056 
+trace>13:18:24.664741 node>11 src>10.0.0.1/38041 inst>49268 seq>785 DATA obj>49268 blk>12 seg>16 len>1056 
+trace>13:18:24.671502 node>11 dst>224.1.2.3/6003 inst>49268 ACK(CC) ccRtt:0.844400 ccLoss:0.000000 ccRate:1923.828125 kbps rtt:2.657868 len>36 
+trace>13:18:24.673536 node>11 src>10.0.0.1/38041 inst>49268 seq>786 DATA obj>49268 blk>12 seg>17 len>1056 
+trace>13:18:24.682382 node>11 src>10.0.0.1/38041 inst>49268 seq>787 DATA obj>49268 blk>12 seg>18 len>1056 
+trace>13:18:24.692979 node>11 src>10.0.0.1/38041 inst>49268 seq>788 DATA obj>49268 blk>12 seg>19 len>1056 
+trace>13:18:24.700866 node>11 src>10.0.0.1/38041 inst>49268 seq>789 DATA obj>49268 blk>12 seg>20 len>1056 
+trace>13:18:24.708760 node>11 src>10.0.0.1/38041 inst>49268 seq>790 DATA obj>49268 blk>12 seg>21 len>1056 
+trace>13:18:24.717515 node>11 src>10.0.0.1/38041 inst>49268 seq>791 DATA obj>49268 blk>12 seg>22 len>1056 
+trace>13:18:24.727909 node>11 src>10.0.0.1/38041 inst>49268 seq>792 DATA obj>49268 blk>12 seg>23 len>1056 
+trace>13:18:24.736835 node>11 src>10.0.0.1/38041 inst>49268 seq>793 DATA obj>49268 blk>12 seg>24 len>1056 
+trace>13:18:24.745114 node>11 src>10.0.0.1/38041 inst>49268 seq>794 DATA obj>49268 blk>12 seg>25 len>1056 
+trace>13:18:24.753889 node>11 src>10.0.0.1/38041 inst>49268 seq>795 DATA obj>49268 blk>12 seg>26 len>1056 
+trace>13:18:24.761661 node>11 src>10.0.0.1/38041 inst>49268 seq>796 DATA obj>49268 blk>12 seg>27 len>1056 
+trace>13:18:24.771429 node>11 src>10.0.0.1/38041 inst>49268 seq>797 DATA obj>49268 blk>12 seg>28 len>1056 
+trace>13:18:24.780258 node>11 src>10.0.0.1/38041 inst>49268 seq>798 DATA obj>49268 blk>12 seg>29 len>1056 
+trace>13:18:24.788824 node>11 src>10.0.0.1/38041 inst>49268 seq>799 DATA obj>49268 blk>12 seg>30 len>1056 
+trace>13:18:24.797861 node>11 src>10.0.0.1/38041 inst>49268 seq>800 DATA obj>49268 blk>12 seg>31 len>1056 
+trace>13:18:24.805965 node>11 src>10.0.0.1/38041 inst>49268 seq>801 DATA obj>49268 blk>12 seg>32 len>1056 
+trace>13:18:24.813947 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:0.266300 ccLoss:0.000000 ccRate:1921.875000 kbps rtt:2.667170 len>36 
+trace>13:18:24.815162 node>11 src>10.0.0.1/38041 inst>49268 seq>802 DATA obj>49268 blk>12 seg>33 len>1056 
+trace>13:18:24.824368 node>11 src>10.0.0.1/38041 inst>49268 seq>803 DATA obj>49268 blk>12 seg>34 len>1056 
+trace>13:18:24.832416 node>11 src>10.0.0.1/38041 inst>49268 seq>804 DATA obj>49268 blk>12 seg>35 len>1056 
+trace>13:18:24.841769 node>11 src>10.0.0.1/38041 inst>49268 seq>805 DATA obj>49268 blk>12 seg>36 len>1056 
+trace>13:18:24.849996 node>11 src>10.0.0.1/38041 inst>49268 seq>806 DATA obj>49268 blk>12 seg>37 len>1056 
+trace>13:18:24.858819 node>11 src>10.0.0.1/38041 inst>49268 seq>807 DATA obj>49268 blk>12 seg>38 len>1056 
+trace>13:18:24.868218 node>11 src>10.0.0.1/38041 inst>49268 seq>808 DATA obj>49268 blk>12 seg>39 len>1056 
+trace>13:18:24.876436 node>11 src>10.0.0.1/38041 inst>49268 seq>809 DATA obj>49268 blk>12 seg>40 len>1056 
+trace>13:18:24.884723 node>11 src>10.0.0.1/38041 inst>49268 seq>810 DATA obj>49268 blk>12 seg>41 len>1056 
+trace>13:18:24.893834 node>11 src>10.0.0.1/38041 inst>49268 seq>811 DATA obj>49268 blk>12 seg>42 len>1056 
+trace>13:18:24.902641 node>11 src>10.0.0.1/38041 inst>49268 seq>812 DATA obj>49268 blk>12 seg>43 len>1056 
+trace>13:18:24.911471 node>11 src>10.0.0.1/38041 inst>49268 seq>813 DATA obj>49268 blk>12 seg>44 len>1056 
+trace>13:18:24.920248 node>11 src>10.0.0.1/38041 inst>49268 seq>814 DATA obj>49268 blk>12 seg>45 len>1056 
+trace>13:18:24.928770 node>11 src>10.0.0.1/38041 inst>49268 seq>815 DATA obj>49268 blk>12 seg>46 len>1056 
+trace>13:18:24.937765 node>11 src>10.0.0.1/38041 inst>49268 seq>816 DATA obj>49268 blk>12 seg>47 len>1056 
+trace>13:18:24.946587 node>11 src>10.0.0.1/38041 inst>49268 seq>817 DATA obj>49268 blk>12 seg>48 len>1056 
+trace>13:18:24.955379 node>11 src>10.0.0.1/38041 inst>49268 seq>818 DATA obj>49268 blk>12 seg>49 len>1056 
+trace>13:18:24.964285 node>11 src>10.0.0.1/38041 inst>49268 seq>819 DATA obj>49268 blk>12 seg>50 len>1056 
+trace>13:18:24.972956 node>11 src>10.0.0.1/38041 inst>49268 seq>820 DATA obj>49268 blk>12 seg>51 len>1056 
+trace>13:18:24.981719 node>11 src>10.0.0.1/38041 inst>49268 seq>821 DATA obj>49268 blk>12 seg>52 len>1056 
+trace>13:18:24.990534 node>11 src>10.0.0.1/38041 inst>49268 seq>822 DATA obj>49268 blk>12 seg>53 len>1056 
+trace>13:18:24.999660 node>11 src>10.0.0.1/38041 inst>49268 seq>823 DATA obj>49268 blk>12 seg>54 len>1056 
+trace>13:18:25.008214 node>11 src>10.0.0.1/38041 inst>49268 seq>824 DATA obj>49268 blk>12 seg>55 len>1056 
+trace>13:18:25.016489 node>11 src>10.0.0.1/38041 inst>49268 seq>825 DATA obj>49268 blk>12 seg>56 len>1056 
+trace>13:18:25.025638 node>11 src>10.0.0.1/38041 inst>49268 seq>826 DATA obj>49268 blk>12 seg>57 len>1056 
+trace>13:18:25.034429 node>11 src>10.0.0.1/38041 inst>49268 seq>827 DATA obj>49268 blk>12 seg>58 len>1056 
+trace>13:18:25.042930 node>11 src>10.0.0.1/38041 inst>49268 seq>828 DATA obj>49268 blk>12 seg>59 len>1056 
+trace>13:18:25.051652 node>11 src>10.0.0.1/38041 inst>49268 seq>829 DATA obj>49268 blk>12 seg>60 len>1056 
+trace>13:18:25.060660 node>11 src>10.0.0.1/38041 inst>49268 seq>830 DATA obj>49268 blk>13 seg>0 len>1056 
+trace>13:18:25.069986 node>11 src>10.0.0.1/38041 inst>49268 seq>831 DATA obj>49268 blk>13 seg>1 len>1056 
+trace>13:18:25.078864 node>11 src>10.0.0.1/38041 inst>49268 seq>832 DATA obj>49268 blk>13 seg>2 len>1056 
+trace>13:18:25.087682 node>11 src>10.0.0.1/38041 inst>49268 seq>833 DATA obj>49268 blk>13 seg>3 len>1056 
+trace>13:18:25.096464 node>11 src>10.0.0.1/38041 inst>49268 seq>834 DATA obj>49268 blk>13 seg>4 len>1056 
+trace>13:18:25.105179 node>11 src>10.0.0.1/38041 inst>49268 seq>835 DATA obj>49268 blk>13 seg>5 len>1056 
+trace>13:18:25.114200 node>11 src>10.0.0.1/38041 inst>49268 seq>836 DATA obj>49268 blk>13 seg>6 len>1056 
+trace>13:18:25.123745 node>11 src>10.0.0.1/38041 inst>49268 seq>837 DATA obj>49268 blk>13 seg>7 len>1056 
+trace>13:18:25.132639 node>11 src>10.0.0.1/38041 inst>49268 seq>838 DATA obj>49268 blk>13 seg>8 len>1056 
+trace>13:18:25.141465 node>11 src>10.0.0.1/38041 inst>49268 seq>839 DATA obj>49268 blk>13 seg>9 len>1056 
+trace>13:18:25.150218 node>11 src>10.0.0.1/38041 inst>49268 seq>840 DATA obj>49268 blk>13 seg>10 len>1056 
+trace>13:18:25.159018 node>11 src>10.0.0.1/38041 inst>49268 seq>841 DATA obj>49268 blk>13 seg>11 len>1056 
+trace>13:18:25.167764 node>11 src>10.0.0.1/38041 inst>49268 seq>842 DATA obj>49268 blk>13 seg>12 len>1056 
+trace>13:18:25.176554 node>11 src>10.0.0.1/38041 inst>49268 seq>843 DATA obj>49268 blk>13 seg>13 len>1056 
+trace>13:18:25.185352 node>11 src>10.0.0.1/38041 inst>49268 seq>844 DATA obj>49268 blk>13 seg>14 len>1056 
+trace>13:18:25.194188 node>11 src>10.0.0.1/38041 inst>49268 seq>845 DATA obj>49268 blk>13 seg>15 len>1056 
+trace>13:18:25.202925 node>11 src>10.0.0.1/38041 inst>49268 seq>846 DATA obj>49268 blk>13 seg>16 len>1056 
+trace>13:18:25.211517 node>11 src>10.0.0.1/38041 inst>49268 seq>847 DATA obj>49268 blk>13 seg>17 len>1056 
+trace>13:18:25.220483 node>11 src>10.0.0.1/38041 inst>49268 seq>848 DATA obj>49268 blk>13 seg>18 len>1056 
+trace>13:18:25.229208 node>11 src>10.0.0.1/38041 inst>49268 seq>849 DATA obj>49268 blk>13 seg>19 len>1056 
+trace>13:18:25.237998 node>11 src>10.0.0.1/38041 inst>49268 seq>850 DATA obj>49268 blk>13 seg>20 len>1056 
+trace>13:18:25.246837 node>11 src>10.0.0.1/38041 inst>49268 seq>851 DATA obj>49268 blk>13 seg>21 len>1056 
+trace>13:18:25.255400 node>11 src>10.0.0.1/38041 inst>49268 seq>852 DATA obj>49268 blk>13 seg>22 len>1056 
+trace>13:18:25.264394 node>11 src>10.0.0.1/38041 inst>49268 seq>853 DATA obj>49268 blk>13 seg>23 len>1056 
+trace>13:18:25.273160 node>11 src>10.0.0.1/38041 inst>49268 seq>854 DATA obj>49268 blk>13 seg>24 len>1056 
+trace>13:18:25.281971 node>11 src>10.0.0.1/38041 inst>49268 seq>855 DATA obj>49268 blk>13 seg>25 len>1056 
+trace>13:18:25.290603 node>11 src>10.0.0.1/38041 inst>49268 seq>856 DATA obj>49268 blk>13 seg>26 len>1056 
+trace>13:18:25.299496 node>11 src>10.0.0.1/38041 inst>49268 seq>857 DATA obj>49268 blk>13 seg>27 len>1056 
+trace>13:18:25.308332 node>11 src>10.0.0.1/38041 inst>49268 seq>858 DATA obj>49268 blk>13 seg>28 len>1056 
+trace>13:18:25.317100 node>11 src>10.0.0.1/38041 inst>49268 seq>859 DATA obj>49268 blk>13 seg>29 len>1056 
+trace>13:18:25.325967 node>11 src>10.0.0.1/38041 inst>49268 seq>860 DATA obj>49268 blk>13 seg>30 len>1056 
+trace>13:18:25.334585 node>11 src>10.0.0.1/38041 inst>49268 seq>861 DATA obj>49268 blk>13 seg>31 len>1056 
+trace>13:18:25.343423 node>11 src>10.0.0.1/38041 inst>49268 seq>862 DATA obj>49268 blk>13 seg>32 len>1056 
+trace>13:18:25.352005 node>11 src>10.0.0.1/38041 inst>49268 seq>863 DATA obj>49268 blk>13 seg>33 len>1056 
+trace>13:18:25.361073 node>11 src>10.0.0.1/38041 inst>49268 seq>864 DATA obj>49268 blk>13 seg>34 len>1056 
+trace>13:18:25.369716 node>11 src>10.0.0.1/38041 inst>49268 seq>865 DATA obj>49268 blk>13 seg>35 len>1056 
+trace>13:18:25.378406 node>11 src>10.0.0.1/38041 inst>49268 seq>866 DATA obj>49268 blk>13 seg>36 len>1056 
+trace>13:18:25.387376 node>11 src>10.0.0.1/38041 inst>49268 seq>867 DATA obj>49268 blk>13 seg>37 len>1056 
+trace>13:18:25.396141 node>11 src>10.0.0.1/38041 inst>49268 seq>868 DATA obj>49268 blk>13 seg>38 len>1056 
+trace>13:18:25.404972 node>11 src>10.0.0.1/38041 inst>49268 seq>869 DATA obj>49268 blk>13 seg>39 len>1056 
+trace>13:18:25.413720 node>11 src>10.0.0.1/38041 inst>49268 seq>870 DATA obj>49268 blk>13 seg>40 len>1056 
+trace>13:18:25.422528 node>11 src>10.0.0.1/38041 inst>49268 seq>871 DATA obj>49268 blk>13 seg>41 len>1056 
+trace>13:18:25.431286 node>11 src>10.0.0.1/38041 inst>49268 seq>872 DATA obj>49268 blk>13 seg>42 len>1056 
+trace>13:18:25.440085 node>11 src>10.0.0.1/38041 inst>49268 seq>873 DATA obj>49268 blk>13 seg>43 len>1056 
+trace>13:18:25.448864 node>11 src>10.0.0.1/38041 inst>49268 seq>874 DATA obj>49268 blk>13 seg>44 len>1056 
+trace>13:18:25.457679 node>11 src>10.0.0.1/38041 inst>49268 seq>875 DATA obj>49268 blk>13 seg>45 len>1056 
+trace>13:18:25.466442 node>11 src>10.0.0.1/38041 inst>49268 seq>876 DATA obj>49268 blk>13 seg>46 len>1056 
+trace>13:18:25.475211 node>11 src>10.0.0.1/38041 inst>49268 seq>877 DATA obj>49268 blk>13 seg>47 len>1056 
+trace>13:18:25.483784 node>11 src>10.0.0.1/38041 inst>49268 seq>878 DATA obj>49268 blk>13 seg>48 len>1056 
+trace>13:18:25.492730 node>11 src>10.0.0.1/38041 inst>49268 seq>879 DATA obj>49268 blk>13 seg>49 len>1056 
+trace>13:18:25.501582 node>11 src>10.0.0.1/38041 inst>49268 seq>880 DATA obj>49268 blk>13 seg>50 len>1056 
+trace>13:18:25.510351 node>11 src>10.0.0.1/38041 inst>49268 seq>881 DATA obj>49268 blk>13 seg>51 len>1056 
+trace>13:18:25.519129 node>11 src>10.0.0.1/38041 inst>49268 seq>882 DATA obj>49268 blk>13 seg>52 len>1056 
+trace>13:18:25.527968 node>11 src>10.0.0.1/38041 inst>49268 seq>883 DATA obj>49268 blk>13 seg>53 len>1056 
+trace>13:18:25.536648 node>11 src>10.0.0.1/38041 inst>49268 seq>884 DATA obj>49268 blk>13 seg>54 len>1056 
+trace>13:18:25.545528 node>11 src>10.0.0.1/38041 inst>49268 seq>885 DATA obj>49268 blk>13 seg>55 len>1056 
+trace>13:18:25.554201 node>11 src>10.0.0.1/38041 inst>49268 seq>886 DATA obj>49268 blk>13 seg>56 len>1056 
+trace>13:18:25.564033 node>11 src>10.0.0.1/38041 inst>49268 seq>887 DATA obj>49268 blk>13 seg>57 len>1056 
+trace>13:18:25.572578 node>11 src>10.0.0.1/38041 inst>49268 seq>888 DATA obj>49268 blk>13 seg>58 len>1056 
+trace>13:18:25.581368 node>11 src>10.0.0.1/38041 inst>49268 seq>889 DATA obj>49268 blk>13 seg>59 len>1056 
+trace>13:18:25.590362 node>11 src>10.0.0.1/38041 inst>49268 seq>890 DATA obj>49268 blk>13 seg>60 len>1056 
+trace>13:18:25.598995 node>11 src>10.0.0.1/38041 inst>49268 seq>891 DATA obj>49268 blk>14 seg>0 len>1056 
+trace>13:18:25.607721 node>11 src>10.0.0.1/38041 inst>49268 seq>892 DATA obj>49268 blk>14 seg>1 len>1056 
+trace>13:18:25.616439 node>11 src>10.0.0.1/38041 inst>49268 seq>893 DATA obj>49268 blk>14 seg>2 len>1056 
+trace>13:18:25.625214 node>11 src>10.0.0.1/38041 inst>49268 seq>894 DATA obj>49268 blk>14 seg>3 len>1056 
+trace>13:18:25.633637 node>11 src>10.0.0.1/38041 inst>49268 seq>895 DATA obj>49268 blk>14 seg>4 len>1056 
+trace>13:18:25.642491 node>11 src>10.0.0.1/38041 inst>49268 seq>896 DATA obj>49268 blk>14 seg>5 len>1056 
+trace>13:18:25.651362 node>11 src>10.0.0.1/38041 inst>49268 seq>897 DATA obj>49268 blk>14 seg>6 len>1056 
+trace>13:18:25.660083 node>11 src>10.0.0.1/38041 inst>49268 seq>898 DATA obj>49268 blk>14 seg>7 len>1056 
+trace>13:18:25.668741 node>11 src>10.0.0.1/38041 inst>49268 seq>899 DATA obj>49268 blk>14 seg>8 len>1056 
+trace>13:18:25.677552 node>11 src>10.0.0.1/38041 inst>49268 seq>900 DATA obj>49268 blk>14 seg>9 len>1056 
+trace>13:18:25.686723 node>11 src>10.0.0.1/38041 inst>49268 seq>901 DATA obj>49268 blk>14 seg>10 len>1056 
+trace>13:18:25.695108 node>11 src>10.0.0.1/38041 inst>49268 seq>902 DATA obj>49268 blk>14 seg>11 len>1056 
+trace>13:18:25.703864 node>11 src>10.0.0.1/38041 inst>49268 seq>903 DATA obj>49268 blk>14 seg>12 len>1056 
+trace>13:18:25.712849 node>11 src>10.0.0.1/38041 inst>49268 seq>904 CMD(CC)  seq>35  rate>1921.875000 len>68 
+trace>13:18:25.713790 node>11 src>10.0.0.1/38041 inst>49268 seq>905 DATA obj>49268 blk>14 seg>13 len>1056 
+trace>13:18:25.722977 node>11 src>10.0.0.1/38041 inst>49268 seq>906 DATA obj>49268 blk>14 seg>14 len>1056 
+trace>13:18:25.731895 node>11 src>10.0.0.1/38041 inst>49268 seq>907 DATA obj>49268 blk>14 seg>15 len>1056 
+trace>13:18:25.740614 node>11 src>10.0.0.1/38041 inst>49268 seq>908 DATA obj>49268 blk>14 seg>16 len>1056 
+trace>13:18:25.748831 node>11 src>10.0.0.1/38041 inst>49268 seq>909 DATA obj>49268 blk>14 seg>17 len>1056 
+trace>13:18:25.757511 node>11 src>10.0.0.1/38041 inst>49268 seq>910 DATA obj>49268 blk>14 seg>18 len>1056 
+trace>13:18:25.766378 node>11 src>10.0.0.1/38041 inst>49268 seq>911 DATA obj>49268 blk>14 seg>19 len>1056 
+trace>13:18:25.775074 node>11 src>10.0.0.1/38041 inst>49268 seq>912 DATA obj>49268 blk>14 seg>20 len>1056 
+trace>13:18:25.783806 node>11 src>10.0.0.1/38041 inst>49268 seq>913 DATA obj>49268 blk>14 seg>21 len>1056 
+trace>13:18:25.792645 node>11 src>10.0.0.1/38041 inst>49268 seq>914 DATA obj>49268 blk>14 seg>22 len>1056 
+trace>13:18:25.801517 node>11 src>10.0.0.1/38041 inst>49268 seq>915 DATA obj>49268 blk>14 seg>23 len>1056 
+trace>13:18:25.810224 node>11 src>10.0.0.1/38041 inst>49268 seq>916 DATA obj>49268 blk>14 seg>24 len>1056 
+trace>13:18:25.818954 node>11 src>10.0.0.1/38041 inst>49268 seq>917 DATA obj>49268 blk>14 seg>25 len>1056 
+trace>13:18:25.828020 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.724000 ccLoss:0.000000 ccRate:1921.875000 kbps rtt:3.664539 len>36 (CLR)
+trace>13:18:25.828483 node>11 src>10.0.0.1/38041 inst>49268 seq>918 DATA obj>49268 blk>14 seg>26 len>1056 
+trace>13:18:25.837532 node>11 src>10.0.0.1/38041 inst>49268 seq>919 DATA obj>49268 blk>14 seg>27 len>1056 
+trace>13:18:25.846316 node>11 src>10.0.0.1/38041 inst>49268 seq>920 DATA obj>49268 blk>14 seg>28 len>1056 
+trace>13:18:25.854765 node>11 src>10.0.0.1/38041 inst>49268 seq>921 DATA obj>49268 blk>14 seg>29 len>1056 
+trace>13:18:25.863474 node>11 src>10.0.0.1/38041 inst>49268 seq>922 DATA obj>49268 blk>14 seg>30 len>1056 
+trace>13:18:25.872684 node>11 src>10.0.0.1/38041 inst>49268 seq>923 DATA obj>49268 blk>14 seg>31 len>1056 
+trace>13:18:25.881743 node>11 src>10.0.0.1/38041 inst>49268 seq>924 DATA obj>49268 blk>14 seg>32 len>1056 
+trace>13:18:25.890269 node>11 src>10.0.0.1/38041 inst>49268 seq>925 DATA obj>49268 blk>14 seg>33 len>1056 
+trace>13:18:25.898956 node>11 src>10.0.0.1/38041 inst>49268 seq>926 DATA obj>49268 blk>14 seg>34 len>1056 
+trace>13:18:25.907789 node>11 src>10.0.0.1/38041 inst>49268 seq>927 DATA obj>49268 blk>14 seg>35 len>1056 
+trace>13:18:25.916589 node>11 src>10.0.0.1/38041 inst>49268 seq>928 DATA obj>49268 blk>14 seg>36 len>1056 
+trace>13:18:25.925409 node>11 src>10.0.0.1/38041 inst>49268 seq>929 DATA obj>49268 blk>14 seg>37 len>1056 
+trace>13:18:25.934130 node>11 src>10.0.0.1/38041 inst>49268 seq>930 DATA obj>49268 blk>14 seg>38 len>1056 
+trace>13:18:25.942974 node>11 src>10.0.0.1/38041 inst>49268 seq>931 DATA obj>49268 blk>14 seg>39 len>1056 
+trace>13:18:25.951710 node>11 src>10.0.0.1/38041 inst>49268 seq>932 DATA obj>49268 blk>14 seg>40 len>1056 
+trace>13:18:25.960494 node>11 src>10.0.0.1/38041 inst>49268 seq>933 DATA obj>49268 blk>14 seg>41 len>1056 
+trace>13:18:25.969309 node>11 src>10.0.0.1/38041 inst>49268 seq>934 DATA obj>49268 blk>14 seg>42 len>1056 
+trace>13:18:25.978027 node>11 src>10.0.0.1/38041 inst>49268 seq>935 DATA obj>49268 blk>14 seg>43 len>1056 
+trace>13:18:25.986835 node>11 src>10.0.0.1/38041 inst>49268 seq>936 DATA obj>49268 blk>14 seg>44 len>1056 
+trace>13:18:25.995961 node>11 src>10.0.0.1/38041 inst>49268 seq>937 DATA obj>49268 blk>14 seg>45 len>1056 
+trace>13:18:26.004585 node>11 src>10.0.0.1/38041 inst>49268 seq>938 DATA obj>49268 blk>14 seg>46 len>1056 
+trace>13:18:26.013196 node>11 src>10.0.0.1/38041 inst>49268 seq>939 DATA obj>49268 blk>14 seg>47 len>1056 
+trace>13:18:26.021968 node>11 src>10.0.0.1/38041 inst>49268 seq>940 DATA obj>49268 blk>14 seg>48 len>1056 
+trace>13:18:26.030490 node>11 src>10.0.0.1/38041 inst>49268 seq>941 DATA obj>49268 blk>14 seg>49 len>1056 
+trace>13:18:26.039567 node>11 src>10.0.0.1/38041 inst>49268 seq>942 DATA obj>49268 blk>14 seg>50 len>1056 
+trace>13:18:26.048108 node>11 src>10.0.0.1/38041 inst>49268 seq>943 DATA obj>49268 blk>14 seg>51 len>1056 
+trace>13:18:26.057126 node>11 src>10.0.0.1/38041 inst>49268 seq>944 DATA obj>49268 blk>14 seg>52 len>1056 
+trace>13:18:26.065883 node>11 src>10.0.0.1/38041 inst>49268 seq>945 DATA obj>49268 blk>14 seg>53 len>1056 
+trace>13:18:26.076480 node>11 src>10.0.0.1/38041 inst>49268 seq>946 DATA obj>49268 blk>14 seg>54 len>1056 
+trace>13:18:26.084376 node>11 src>10.0.0.1/38041 inst>49268 seq>947 DATA obj>49268 blk>14 seg>55 len>1056 
+trace>13:18:26.093145 node>11 src>10.0.0.1/38041 inst>49268 seq>948 DATA obj>49268 blk>14 seg>56 len>1056 
+trace>13:18:26.101987 node>11 src>10.0.0.1/38041 inst>49268 seq>949 DATA obj>49268 blk>14 seg>57 len>1056 
+trace>13:18:26.110753 node>11 src>10.0.0.1/38041 inst>49268 seq>950 DATA obj>49268 blk>14 seg>58 len>1056 
+trace>13:18:26.119506 node>11 src>10.0.0.1/38041 inst>49268 seq>951 DATA obj>49268 blk>14 seg>59 len>1056 
+trace>13:18:26.128284 node>11 src>10.0.0.1/38041 inst>49268 seq>952 DATA obj>49268 blk>14 seg>60 len>1056 
+trace>13:18:26.137053 node>11 src>10.0.0.1/38041 inst>49268 seq>953 DATA obj>49268 blk>15 seg>0 len>1056 
+trace>13:18:26.145802 node>11 src>10.0.0.1/38041 inst>49268 seq>954 DATA obj>49268 blk>15 seg>1 len>1056 
+trace>13:18:26.155430 node>11 src>10.0.0.1/38041 inst>49268 seq>955 DATA obj>49268 blk>15 seg>2 len>1056 
+trace>13:18:26.164066 node>11 src>10.0.0.1/38041 inst>49268 seq>956 DATA obj>49268 blk>15 seg>3 len>1056 
+trace>13:18:26.172788 node>11 src>10.0.0.1/38041 inst>49268 seq>957 DATA obj>49268 blk>15 seg>4 len>1056 
+trace>13:18:26.181640 node>11 src>10.0.0.1/38041 inst>49268 seq>958 DATA obj>49268 blk>15 seg>5 len>1056 
+trace>13:18:26.190511 node>11 src>10.0.0.1/38041 inst>49268 seq>959 DATA obj>49268 blk>15 seg>6 len>1056 
+trace>13:18:26.199220 node>11 src>10.0.0.1/38041 inst>49268 seq>960 DATA obj>49268 blk>15 seg>7 len>1056 
+trace>13:18:26.207999 node>11 src>10.0.0.1/38041 inst>49268 seq>961 DATA obj>49268 blk>15 seg>8 len>1056 
+trace>13:18:26.216802 node>11 src>10.0.0.1/38041 inst>49268 seq>962 DATA obj>49268 blk>15 seg>9 len>1056 
+trace>13:18:26.225588 node>11 src>10.0.0.1/38041 inst>49268 seq>963 DATA obj>49268 blk>15 seg>10 len>1056 
+trace>13:18:26.234473 node>11 src>10.0.0.1/38041 inst>49268 seq>964 DATA obj>49268 blk>15 seg>11 len>1056 
+trace>13:18:26.242593 node>11 src>10.0.0.1/38041 inst>49268 seq>965 DATA obj>49268 blk>15 seg>12 len>1056 
+trace>13:18:26.251930 node>11 src>10.0.0.1/38041 inst>49268 seq>966 DATA obj>49268 blk>15 seg>13 len>1056 
+trace>13:18:26.260733 node>11 src>10.0.0.1/38041 inst>49268 seq>967 DATA obj>49268 blk>15 seg>14 len>1056 
+trace>13:18:26.269467 node>11 src>10.0.0.1/38041 inst>49268 seq>968 DATA obj>49268 blk>15 seg>15 len>1056 
+trace>13:18:26.277683 node>11 src>10.0.0.1/38041 inst>49268 seq>969 DATA obj>49268 blk>15 seg>16 len>1056 
+trace>13:18:26.286444 node>11 src>10.0.0.1/38041 inst>49268 seq>970 DATA obj>49268 blk>15 seg>17 len>1056 
+trace>13:18:26.295387 node>11 src>10.0.0.1/38041 inst>49268 seq>971 DATA obj>49268 blk>15 seg>18 len>1056 
+trace>13:18:26.304517 node>11 src>10.0.0.1/38041 inst>49268 seq>972 DATA obj>49268 blk>15 seg>19 len>1056 
+trace>13:18:26.313386 node>11 src>10.0.0.1/38041 inst>49268 seq>973 DATA obj>49268 blk>15 seg>20 len>1056 
+trace>13:18:26.322164 node>11 src>10.0.0.1/38041 inst>49268 seq>974 DATA obj>49268 blk>15 seg>21 len>1056 
+trace>13:18:26.330961 node>11 src>10.0.0.1/38041 inst>49268 seq>975 DATA obj>49268 blk>15 seg>22 len>1056 
+trace>13:18:26.339614 node>11 src>10.0.0.1/38041 inst>49268 seq>976 DATA obj>49268 blk>15 seg>23 len>1056 
+trace>13:18:26.348373 node>11 src>10.0.0.1/38041 inst>49268 seq>977 DATA obj>49268 blk>15 seg>24 len>1056 
+trace>13:18:26.357354 node>11 src>10.0.0.1/38041 inst>49268 seq>978 DATA obj>49268 blk>15 seg>25 len>1056 
+trace>13:18:26.366089 node>11 src>10.0.0.1/38041 inst>49268 seq>979 DATA obj>49268 blk>15 seg>26 len>1056 
+trace>13:18:26.374910 node>11 src>10.0.0.1/38041 inst>49268 seq>980 DATA obj>49268 blk>15 seg>27 len>1056 
+trace>13:18:26.383564 node>11 src>10.0.0.1/38041 inst>49268 seq>981 DATA obj>49268 blk>15 seg>28 len>1056 
+trace>13:18:26.392507 node>11 src>10.0.0.1/38041 inst>49268 seq>982 DATA obj>49268 blk>15 seg>29 len>1056 
+trace>13:18:26.401234 node>11 src>10.0.0.1/38041 inst>49268 seq>983 DATA obj>49268 blk>15 seg>30 len>1056 
+trace>13:18:26.410007 node>11 src>10.0.0.1/38041 inst>49268 seq>984 DATA obj>49268 blk>15 seg>31 len>1056 
+trace>13:18:26.418753 node>11 src>10.0.0.1/38041 inst>49268 seq>985 DATA obj>49268 blk>15 seg>32 len>1056 
+trace>13:18:26.427616 node>11 src>10.0.0.1/38041 inst>49268 seq>986 DATA obj>49268 blk>15 seg>33 len>1056 
+trace>13:18:26.436395 node>11 src>10.0.0.1/38041 inst>49268 seq>987 DATA obj>49268 blk>15 seg>34 len>1056 
+trace>13:18:26.445131 node>11 src>10.0.0.1/38041 inst>49268 seq>988 DATA obj>49268 blk>15 seg>35 len>1056 
+trace>13:18:26.453917 node>11 src>10.0.0.1/38041 inst>49268 seq>989 DATA obj>49268 blk>15 seg>36 len>1056 
+trace>13:18:26.462708 node>11 src>10.0.0.1/38041 inst>49268 seq>990 DATA obj>49268 blk>15 seg>37 len>1056 
+trace>13:18:26.471506 node>11 src>10.0.0.1/38041 inst>49268 seq>991 DATA obj>49268 blk>15 seg>38 len>1056 
+trace>13:18:26.480270 node>11 src>10.0.0.1/38041 inst>49268 seq>992 DATA obj>49268 blk>15 seg>39 len>1056 
+trace>13:18:26.489074 node>11 src>10.0.0.1/38041 inst>49268 seq>993 DATA obj>49268 blk>15 seg>40 len>1056 
+trace>13:18:26.497825 node>11 src>10.0.0.1/38041 inst>49268 seq>994 DATA obj>49268 blk>15 seg>41 len>1056 
+trace>13:18:26.506647 node>11 src>10.0.0.1/38041 inst>49268 seq>995 DATA obj>49268 blk>15 seg>42 len>1056 
+trace>13:18:26.515418 node>11 src>10.0.0.1/38041 inst>49268 seq>996 DATA obj>49268 blk>15 seg>43 len>1056 
+trace>13:18:26.524209 node>11 src>10.0.0.1/38041 inst>49268 seq>997 DATA obj>49268 blk>15 seg>44 len>1056 
+trace>13:18:26.533008 node>11 src>10.0.0.1/38041 inst>49268 seq>998 DATA obj>49268 blk>15 seg>45 len>1056 
+trace>13:18:26.541776 node>11 src>10.0.0.1/38041 inst>49268 seq>999 DATA obj>49268 blk>15 seg>46 len>1056 
+trace>13:18:26.550581 node>11 src>10.0.0.1/38041 inst>49268 seq>1000 DATA obj>49268 blk>15 seg>47 len>1056 
+trace>13:18:26.559375 node>11 src>10.0.0.1/38041 inst>49268 seq>1001 DATA obj>49268 blk>15 seg>48 len>1056 
+trace>13:18:26.568108 node>11 src>10.0.0.1/38041 inst>49268 seq>1002 DATA obj>49268 blk>15 seg>49 len>1056 
+trace>13:18:26.576886 node>11 src>10.0.0.1/38041 inst>49268 seq>1003 DATA obj>49268 blk>15 seg>50 len>1056 
+trace>13:18:26.585108 node>11 src>10.0.0.1/38041 inst>49268 seq>1004 DATA obj>49268 blk>15 seg>51 len>1056 
+trace>13:18:26.593751 node>11 src>10.0.0.1/38041 inst>49268 seq>1005 DATA obj>49268 blk>15 seg>52 len>1056 
+trace>13:18:26.603237 node>11 src>10.0.0.1/38041 inst>49268 seq>1006 DATA obj>49268 blk>15 seg>53 len>1056 
+trace>13:18:26.612016 node>11 src>10.0.0.1/38041 inst>49268 seq>1007 DATA obj>49268 blk>15 seg>54 len>1056 
+trace>13:18:26.620825 node>11 src>10.0.0.1/38041 inst>49268 seq>1008 DATA obj>49268 blk>15 seg>55 len>1056 
+trace>13:18:26.629582 node>11 src>10.0.0.1/38041 inst>49268 seq>1009 DATA obj>49268 blk>15 seg>56 len>1056 
+trace>13:18:26.638290 node>11 src>10.0.0.1/38041 inst>49268 seq>1010 DATA obj>49268 blk>15 seg>57 len>1056 
+trace>13:18:26.646958 node>11 src>10.0.0.1/38041 inst>49268 seq>1011 DATA obj>49268 blk>15 seg>58 len>1056 
+trace>13:18:26.656078 node>11 src>10.0.0.1/38041 inst>49268 seq>1012 DATA obj>49268 blk>15 seg>59 len>1056 
+trace>13:18:26.664955 node>11 src>10.0.0.1/38041 inst>49268 seq>1013 DATA obj>49268 blk>15 seg>60 len>608 
+Proto Info: 13:18:26.665084 completed rx object>49268 trace>13:18:26.669636 node>11 src>10.0.0.1/38041 inst>49268 seq>1014 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:18:26.669664 node>11 src>10.0.0.1/38041 inst>49268 seq>1015 CMD(CC)  seq>36  rate>1923.828125 len>68 
+trace>13:18:26.669750 node>11 dst>224.1.2.3/6003 inst>49268 ACK(CC) ccRtt:0.911900 ccLoss:0.000000 ccRate:1919.921875 kbps rtt:3.814363 len>36 (CLR)
+trace>13:18:26.671134 node>11 src>10.0.0.1/38041 inst>49268 seq>1016 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:18:26.671738 node>11 src>10.0.0.1/38041 inst>49268 seq>1017 CMD(CC)  seq>37  rate>1921.875000 len>68 
+trace>13:18:26.675376 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:2.677000 ccLoss:0.000000 ccRate:1919.921875 kbps rtt:0.391234 len>36 (CLR)
+Proto Info: REPORT time>13:18:31.278136 node>11 ***************************************
+Proto Info: Remote sender>1 grtt>3.641000 sec loss>0.000000
+Proto Info:    rxRate>  517.846 kbps rx_goodput>  501.811 kbps
+Proto Info:    rxObjects> completed>1 pending>0 failed>0
+Proto Info:    fecBufferUsage> current>0 peak>63488 overuns>0
+Proto Info:    strBufferUsage> current>0 peak>0 overuns>0
+Proto Info:    resyncs>0 nacks>0 suppressed>0
+Proto Info: ***************************************************************************
+trace>13:18:31.395375 node>11 src>10.0.0.4/36535 inst>49268 ACK(CC) ccRtt:1.149000 ccLoss:0.000000 ccRate:1921.875000 kbps rtt:0.497476 len>36 
+trace>13:18:33.585017 node>11 src>10.0.0.1/38041 inst>49268 seq>1018 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:18:33.585061 node>11 src>10.0.0.1/38041 inst>49268 seq>1019 CMD(CC)  seq>38  rate>1919.921875 len>68 
+trace>13:18:33.587987 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:2.479000 ccLoss:0.000000 ccRate:33.417969 kbps rtt:0.011633 len>36 (CLR)
+Proto Info: REPORT time>13:18:41.286597 node>11 ***************************************
+Proto Info: Remote sender>1 grtt>3.933000 sec loss>0.000000
+Proto Info:    rxRate>    0.070 kbps rx_goodput>    0.000 kbps
+Proto Info:    rxObjects> completed>1 pending>0 failed>0
+Proto Info:    fecBufferUsage> current>0 peak>63488 overuns>0
+Proto Info:    strBufferUsage> current>0 peak>0 overuns>0
+Proto Info:    resyncs>0 nacks>0 suppressed>0
+Proto Info: ***************************************************************************
+trace>13:18:41.449548 node>11 src>10.0.0.1/38041 inst>49268 seq>1020 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:18:41.456700 node>11 src>10.0.0.1/38041 inst>49268 seq>1021 CMD(CC)  seq>39  rate>33.417969 len>68 
+trace>13:18:41.459767 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:2.295000 ccLoss:0.000000 ccRate:0.617383 kbps rtt:0.011544 len>36 (CLR)
+trace>13:18:49.317395 node>11 src>10.0.0.1/38041 inst>49268 seq>1022 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:18:49.378473 node>11 src>10.0.0.1/38041 inst>49268 seq>1023 CMD(CC)  seq>40  rate>2.722656 len>68 
+trace>13:18:49.381500 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:2.125000 ccLoss:0.000000 ccRate:0.617383 kbps rtt:0.011792 len>36 (CLR)
+Proto Info: REPORT time>13:18:51.288828 node>11 ***************************************
+Proto Info: Remote sender>1 grtt>3.641000 sec loss>0.000000
+Proto Info:    rxRate>    0.141 kbps rx_goodput>    0.000 kbps
+Proto Info:    rxObjects> completed>1 pending>0 failed>0
+Proto Info:    fecBufferUsage> current>0 peak>63488 overuns>0
+Proto Info:    strBufferUsage> current>0 peak>0 overuns>0
+Proto Info:    resyncs>0 nacks>0 suppressed>0
+Proto Info: ***************************************************************************
+trace>13:18:52.772600 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:1.064000 ccLoss:0.000000 ccRate:1.201172 kbps rtt:0.129387 len>36 
+trace>13:18:56.215976 node>11 dst>224.1.2.3/6003 inst>49268 ACK(CC) ccRtt:1.447000 ccLoss:0.000000 ccRate:0.929688 kbps rtt:0.008901 len>36 
+trace>13:18:56.603975 node>11 src>10.0.0.1/38041 inst>49268 seq>1024 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:18:56.660567 node>11 src>10.0.0.1/38041 inst>49268 seq>1025 CMD(CC)  seq>41  rate>3.025391 len>68 
+trace>13:18:56.663674 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:1.822000 ccLoss:0.000000 ccRate:0.617383 kbps rtt:0.011502 len>36 (CLR)
+Proto Info: REPORT time>13:19:01.293519 node>11 ***************************************
+Proto Info: Remote sender>1 grtt>3.372000 sec loss>0.000000
+Proto Info:    rxRate>    0.070 kbps rx_goodput>    0.000 kbps
+Proto Info:    rxObjects> completed>1 pending>0 failed>0
+Proto Info:    fecBufferUsage> current>0 peak>63488 overuns>0
+Proto Info:    strBufferUsage> current>0 peak>0 overuns>0
+Proto Info:    resyncs>0 nacks>0 suppressed>0
+Proto Info: ***************************************************************************
+trace>13:19:03.355130 node>11 src>10.0.0.1/38041 inst>49268 seq>1026 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:19:03.404520 node>11 src>10.0.0.1/38041 inst>49268 seq>1027 CMD(CC)  seq>42  rate>3.361328 len>68 
+trace>13:19:03.407542 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:1.687000 ccLoss:0.000000 ccRate:0.617383 kbps rtt:0.012175 len>36 (CLR)
+trace>13:19:09.146903 node>11 src>10.0.0.1/38041 inst>49268 seq>1028 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:19:09.199888 node>11 src>10.0.0.1/38041 inst>49268 seq>1029 CMD(CC)  seq>43  rate>3.734375 len>68 
+trace>13:19:09.202831 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:1.562000 ccLoss:0.000000 ccRate:0.617383 kbps rtt:0.011785 len>36 (CLR)
+Proto Info: REPORT time>13:19:11.298942 node>11 ***************************************
+Proto Info: Remote sender>1 grtt>2.677000 sec loss>0.000000
+Proto Info:    rxRate>    0.141 kbps rx_goodput>    0.000 kbps
+Proto Info:    rxObjects> completed>1 pending>0 failed>0
+Proto Info:    fecBufferUsage> current>0 peak>63488 overuns>0
+Proto Info:    strBufferUsage> current>0 peak>0 overuns>0
+Proto Info:    resyncs>0 nacks>0 suppressed>0
+Proto Info: ***************************************************************************
+trace>13:19:14.319386 node>11 src>10.0.0.5/51542 inst>49268 ACK(CC) ccRtt:0.911900 ccLoss:0.000000 ccRate:1.201172 kbps rtt:0.122733 len>36 
+trace>13:19:14.510408 node>11 src>10.0.0.1/38041 inst>49268 seq>1030 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:19:14.551430 node>11 src>10.0.0.1/38041 inst>49268 seq>1031 CMD(CC)  seq>44  rate>4.148438 len>68 
+trace>13:19:14.554090 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:1.340000 ccLoss:0.000000 ccRate:0.617383 kbps rtt:0.011210 len>36 (CLR)
+trace>13:19:19.110306 node>11 src>10.0.0.1/38041 inst>49268 seq>1032 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:19:19.155291 node>11 src>10.0.0.1/38041 inst>49268 seq>1033 CMD(CC)  seq>45  rate>4.609375 len>68 
+trace>13:19:19.158202 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:1.240000 ccLoss:0.000000 ccRate:0.617383 kbps rtt:0.010923 len>36 (CLR)
+trace>13:19:20.907350 node>11 dst>224.1.2.3/6003 inst>49268 ACK(CC) ccRtt:1.240000 ccLoss:0.000000 ccRate:0.929688 kbps rtt:0.008140 len>36 
+Proto Info: REPORT time>13:19:21.317473 node>11 ***************************************
+Proto Info: Remote sender>1 grtt>2.125000 sec loss>0.000000
+Proto Info:    rxRate>    0.141 kbps rx_goodput>    0.000 kbps
+Proto Info:    rxObjects> completed>1 pending>0 failed>0
+Proto Info:    fecBufferUsage> current>0 peak>63488 overuns>0
+Proto Info:    strBufferUsage> current>0 peak>0 overuns>0
+Proto Info:    resyncs>0 nacks>0 suppressed>0
+Proto Info: ***************************************************************************
+trace>13:19:23.360712 node>11 src>10.0.0.1/38041 inst>49268 seq>1034 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:19:23.401143 node>11 src>10.0.0.1/38041 inst>49268 seq>1035 CMD(CC)  seq>46  rate>5.123047 len>68 
+trace>13:19:23.404306 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:1.064000 ccLoss:0.000000 ccRate:0.617383 kbps rtt:0.010987 len>36 (CLR)
+trace>13:19:27.306755 node>11 src>10.0.0.1/38041 inst>49268 seq>1036 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:19:27.338264 node>11 src>10.0.0.1/38041 inst>49268 seq>1037 CMD(CC)  seq>47  rate>5.691406 len>68 
+trace>13:19:27.341204 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:0.984800 ccLoss:0.000000 ccRate:0.617383 kbps rtt:0.010701 len>36 (CLR)
+trace>13:19:30.689602 node>11 src>10.0.0.1/38041 inst>49268 seq>1038 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:19:30.720625 node>11 src>10.0.0.1/38041 inst>49268 seq>1039 CMD(CC)  seq>48  rate>6.324219 len>68 
+trace>13:19:30.723567 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:0.911900 ccLoss:0.000000 ccRate:0.617383 kbps rtt:0.013540 len>36 (CLR)
+Proto Info: REPORT time>13:19:31.326922 node>11 ***************************************
+Proto Info: Remote sender>1 grtt>1.562000 sec loss>0.000000
+Proto Info:    rxRate>    0.211 kbps rx_goodput>    0.000 kbps
+Proto Info:    rxObjects> completed>1 pending>0 failed>0
+Proto Info:    fecBufferUsage> current>0 peak>63488 overuns>0
+Proto Info:    strBufferUsage> current>0 peak>0 overuns>0
+Proto Info:    resyncs>0 nacks>0 suppressed>0
+Proto Info: ***************************************************************************
+trace>13:19:31.394290 node>11 src>10.0.0.4/36535 inst>49268 ACK(CC) ccRtt:1.064000 ccLoss:0.000000 ccRate:1.201172 kbps rtt:0.127725 len>36 
+trace>13:19:33.821433 node>11 src>10.0.0.1/38041 inst>49268 seq>1040 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:19:33.850266 node>11 src>10.0.0.1/38041 inst>49268 seq>1041 CMD(CC)  seq>49  rate>7.027344 len>68 
+trace>13:19:33.853220 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:0.781900 ccLoss:0.000000 ccRate:0.617383 kbps rtt:0.011704 len>36 (CLR)
+trace>13:19:34.918266 node>11 dst>224.1.2.3/6003 inst>49268 ACK(CC) ccRtt:1.149000 ccLoss:0.000000 ccRate:0.929688 kbps rtt:0.008843 len>36 
+trace>13:19:36.716939 node>11 src>10.0.0.1/38041 inst>49268 seq>1042 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:19:36.739471 node>11 src>10.0.0.1/38041 inst>49268 seq>1043 CMD(CC)  seq>50  rate>7.806641 len>68 
+trace>13:19:36.742199 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:0.724000 ccLoss:0.000000 ccRate:0.617383 kbps rtt:0.012149 len>36 (CLR)
+trace>13:19:39.200079 node>11 src>10.0.0.1/38041 inst>49268 seq>1044 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:19:39.223119 node>11 src>10.0.0.1/38041 inst>49268 seq>1045 CMD(CC)  seq>51  rate>8.183594 len>68 
+trace>13:19:39.225991 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:0.670400 ccLoss:0.000000 ccRate:0.617383 kbps rtt:0.011021 len>36 (CLR)
+Proto Info: REPORT time>13:19:41.337609 node>11 ***************************************
+Proto Info: Remote sender>1 grtt>1.149000 sec loss>0.000000
+Proto Info:    rxRate>    0.211 kbps rx_goodput>    0.000 kbps
+Proto Info:    rxObjects> completed>1 pending>0 failed>0
+Proto Info:    fecBufferUsage> current>0 peak>63488 overuns>0
+Proto Info:    strBufferUsage> current>0 peak>0 overuns>0
+Proto Info:    resyncs>0 nacks>0 suppressed>0
+Proto Info: ***************************************************************************
+trace>13:19:41.506501 node>11 src>10.0.0.1/38041 inst>49268 seq>1046 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:19:41.527454 node>11 src>10.0.0.1/38041 inst>49268 seq>1047 CMD(CC)  seq>52  rate>8.183594 len>68 
+trace>13:19:41.530127 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:0.574800 ccLoss:0.000000 ccRate:0.617383 kbps rtt:0.010358 len>36 (CLR)
+trace>13:19:42.767562 node>11 src>10.0.0.4/36535 inst>49268 ACK(CC) ccRtt:0.984800 ccLoss:0.000000 ccRate:1.376953 kbps rtt:0.129032 len>36 
+trace>13:19:43.634489 node>11 src>10.0.0.1/38041 inst>49268 seq>1048 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:19:43.654547 node>11 src>10.0.0.1/38041 inst>49268 seq>1049 CMD(CC)  seq>53  rate>8.183594 len>68 
+trace>13:19:43.657398 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:0.532200 ccLoss:0.000000 ccRate:0.617383 kbps rtt:0.010592 len>36 (CLR)
+trace>13:19:44.192954 node>11 dst>224.1.2.3/6003 inst>49268 ACK(CC) ccRtt:1.064000 ccLoss:0.000000 ccRate:0.929688 kbps rtt:0.007840 len>36 
+trace>13:19:45.763860 node>11 src>10.0.0.1/38041 inst>49268 seq>1050 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:19:45.784550 node>11 src>10.0.0.1/38041 inst>49268 seq>1051 CMD(CC)  seq>54  rate>8.183594 len>68 
+trace>13:19:45.787177 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:0.492800 ccLoss:0.000000 ccRate:0.617383 kbps rtt:0.010946 len>36 (CLR)
+trace>13:19:47.895864 node>11 src>10.0.0.1/38041 inst>49268 seq>1052 CMD(FLUSH)  obj>49268 blk>15 seg>60 len>20 
+trace>13:19:47.917496 node>11 src>10.0.0.1/38041 inst>49268 seq>1053 CMD(CC)  seq>55  rate>8.183594 len>60 
+trace>13:19:47.920314 node>11 src>10.0.0.3/44519 inst>49268 ACK(CC) ccRtt:0.422500 ccLoss:0.000000 ccRate:0.617383 kbps rtt:0.010699 len>36 (CLR)
+trace>13:19:49.976501 node>11 src>10.0.0.4/36535 inst>49268 ACK(CC) ccRtt:0.911900 ccLoss:0.000000 ccRate:1.376953 kbps rtt:0.122184 len>36 

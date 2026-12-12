@@ -32,7 +32,8 @@ Todas as mensagens vão em UDP para o grupo `224.1.2.3:6003`, incluindo as dos r
    sai aos 2,36 s: o emissor espera cerca de (K + 1) · GRTT para juntar os pedidos de todos os
    receptores numa só resposta.
 4. **Reparar é enviar paridade.** Os 210 `DATA` de reparação têm a *Repair Flag* activa e símbolos
-   com índice ≥ 63, ou seja, paridade. Nenhum segmento original foi reenviado.
+   com índice ≥ 63, ou seja, paridade. Nesta transferência não foi reenviado nenhum original: o NORM só o faz quando a
+   paridade do bloco não chega (RFC 5740, §5.4.2).
 5. **O FLUSH detecta perdas na cauda.** Depois do último `DATA`, o emissor repete `CMD(FLUSH)` a
    cada 2 · GRTT (≈ 0,34 s). Dois NACK (aos 10,5 e 12,3 s) só existem porque o FLUSH revelou ao
    receptor que lhe faltava o fim do último bloco.

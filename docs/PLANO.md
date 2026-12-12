@@ -40,7 +40,7 @@ métricas e a análise. Cada experiência responde a uma pergunta sobre um mecan
 | E1 | Fiabilidade por NACK | O ficheiro chega íntegro com perdas? Quanto custa em tempo e pacotes? | `campanha.sh mn-perdas` (e `perdas`) | feito com 5 repetições no Mininet e 3 no cenário A |
 | E2 | FEC (Reed-Solomon) | Enviar paridade à partida (`--auto`) reduz NACK e tempo? A que custo? | `campanha.sh mn-fec` | feito com 5 repetições |
 | E3 | Supressão de NACK | Os NACK crescem com o n.º de receptores? Efeito do `--backoff`? | `campanha.sh mn-supressao` e `mn-backoff` | feito com 5 repetições |
-| E4 | Controlo de congestionamento | A taxa adapta-se a um gargalo? | `campanha.sh mn-cc` | por correr no Mininet; *flush* lento por explicar |
+| E4 | Controlo de congestionamento | A taxa adapta-se a um gargalo? | `campanha.sh mn-cc`, `mn-cc-fila` | feito com 5 repetições (fila longa) e 3 (fila curta); *flush* lento explicado |
 | E5 | Mensagens | Identificar no Wireshark INFO, DATA, CMD(CC), CMD(FLUSH), NACK, ACK | `figura_mensagens.py` sobre um `cap.pcap` | feito |
 | E6 | Receptores heterogéneos | Um ramo mau atrasa os receptores do ramo bom? Quem envia os NACK? | `campanha.sh mn-perdas` e `mn-atraso` | feito com 5 repetições |
 
