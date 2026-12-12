@@ -47,7 +47,7 @@ e cada experiência estuda um:
 Porque é que isto é tão bom em multicast? Imagina que o rx3 perdeu o segmento 5 e o rx4 perdeu o 17.
 Sem FEC, o emissor tinha de reenviar o 5 **e** o 17. Com FEC, envia **1 segmento de paridade** e serve
 aos dois — cada um usa-o para tapar o seu buraco. É por isso que nas nossas medições
-**`data_retransmitidos` é sempre 0**: o NORM nunca reenvia originais, repara sempre com paridade nova.
+**`data_retransmitidos` é sempre 0**: nestas experiências a paridade de cada bloco (32) chegou sempre; o NORM só reenvia originais quando a esgota (RFC 5740, §5.4.2).
 
 Há duas formas de usar a paridade:
 
