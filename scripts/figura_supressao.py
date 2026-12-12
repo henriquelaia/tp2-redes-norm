@@ -33,8 +33,8 @@ def k_de(d):
 
 
 com, sem, saida = sys.argv[1:4]
-COR, COR2, TINTA, GRELHA = "#2a6fb0", "#d9730d", "#222222", "#dddddd"
-fig, eixos = plt.subplots(1, 2, figsize=(12, 3.8), dpi=200, sharey=True)
+COR, COR2, TINTA, GRELHA, CINZA = "#2a6fb0", "#d9730d", "#222222", "#dddddd", "#888888"
+fig, eixos = plt.subplots(1, 2, figsize=(12, 4.1), dpi=200, sharey=True, sharex=True)
 for ax, d, cor in ((eixos[0], com, COR), (eixos[1], sem, COR2)):
     k, par = k_de(d)
     ns = nacks(d)
@@ -42,16 +42,34 @@ for ax, d, cor in ((eixos[0], com, COR), (eixos[1], sem, COR2)):
     ax.scatter([t for t, _ in ns], [rx for _, rx in ns], s=22, color=cor, zorder=3)
     titulo = (f"k = {k:g}: {len(ns)} NACK" + (" — um por ciclo, os outros suprimidos" if k > 0
               else " — todos os receptores pedem ao mesmo tempo"))
-    ax.set_title(titulo, fontsize=10, loc="left", color=TINTA)
+    titulo = ("Com supressão (k = 4)" if k > 0 else "Sem supressão (k = 0)")
+    ax.set_title(titulo, fontsize=11, loc="left", color=TINTA, fontweight="bold")
+    # número grande no canto: é a mensagem principal do painel
+    ax.text(1.0, 1.02, f"{len(ns)} NACK", transform=ax.transAxes, ha="right", va="bottom",
+            fontsize=20, fontweight="bold", color=cor,
+            bbox=dict(facecolor="white", edgecolor="none", pad=2))
+    if k > 0:
+        t0, r0 = ns[0]
+        ax.annotate("1 NACK por ciclo, de um receptor de cada vez;\nos outros 7 ouviram-no e calaram-se", (t0, r0), xytext=(t0 + 0.6, max(maus) + 0.9),
+                    fontsize=8.5, color=TINTA, arrowprops=dict(arrowstyle="->", color=CINZA, lw=0.8))
+    else:
+        t0 = ns[0][0]
+        ax.add_patch(plt.Rectangle((t0 - 0.12, min(maus) - 0.4), 0.24, max(maus) - min(maus) + 0.8,
+                                   fill=False, edgecolor=TINTA, linewidth=1.2, zorder=4))
+        ax.annotate("cada coluna = os 8 receptores a pedir no mesmo instante", (t0 + 0.05, max(maus) + 0.4),
+                    xytext=(t0 + 0.5, max(maus) + 1.1), fontsize=8.5, color=TINTA,
+                    bbox=dict(facecolor="white", edgecolor="none", pad=1),
+                    arrowprops=dict(arrowstyle="->", color=TINTA, lw=0.8), zorder=5)
     ax.set_xlabel("Tempo desde o início da captura (s)", fontsize=9, color=TINTA)
     ax.set_yticks(maus)
     ax.set_yticklabels([f"rx{i}" for i in maus])
-    ax.set_ylim(min(maus) - 0.7, max(maus) + 0.7)
+    ax.set_ylim(min(maus) - 0.7, max(maus) + 1.9)
     ax.grid(axis="y", color=GRELHA, linewidth=0.8); ax.set_axisbelow(True)
     for s in ("top", "right"): ax.spines[s].set_visible(False)
     for s in ("left", "bottom"): ax.spines[s].set_color(GRELHA)
     ax.tick_params(colors=TINTA, labelsize=8, length=0)
 eixos[0].set_ylabel("Receptor do ramo mau que enviou o NACK", fontsize=9, color=TINTA)
-fig.tight_layout()
+fig.text(0.01, 0.995, "Cada ponto é um NACK real, capturado com tcpdump e lido no Wireshark (8 receptores no ramo mau, 5 % de perdas)", ha="left", va="top", fontsize=9, color="#555555")
+fig.tight_layout(rect=(0, 0, 1, 0.95))
 fig.savefig(saida)
 print(f"   -> {saida}")

@@ -1,8 +1,0 @@
-mensagem,enviada_por,pacotes,bytes,primeiro_s,ultimo_s,para_que_serve
-CMD(CC),emissor,5,350,0.000,13.187,emissor anuncia a taxa e o GRTT e pede resposta para medir o RTT
-INFO,emissor,1,79,0.000,0.000,"nome do ficheiro e parâmetros da FEC (tamanho, segmento, bloco, paridade)"
-DATA original,emissor,1744,1914016,0.000,9.049,"segmentos do ficheiro, na primeira transmissão"
-DATA de reparação,emissor,210,230580,2.357,13.291,segmentos de paridade Reed-Solomon enviados em resposta aos NACK
-NACK,receptores,8,1456,1.016,12.263,"receptor pede os segmentos em falta (multicast, depois de um backoff aleatório)"
-ACK(CC),receptores,7,546,0.528,13.417,"receptor responde ao CMD(CC) com o RTT, a perda e a taxa que mede"
-CMD(FLUSH),emissor,24,1488,9.049,19.712,"fim dos dados: aponta o último segmento, para se detectarem perdas na cauda"
