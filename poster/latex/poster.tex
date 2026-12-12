@@ -88,10 +88,20 @@ perguntas do trabalho (Q1–Q4).}
 \hspace{\inter}%
 \begin{minipage}[t]{\trescol}
 \seccao{2}{Arquitetura e mecanismos}
-\porfazer[Alexandre]{220mm}{Como o NORM organiza os dados (objetos, blocos de $k$ segmentos,
-paridade Reed–Solomon) e um ciclo de reparação: NACK, espera aleatória até $K\cdot$GRTT,
-supressão, resposta do emissor e \texttt{CMD(FLUSH)}.}
+O emissor parte cada objeto (ficheiro, bloco de memória ou fluxo) em \textbf{blocos} de $k=64$
+segmentos e calcula até 32 segmentos de \textbf{paridade} Reed–Solomon por bloco. Com
+\emph{quaisquer} 64 segmentos do bloco, originais ou de paridade, o recetor reconstrói-o: um só
+segmento de paridade repara perdas \emph{diferentes} em recetores diferentes.
 
+\sub{Um ciclo de reparação}
+\begin{enumerate}[label={\color{ubi}\textbf{\arabic*}},leftmargin=1.3em]
+  \item No fim de um bloco ou ao receber \texttt{CMD(FLUSH)}, o recetor vê o que lhe falta.
+  \item Espera um tempo aleatório (exponencial truncada) até $K\cdot\mathrm{GRTT}$, com $K=4$.
+        O NACK vai em \emph{multicast}: quem ouvir um NACK que cubra a sua falta não envia o seu.
+  \item O emissor junta os NACK durante $(K+1)\cdot\mathrm{GRTT}$ e responde com paridade
+        nova. Só reenvia originais se a paridade não chegar ou faltar um bloco inteiro.
+  \item No fim dos dados repete \texttt{CMD(FLUSH)} para revelar perdas na cauda.
+\end{enumerate}
 \sub{Mensagens}
 \porfazer{70mm}{Tabela dos tipos de mensagem (INFO, DATA, CMD, NACK, ACK): quem envia e para quê,
 confirmada numa captura no Wireshark (E5).}
@@ -172,14 +182,49 @@ NACK enviados                      & 7,6   & 7,4   & 6,8   & 5,1\\
 \vspace{2mm}{\legenda\color{cinza}Tab.~1. 160 de 160 receções íntegras (40 por atraso); sobrecarga 1,11–1,12× em todos os atrasos.\par}
 
 \sub{E2 — FEC: paridade proativa (Q2)}
-\porfazer[Alexandre]{130mm}{Resultados da campanha \texttt{mn-fec}: figura e tabela com o tempo,
-os NACK e o tráfego para cada valor de paridade proativa (\texttt{auto}), e o que se conclui.}
+Com \texttt{auto}\,$=a$ o emissor envia $a$ segmentos de paridade por bloco antes de qualquer NACK
+(10\,\% de perda no ramo mau). Os NACK descem de 7,6 para 0 e o ramo mau é mais rápido com
+\destaque{$a=12$}: 13,4\,$\to$\,\destaque{9,9\,s} ($-26$\,\%), por 7\,\% mais tráfego. Mas a paridade
+chega a todos: com $a=16$ o ramo bom passa de 8,9 para 10,3\,s.
+\figura[0.86\linewidth]{mn-fec.png}{Fig.~2. Paridade proativa $a$; média de 5 execuções, barra = mín.–máx.; 100/100 receções íntegras.}
 \end{minipage}%
 \hspace{\inter}%
 \begin{minipage}[t]{\duascol}
 \sub{E3 — Supressão de NACK (Q3)}
-\porfazer[Alexandre]{220mm}{Resultados das campanhas \texttt{mn-supressao} e \texttt{mn-backoff}:
-NACK enviados e suprimidos com 1 a 8 recetores, efeito do fator $K$, e a figura da captura.}
+Os recetores do ramo mau perdem os mesmos pacotes. De 1 para 8 recetores, os NACK enviados ficam
+entre \destaque{5,8 e 7,4} e os suprimidos sobem até 47 (\destaque{87\,\%} por enviar). Sem a espera
+aleatória ($K=0$) todos pedem: \destaque{187 NACK}, contra 6,4 com $K=4$.
+\par\vspace{4mm}\noindent
+\begin{minipage}[c]{0.56\linewidth}\includegraphics[width=\linewidth]{supressao-esquema.png}\end{minipage}\hfill
+\begin{minipage}[c]{0.41\linewidth}{\legenda\color{cinza}Esquema ilustrativo, sem dados. Três recetores perdem o
+mesmo segmento; o rx9 sorteia a espera mais curta e envia o NACK; o rx10 e o rx11 ouvem-no e calam-se;
+um segmento de paridade repara os três.\par}\end{minipage}
+\par\vspace{3mm}
+\figura[0.9\linewidth]{supressao-captura-v2.png}{Fig.~3. NACK capturados com \texttt{tcpdump} num recetor do ramo mau
+(execução 1).}
+{\pequeno
+\begin{minipage}[t]{0.47\linewidth}
+\begin{tabular}{@{}l r r r r r@{}}
+\toprule
+Recetores          & 1   & 2   & 4    & 6    & 8\\
+\midrule
+NACK enviados      & 5,8 & 6,0 & 6,2  & 7,4  & 7,0\\
+NACK suprimidos    & 0   & 5,6 & 18,6 & 33,4 & 47,4\\
+\bottomrule
+\end{tabular}\par
+\vspace{2mm}{\legenda\color{cinza}Tab.~2. \texttt{mn-supressao}, $K=4$; 210/210 íntegras.\par}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\linewidth}
+\begin{tabular}{@{}l r r r r r@{}}
+\toprule
+Fator de espera $K$   & 0     & 1    & 2    & 4    & 8\\
+\midrule
+NACK enviados         & 187,2 & 14,4 & 10,2 & 6,4  & 4,4\\
+Tempo ramo mau (s)    & 9,5   & 9,8  & 10,2 & 11,1 & 14,6\\
+\bottomrule
+\end{tabular}\par
+\vspace{2mm}{\legenda\color{cinza}Tab.~3. \texttt{mn-backoff}, 8 recetores; 400/400 íntegras. Cada pedido espera até $K\cdot$GRTT.\par}
+\end{minipage}\par}
 
 \sub{E4 — Controlo de congestionamento (Q4)}
 \porfazer{150mm}{Correr \texttt{scripts/campanha.sh mn-cc}, fazer a figura da taxa de envio e

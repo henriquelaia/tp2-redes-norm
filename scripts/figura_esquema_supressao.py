@@ -57,7 +57,7 @@ for r, w in esperas.items():
         ax.plot(corte, yy, marker="x", markersize=11, color=VERMELHO, mew=2.5, zorder=5)
         ax.text(corte + 0.12, yy + 0.2, "NACK suprimido", ha="left", va="bottom", fontsize=8.5,
                 color=VERMELHO, fontweight="bold")
-ax.text(t_det, y["rx11"] - 0.33, "detecta a falta e sorteia\numa espera aleatória ≤ k·GRTT",
+ax.text(t_det, y["rx11"] - 0.33, "deteta a falta e sorteia\numa espera aleatória ≤ k·GRTT",
         ha="left", va="top", fontsize=8, color=TINTA)
 ax.annotate("", xy=(fim_max, y["rx11"] - 0.22), xytext=(t_det, y["rx11"] - 0.22),
             arrowprops=dict(arrowstyle="<->", color=CINZA, lw=0.8))
@@ -79,7 +79,7 @@ for r in ("rx9", "rx10", "rx11"):
 ax.text(t_par, y["Emissor"] + 0.2, "1 segmento de paridade serve aos três", ha="left", va="bottom",
         fontsize=9, color=VERDE, fontweight="bold")
 
-ax.text(-0.3, 4.82, "Supressão de NACK: três receptores perdem o mesmo segmento, só um pede a reparação",
+ax.text(-0.3, 4.82, "Supressão de NACK: três recetores perdem o mesmo segmento, só um pede a reparação",
         ha="left", va="top", fontsize=11.5, color=TINTA)
 fig.tight_layout()
 fig.savefig(sys.argv[1])
