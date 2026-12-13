@@ -7,16 +7,16 @@ Grupo: Henrique Laia, Alexandre Santos, Daniel Basílio.
 - **Apresentação:** 16 de dezembro de 2026
 - Enunciado: [`docs/Enunciado_TP2.pdf`](docs/Enunciado_TP2.pdf) · Plano e divisão de tarefas: [`docs/PLANO.md`](docs/PLANO.md)
 
-## Estado (12 dez 2026)
+## Estado (13 dez 2026)
 
 O laboratório funciona e o póster A0 está montado em LaTeX em [`poster/latex/`](poster/latex/).
-Cada um escreve agora as suas secções no póster; as que faltam estão marcadas com caixas
-«Por fazer» em `poster/latex/poster.tex`.
+As secções do Henrique e do Alexandre estão no `main`. Faltam as do Daniel, marcadas com caixas
+«Por fazer» em `poster/latex/poster.tex`; a entrega é a 14 dez.
 
 | Quem | Feito | Por fazer |
 |---|---|---|
 | Henrique | Laboratório e scripts; E1 (5 repetições) e E6 (10 repetições) no Mininet; Metodologia, Limitações e grafismo do póster | — |
-| Alexandre | Campanhas E2 (`mn-fec`) e E3 (`mn-supressao`, `mn-backoff`) com 5 repetições; figuras da supressão | No póster: Arquitetura e mecanismos, resultados de E2 e de E3 |
+| Alexandre | Campanhas E2 (`mn-fec`) e E3 (`mn-supressao`, `mn-backoff`) com 5 repetições; figuras da supressão; no póster, Arquitetura e mecanismos e resultados de E2 e de E3 | — |
 | Daniel | — | E4 (`mn-cc`) e E5 (mensagens no Wireshark); no póster: Introdução, Mensagens, E4, Conclusões e Referências |
 
 Detalhe e calendário em [`docs/PLANO.md`](docs/PLANO.md).

@@ -14,19 +14,19 @@
 A confirmar com o docente: o NORM tem de estar registado em nosso nome na aula prática
 (dois grupos não podem ter o mesmo) e não pode ter sido o nosso tema no TP1.
 
-## Ponto de situação (12 dez 2026)
+## Ponto de situação (13 dez 2026)
 
 - **Henrique:** feito. E1 com 5 repetições e E6 com 10 (`mn-atraso`); laboratório e scripts; no
   póster, Metodologia, Limitações, resultados de E1 e E6, e o grafismo (A0, LaTeX, marca da UBI e do DI).
-- **Alexandre:** campanhas E2 e E3 fechadas com 5 repetições, mais `mn-backoff`. Por fazer no
-  póster: Arquitetura e mecanismos, resultados de E2 e de E3. Corrigir em
-  `poster/mecanismos-fec-nack.md` a frase «nunca reenvia os originais» (RFC 5740, §5.4.2: reenvia
-  quando a paridade não chega ou se perde um bloco inteiro). O ramo `poster-mecanismos-curto-v2`
-  fica por juntar até ele rever.
+- **Alexandre:** feito. Campanhas E2 e E3 fechadas com 5 repetições, mais `mn-backoff`; no póster,
+  Arquitetura e mecanismos e resultados de E2 e de E3 (juntos ao `main` a 13 dez). O texto dos
+  mecanismos já diz que o emissor reenvia originais quando a paridade não chega ou se perde um
+  bloco inteiro (RFC 5740, §5.4.2). A legenda da Fig. 3 distingue a execução capturada (184 NACK
+  com K = 0) da média de 5 repetições (187).
 - **Daniel:** por fazer a E4 (correr `mn-cc` e explicar o *flush* lento), a E5 (mensagens no
   Wireshark) e, no póster, a Introdução, as Mensagens, a E4, as Conclusões e as Referências.
-- **Póster:** montado em `poster/latex/poster.tex`; as secções em falta têm caixas «Por fazer».
-  Prazo para as partes de cada um: 13 dez à noite.
+- **Póster:** montado em `poster/latex/poster.tex`, numa página A0. Só as secções do Daniel têm
+  ainda caixas «Por fazer»; o prazo para as fechar é 13 dez à noite, para entregar a 14.
 - **Máquinas:** corre em Macs com Apple Silicon. Em Windows com o núcleo 5.15 do WSL2 o cenário B
   não corre (falta `netem`).
 
