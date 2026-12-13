@@ -27,8 +27,11 @@ A confirmar com o docente: o NORM tem de estar registado em nosso nome na aula p
   do *flush* (20 `CMD(FLUSH)`, um por 2·GRTT); E5 (mensagens vistas no Wireshark em `mn-cc-2-r1` e
   `mn-perdas-10-r1`); no póster, a Introdução, as Mensagens, a E4, as Conclusões e as Referências.
 - **Póster:** completo em `poster/latex/poster.tex`, numa página A0, sem caixas «Por fazer».
-  Refeito a 13 dez para se ler impresso em A2: letra maior, menos texto, esquema do ciclo de
-  reparação, figuras novas (`scripts/figuras_legiveis.py`) e conclusões em números.
+  Refeito a 13 dez para se ler impresso em A2 (o enunciado não fixa o tamanho e pede mais
+  esquemas e gráficos do que texto): letra maior, menos texto, esquema do ciclo de reparação,
+  figuras novas (`scripts/figuras_legiveis.py`) e conclusões em números. Saíram do póster a linha
+  do cenário de controlo (Docker) e a tabela dos NACK suprimidos por número de recetores; os
+  dados continuam no README e em `resultados/`.
   Falta só submeter a 14 dez e ensaiar a apresentação e a demonstração para dia 16.
 - **Máquinas:** corre em Macs com Apple Silicon. Em Windows com o núcleo 5.15 do WSL2 o cenário B
   não corre (falta `netem`).

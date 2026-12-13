@@ -11,7 +11,8 @@ Grupo: Henrique Laia, Alexandre Santos, Daniel Basílio.
 
 O laboratório funciona e o póster A0 está montado em LaTeX em [`poster/latex/`](poster/latex/).
 As secções dos três estão escritas e o póster cabe numa página A0, sem caixas «Por fazer».
-A letra e as figuras estão dimensionadas para se lerem também se for impresso em A2.
+O enunciado não fixa o tamanho de impressão, por isso a letra e as figuras estão dimensionadas
+para se lerem também em A2: mais esquemas e gráficos do que texto, como o enunciado pede.
 A entrega é a 14 dez e a apresentação a 16.
 
 | Quem | Feito | Por fazer |
@@ -31,6 +32,9 @@ git checkout -b poster-<nome>          # um ramo por pessoa
 poster/latex/construir.sh              # compila; o póster tem de caber numa página A0
 ```
 
+No póster nada fica abaixo de 24 pt (12 pt em A2): texto corrido a 30 pt, listas a 26 pt, legendas
+a 24 pt. As figuras fazem-se com `scripts/figuras_legiveis.py`, que já desenha a letra à escala.
+
 Depois abrir um *pull request* para o `main`. Não mexer no cabeçalho nem na grelha das colunas.
 
 ## O que está aqui
@@ -49,6 +53,7 @@ Depois abrir um *pull request* para o `main`. Não mexer no cabeçalho nem na gr
 | `scripts/fec_vs_retx.py`, `figura_fec_retx.py` | Por bloco, quantos segmentos custaria reparar reenviando originais e com paridade |
 | `scripts/figuras_poster.sh` | Gera as figuras com letra maior para o póster, em `resultados/poster/` |
 | `scripts/figuras_legiveis.py` | Figuras do póster atual (E1, E2, E3, E6), com letra que se lê em A2 |
+| `scripts/grafico_cc_taxa.py` | Figura da E4: taxa de envio com NORM-CC, a partir das capturas `mn-cc` |
 | `poster/` | Póster: `poster/latex/poster.tex` (fonte) e `poster.pdf`; rascunhos em Markdown de Mecanismos e Metodologia |
 | `docs/GUIA-E2-E3.md` | Guia de estudo da FEC e da supressão de NACK |
 
