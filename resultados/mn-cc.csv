@@ -1,0 +1,4 @@
+largura,repeticoes,integros,duracao_max_s,duracao_bom_s,duracao_mau_s,sobrecarga,nacks_enviados_total,nacks_suprimidos_total,data_paridade,data_retransmitidos
+0.5,3,12/12,20.886,20.843,20.886,1.0,0.0,0.0,0.0,0.0
+1.0,3,12/12,12.2,12.158,12.2,1.0,0.0,0.0,0.0,0.0
+2.0,3,12/12,8.351,8.306,8.351,1.0,0.0,0.0,0.0,0.0

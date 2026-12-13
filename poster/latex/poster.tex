@@ -82,8 +82,29 @@
 % ================================================================== linha 1: três colunas
 \begin{minipage}[t]{\trescol}
 \seccao{1}{Introdução e objetivos}
-\porfazer{230mm}{O problema (multicast fiável e implosão de feedback), a resposta do NORM e as
-perguntas do trabalho (Q1–Q4).}
+\textbf{O problema.} Distribuir ficheiros de forma fiável em IP \emph{multicast} esbarra na
+\textbf{implosão de \emph{feedback}}: se cada recetor enviar \texttt{ACK} ou pedidos de
+retransmissão em simultâneo, o emissor e o canal de retorno saturam com o crescimento do grupo.
+
+\par\vspace{3mm}
+\textbf{A resposta do NORM (RFC~5740).} O \emph{NACK-Oriented Reliable Multicast} transfere a
+deteção de falhas para os recetores: reportam perdas por \textbf{NACK seletivos}, recuperam
+blocos com paridade \textbf{FEC Reed–Solomon}, evitam tempestades de pedidos por
+\textbf{supressão probabilística} ($K\cdot\mathrm{GRTT}$) e adaptam o débito ao pior recetor
+com \textbf{NORM-CC} (TFMCC).
+
+\par\vspace{3mm}
+\textbf{Perguntas do trabalho:}
+\begin{itemize}[itemsep=2.5mm,topsep=2mm]
+  \item \textbf{Q1 (Fiabilidade e custo):} Qual a sobrecarga de tráfego e o impacto num ramo
+        sem perdas quando outro ramo sofre até 30\,\% de perdas?
+  \item \textbf{Q2 (FEC proativa):} Quanto reduz a paridade proativa (\texttt{auto}) os NACK e o
+        tempo de entrega face ao tráfego extra?
+  \item \textbf{Q3 (Supressão de NACK):} Em que medida o recuo aleatório ($K$) evita NACK
+        redundantes com 1 a 8 recetores?
+  \item \textbf{Q4 (Congestionamento):} Como adapta o NORM-CC o ritmo de envio e porque prolonga
+        a fase de \emph{flush} no fim?
+\end{itemize}
 \end{minipage}%
 \hspace{\inter}%
 \begin{minipage}[t]{\trescol}
@@ -103,8 +124,20 @@ segmento de paridade repara perdas \emph{diferentes} em recetores diferentes.
   \item No fim dos dados repete \texttt{CMD(FLUSH)} para revelar perdas na cauda.
 \end{enumerate}
 \sub{Mensagens}
-\porfazer{70mm}{Tabela dos tipos de mensagem (INFO, DATA, CMD, NACK, ACK): quem envia e para quê,
-confirmada numa captura no Wireshark (E5).}
+{\pequeno\renewcommand{\arraystretch}{0.95}
+\begin{tabular*}{\linewidth}{@{}l@{\hspace{7mm}}l@{\hspace{7mm}}l@{\extracolsep{\fill}}l@{}}
+\toprule
+\textbf{Mensagem} & \textbf{Origem} & \textbf{Finalidade} &\\
+\midrule
+\texttt{INFO}       & Emissor & Metadados do objeto, antes dos dados. &\\
+\texttt{DATA}       & Emissor & Segmentos originais ou de paridade FEC. &\\
+\texttt{CMD(FLUSH)} & Emissor & Fim do envio; força os NACK em falta. &\\
+\texttt{CMD(CC)}    & Emissor & Sondagem de GRTT e perdas (NORM-CC). &\\
+\texttt{NACK}       & Recetor & Pedido seletivo de paridade, por bloco. &\\
+\texttt{ACK}        & Recetor & Resposta à sondagem do NORM-CC. &\\
+\bottomrule
+\end{tabular*}\par}
+\vspace{2mm}{\legenda\color{cinza}Confirmadas no Wireshark nas capturas \texttt{mn-cc-2-r1} e \texttt{mn-perdas-10-r1}.\par}
 \end{minipage}%
 \hspace{\inter}%
 \begin{minipage}[t]{\trescol}
@@ -151,7 +184,7 @@ Repetições & 5 por ponto (E6: 10; controlo: 3)\\
 \end{minipage}
 
 % ================================================================== linha 2: resultados, duas colunas
-\vspace{6mm}
+\vspace{2mm}
 \hspace*{\margem}\begin{minipage}{\dimexpr841mm-2\margem\relax}\seccao{4}{Resultados e discussão}\end{minipage}
 
 \hspace*{\margem}%
@@ -227,21 +260,30 @@ Tempo ramo mau (s)    & 9,5   & 9,8  & 10,2 & 11,1 & 14,6\\
 \end{minipage}\par}
 
 \sub{E4 — Controlo de congestionamento (Q4)}
-\porfazer{150mm}{Correr \texttt{scripts/campanha.sh mn-cc}, fazer a figura da taxa de envio e
-explicar o resultado, incluindo a fase de \emph{flush} no fim da transferência.}
+\figura[0.78\linewidth]{mn-cc.png}{Fig.~4. Taxa de envio com NORM-CC nos primeiros 30\,s (1\,MB = 977 segmentos, sem perdas; 3 repetições, 36/36 íntegras).}
+Com \textbf{NORM-CC}, o emissor ajusta o ritmo sem saturar filas (\destaque{0 NACK}, tráfego \destaque{1,0×}),
+concluindo nos recetores em \destaque{20,9\,s} (0,5\,Mbit/s), \destaque{12,2\,s} (1\,Mbit/s) e
+\destaque{8,35\,s} (2\,Mbit/s). \textbf{Porque demora o \emph{flush}?} Após os dados úteis (\destaque{8,30\,s} a 2\,Mbit/s),
+o emissor repete \texttt{CMD(FLUSH)} 20 vezes, uma por $2\cdot\mathrm{GRTT}$ (RFC~5740), antes de encerrar: são
+\destaque{47,8\,s} com GRTT de 1,06\,s (até \destaque{165\,s} a 0,5\,Mbit/s).
 \end{minipage}
 
 % ================================================================== linha 3: conclusões, limitações, referências
-\vspace{4mm}
+\vspace{0mm}
 \hspace*{\margem}%
 \begin{minipage}[t]{\trescol}
 \seccao{5}{Conclusões}
-\porfazer{110mm}{Uma conclusão curta por pergunta (Q1–Q4), a partir dos resultados.}
+\begin{itemize}[itemsep=1.5mm,topsep=1mm]
+  \item \textbf{Q1:} 100\,\% íntegro até 30\,\% perdas; reparação custa até 1,47× e atrasa o ramo bom só 2,2\,s.
+  \item \textbf{Q2:} Paridade proativa ($a=12$) zera NACK e acelera o ramo mau 26\,\%, mas pesa no bom ($a=16$).
+  \item \textbf{Q3:} Recuo exponencial ($K=4$) corta os NACK em 97\,\% com 8 recetores (187 $\to$ 6,4).
+  \item \textbf{Q4:} NORM-CC evita perdas (0 NACK, 1,0×), mas a cauda de \texttt{CMD(FLUSH)} prolonga a sessão.
+\end{itemize}
 \end{minipage}%
 \hspace{\inter}%
 \begin{minipage}[t]{\trescol}
 \seccao{6}{Limitações}
-\begin{itemize}
+\begin{itemize}[itemsep=1.5mm,topsep=1mm]
   \item Multicast inundado na camada 2: sem routers nem IGMP/PIM.
   \item Perdas aleatórias, sem rajadas; até 16 recetores; um emissor.
   \item Tempos absolutos dependem da máquina (tudo num portátil).
@@ -250,7 +292,15 @@ explicar o resultado, incluindo a fase de \emph{flush} no fim da transferência.
 \hspace{\inter}%
 \begin{minipage}[t]{\trescol}
 \seccao{7}{Referências}
-\porfazer{110mm}{RFC do NORM e dos blocos que usa, implementação de referência, Mininet
-e o endereço do repositório.}
+{\pequeno\RaggedRight
+\begin{enumerate}[label={\color{ubi}\textbf{\arabic*}},leftmargin=1.5em,labelsep=0.6em,itemsep=1mm,topsep=1mm]
+  \item B. Adamson \emph{et al.}, \emph{NORM Transport Protocol}, IETF RFC~5740, 2009.
+  \item B. Adamson \emph{et al.}, \emph{Multicast NACK Building Blocks}, RFC~5401, 2008.
+  \item M. Watson \emph{et al.}, \emph{FEC Building Block}, RFC~5052, 2007; J.~Lacan \emph{et al.}, RFC~5510, 2009.
+  \item J. Widmer, M. Handley, \emph{TFMCC}, IETF RFC~4654, 2006.
+  \item NRL, \emph{NORM Reference Implementation} (\texttt{ddad2f1}), \texttt{github.com/USNavalResearchLab/norm}.
+  \item B. Lantz \emph{et al.}, \emph{Mininet}, ACM HotNets, 2010.
+  \item Repositório do trabalho: \texttt{github.com/henriquelaia/tp2-redes-norm}.
+\end{enumerate}\par}
 \end{minipage}
 \end{document}
