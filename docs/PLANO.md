@@ -21,8 +21,8 @@ A confirmar com o docente: o NORM tem de estar registado em nosso nome na aula p
 - **Alexandre:** feito. Campanhas E2 e E3 fechadas com 5 repetições, mais `mn-backoff`; no póster,
   Arquitetura e mecanismos e resultados de E2 e de E3 (juntos ao `main` a 13 dez). O texto dos
   mecanismos já diz que o emissor reenvia originais quando a paridade não chega ou se perde um
-  bloco inteiro (RFC 5740, §5.4.2). A legenda da Fig. 3 distingue a execução capturada (184 NACK
-  com K = 0) da média de 5 repetições (187).
+  bloco inteiro (RFC 5740, §5.4.2). A legenda da figura da captura (Fig. 6 no póster atual) distingue a
+  execução capturada (6 e 184 NACK) da média de 5 repetições (6,4 e 187).
 - **Daniel:** feito a 13 dez. E4 com 3 repetições (`mn-cc`), figura da taxa de envio e explicação
   do *flush* (20 `CMD(FLUSH)`, um por 2·GRTT); E5 (mensagens vistas no Wireshark em `mn-cc-2-r1` e
   `mn-perdas-10-r1`); no póster, a Introdução, as Mensagens, a E4, as Conclusões e as Referências.
@@ -32,7 +32,16 @@ A confirmar com o docente: o NORM tem de estar registado em nosso nome na aula p
   figuras novas (`scripts/figuras_legiveis.py`) e conclusões em números. Saíram do póster a linha
   do cenário de controlo (Docker) e a tabela dos NACK suprimidos por número de recetores; os
   dados continuam no README e em `resultados/`.
-  Falta só submeter a 14 dez e ensaiar a apresentação e a demonstração para dia 16.
+  A versão anterior é a do commit `ed394c0` (PR 6); para voltar a ela basta reverter o PR 7.
+
+### O que falta (no fim de 13 dez)
+
+1. O Alexandre e o Daniel reverem o póster novo (as secções deles ficaram com menos texto) e
+   fazerem `git checkout main && git pull`.
+2. Submeter `poster/latex/poster.pdf` a 14 dez, com o repositório como materiais e evidências.
+3. Ensaiar a apresentação e a demonstração para dia 16. A frase do *flush* na E4 mudou para
+   «20 vezes, uma por 2·GRTT (RFC 5740)»: quem apresenta a E4 tem de saber explicá-la.
+4. Confirmar o tamanho de impressão (A0 ou A2); o PDF serve para os dois.
 - **Máquinas:** corre em Macs com Apple Silicon. Em Windows com o núcleo 5.15 do WSL2 o cenário B
   não corre (falta `netem`).
 
@@ -114,7 +123,8 @@ captura no Wireshark. Plano B, se o portátil falhar: as evidências já guardad
 
 ## Por decidir ou confirmar
 
-- Com o docente: registo do tema. O formato do póster (científico) será indicado por ele mais tarde.
+- Com o docente: registo do tema e tamanho de impressão do póster (o enunciado só pede «póster
+  científico em PDF»; o do TP1 foi impresso em A2).
 - Testar o laboratório num dos outros portáteis antes de 30 nov (até agora só correu num Mac com Apple Silicon).
 
 ## Fontes de partida

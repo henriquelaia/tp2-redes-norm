@@ -13,7 +13,8 @@ O laboratório funciona e o póster A0 está montado em LaTeX em [`poster/latex/
 As secções dos três estão escritas e o póster cabe numa página A0, sem caixas «Por fazer».
 O enunciado não fixa o tamanho de impressão, por isso a letra e as figuras estão dimensionadas
 para se lerem também em A2: mais esquemas e gráficos do que texto, como o enunciado pede.
-A entrega é a 14 dez e a apresentação a 16.
+A entrega é a 14 dez e a apresentação a 16. O que falta até lá está em
+[`docs/PLANO.md`](docs/PLANO.md), em «O que falta».
 
 | Quem | Feito | Por fazer |
 |---|---|---|
