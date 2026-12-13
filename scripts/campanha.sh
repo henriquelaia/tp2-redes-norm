@@ -27,7 +27,7 @@ mn_perdas() {     # Fiabilidade: perdas crescentes na ligação do ramo mau
 }
 mn_fec() {        # FEC proactivo com 10 % de perdas no ramo mau
   for a in 0 4 8 12 16; do M mn-fec-$a --perda-mau 10 --auto $a; done
-  G mn-fec auto "Paridade proactiva por bloco (segmentos)"
+  G mn-fec auto "Paridade proativa por bloco (segmentos)"
 }
 mn_supressao() {  # Mais receptores atrás da mesma ligação com perdas -> mais NACK?
   for n in 1 2 4 6 8; do M mn-supressao-$n --perda-mau 5 --por-ramo $n; done
@@ -54,7 +54,7 @@ perdas() {     # Fiabilidade: o que custa recuperar de perdas independentes?
 }
 fec() {        # FEC proactivo: paridade enviada à partida troca largura de banda por NACKs
   for a in 0 4 8 12 16; do E fec-$a --receptores 3 --perda 10 --auto $a; done
-  G fec auto "Paridade proactiva por bloco (segmentos)"
+  G fec auto "Paridade proativa por bloco (segmentos)"
 }
 supressao() {  # Escalabilidade: os NACK crescem com o número de receptores?
   for n in 1 2 4 8 12; do E supressao-$n --receptores $n --perda-comum 5 --atraso 20; done
