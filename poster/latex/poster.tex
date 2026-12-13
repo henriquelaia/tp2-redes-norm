@@ -124,19 +124,20 @@ segmento de paridade repara perdas \emph{diferentes} em recetores diferentes.
   \item No fim dos dados repete \texttt{CMD(FLUSH)} para revelar perdas na cauda.
 \end{enumerate}
 \sub{Mensagens}
-{\pequeno\renewcommand{\arraystretch}{0.92}
-\begin{tabular}{@{}p{43mm} p{26mm} p{\dimexpr\linewidth-75mm\relax}@{}}
+{\pequeno\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{0.92}
+\begin{tabular}{@{}p{35mm} p{22mm} p{\dimexpr\linewidth-69mm\relax}@{}}
 \toprule
-\textbf{Mensagem} & \textbf{Origem} & \textbf{Finalidade (confirmada no Wireshark)}\\
+\textbf{Mensagem} & \textbf{Origem} & \textbf{Finalidade}\\
 \midrule
-\texttt{INFO}       & Emissor & Metadados do objeto antes dos dados.\\
-\texttt{DATA}       & Emissor & Segmentos originais ou paridade FEC.\\
-\texttt{CMD(FLUSH)} & Emissor & Fim de bloco/envio; força NACK em falta.\\
-\texttt{CMD(CC)}    & Emissor & Sondagem de GRTT e perdas (NORM-CC).\\
-\texttt{NACK}       & Recetor & Pedido seletivo de paridade por bloco.\\
-\texttt{ACK}        & Recetor & Resposta à sondagem CC / confirmação.\\
+\texttt{INFO}       & Emissor & Metadados do objeto.\\
+\texttt{DATA}       & Emissor & Dados originais ou paridade.\\
+\texttt{CMD(FLUSH)} & Emissor & Fim de envio; força NACK.\\
+\texttt{CMD(CC)}    & Emissor & Sondagem GRTT/perdas (CC).\\
+\texttt{NACK}       & Recetor & Pedido seletivo de paridade.\\
+\texttt{ACK}        & Recetor & Resposta à sondagem CC.\\
 \bottomrule
 \end{tabular}\par}
+\vspace{1.5mm}{\legenda\color{cinza}Wireshark: \texttt{mn-cc-2-r1/cap.pcap} e \texttt{mn-perdas-10-r1/cap.pcap}.\par}
 \end{minipage}%
 \hspace{\inter}%
 \begin{minipage}[t]{\trescol}
@@ -183,7 +184,7 @@ Repetições & 5 por ponto (E6: 10; controlo: 3)\\
 \end{minipage}
 
 % ================================================================== linha 2: resultados, duas colunas
-\vspace{5mm}
+\vspace{2mm}
 \hspace*{\margem}\begin{minipage}{\dimexpr841mm-2\margem\relax}\seccao{4}{Resultados e discussão}\end{minipage}
 
 \hspace*{\margem}%
@@ -259,35 +260,30 @@ Tempo ramo mau (s)    & 9,5   & 9,8  & 10,2 & 11,1 & 14,6\\
 \end{minipage}\par}
 
 \sub{E4 — Controlo de congestionamento (Q4)}
-\figura[0.80\linewidth]{mn-cc.png}{Fig.~4. Campanha \texttt{mn-cc} (977 segmentos, 0\,\% de perda, 2+2 recetores; 12/12 íntegras).}
-Com \textbf{NORM-CC}, o emissor ajusta o débito à largura de banda sem saturar filas: \destaque{0 NACK}
-e tráfego \destaque{1,0×}, concluindo em \destaque{22,5\,s} (0,5\,Mbit/s), \destaque{13,9\,s} (1\,Mbit/s) e
-\destaque{7,83\,s} (2\,Mbit/s) nos dois ramos. \textbf{Porque demora o \emph{flush}?} A 2\,Mbit/s os dados
-úteis levam $\sim$4,3\,s; os restantes $\sim$3,5\,s vêm do arranque gradual do CC e das rondas finais de
-\texttt{CMD(FLUSH)}, em que o emissor espera múltiplos de $\mathrm{GRTT}$ ($K\cdot\mathrm{GRTT}$, ditado pelos
-50\,ms do ramo mau) sem débito útil antes de encerrar.
+\figura[0.74\linewidth]{mn-cc.png}{Fig.~4. Taxa de envio sob NORM-CC (977 seg., 0\,\% perda, 3 rep.; 36/36 íntegras).}
+Com \textbf{NORM-CC}, o emissor ajusta o ritmo sem saturar filas (\destaque{0 NACK}, tráfego \destaque{1,0×}),
+concluindo nos recetores em \destaque{20,9\,s} (0,5\,Mbit/s), \destaque{12,2\,s} (1\,Mbit/s) e
+\destaque{8,35\,s} (2\,Mbit/s). \textbf{Porque demora o \emph{flush}?} Após os dados úteis (\destaque{8,30\,s} a 2\,Mbit/s),
+o emissor mantém sondagens \texttt{CMD(FLUSH)} durante \destaque{47,8\,s} (até \destaque{165\,s} a 0,5\,Mbit/s)
+espaçadas por múltiplos de $\mathrm{GRTT}$ ($K\cdot\mathrm{GRTT}$) antes de encerrar.
 \end{minipage}
 
 % ================================================================== linha 3: conclusões, limitações, referências
-\vspace{2mm}
+\vspace{0mm}
 \hspace*{\margem}%
 \begin{minipage}[t]{\trescol}
 \seccao{5}{Conclusões}
-\begin{itemize}[itemsep=2.2mm,topsep=1.5mm]
-  \item \textbf{Q1:} 100\,\% de integridade até 30\,\% de perdas; a reparação multicast custa até
-        1,47× de tráfego e atrasa o ramo sem perdas em apenas 2,2\,s.
-  \item \textbf{Q2:} A paridade proativa ($a=12$) elimina os NACK e acelera o ramo mau em 26\,\%,
-        mas penaliza o ramo bom se for excessiva ($a=16$).
-  \item \textbf{Q3:} O recuo exponencial ($K=4$) suprime até 87\,\% dos NACK com 8 recetores
-        (de 187 para 6,4), mantendo o retorno controlado.
-  \item \textbf{Q4:} O NORM-CC evita perdas por congestionamento (0 NACK, sobrecarga 1,0×), mas a
-        cauda de \texttt{CMD(FLUSH)} sob GRTT alto prolonga o tempo total.
+\begin{itemize}[itemsep=1.5mm,topsep=1mm]
+  \item \textbf{Q1:} 100\,\% íntegro até 30\,\% perdas; reparação custa até 1,47× e atrasa o ramo bom só 2,2\,s.
+  \item \textbf{Q2:} Paridade proativa ($a=12$) zera NACK e acelera o ramo mau 26\,\%, mas pesa no bom ($a=16$).
+  \item \textbf{Q3:} Recuo exponencial ($K=4$) corta os NACK em 97\,\% com 8 recetores (187 $\to$ 6,4).
+  \item \textbf{Q4:} NORM-CC evita perdas (0 NACK, 1,0×), mas a cauda de \texttt{CMD(FLUSH)} prolonga a sessão.
 \end{itemize}
 \end{minipage}%
 \hspace{\inter}%
 \begin{minipage}[t]{\trescol}
 \seccao{6}{Limitações}
-\begin{itemize}[itemsep=2.2mm,topsep=1.5mm]
+\begin{itemize}[itemsep=1.5mm,topsep=1mm]
   \item Multicast inundado na camada 2: sem routers nem IGMP/PIM.
   \item Perdas aleatórias, sem rajadas; até 16 recetores; um emissor.
   \item Tempos absolutos dependem da máquina (tudo num portátil).
@@ -297,13 +293,13 @@ e tráfego \destaque{1,0×}, concluindo em \destaque{22,5\,s} (0,5\,Mbit/s), \de
 \begin{minipage}[t]{\trescol}
 \seccao{7}{Referências}
 {\pequeno
-\begin{enumerate}[leftmargin=1.2em,itemsep=1.5mm,topsep=1.5mm]
-  \item B. Adamson \emph{et al.}, \emph{NACK-Oriented Reliable Multicast (NORM) Transport Protocol}, IETF RFC~5740, 2009.
-  \item B. Adamson \emph{et al.}, \emph{Multicast NACK Building Blocks}, RFC~5401, 2008; M.~Watson \emph{et al.}, \emph{FEC Building Block}, RFC~5052, 2007.
-  \item J. Lacan \emph{et al.}, \emph{Reed-Solomon FEC Schemes}, RFC~5510, 2009; J.~Widmer, M.~Handley, \emph{TFMCC}, RFC~4654, 2006.
-  \item U.S. Naval Research Laboratory, \emph{NORM Reference Implementation} (\texttt{ddad2f1}): \texttt{github.com/USNavalResearchLab/norm}.
-  \item B. Lantz \emph{et al.}, \emph{A Network in a Laptop (Mininet)}, ACM HotNets, 2010 (\texttt{mininet.org}).
-  \item Repositório do projeto: \texttt{github.com/henriquelaia/tp2-redes-norm}.
+\begin{enumerate}[leftmargin=1.2em,itemsep=1mm,topsep=1mm]
+  \item B. Adamson \emph{et al.}, \emph{NORM Transport Protocol}, IETF RFC~5740, 2009.
+  \item B. Adamson \emph{et al.}, \emph{Multicast NACK Building Blocks}, RFC~5401, 2008.
+  \item M. Watson \emph{et al.}, \emph{FEC Building Block}, RFC~5052, 2007; J.~Lacan \emph{et al.}, RFC~5510, 2009.
+  \item J. Widmer, M. Handley, \emph{TFMCC}, IETF RFC~4654, 2006.
+  \item NRL, \emph{NORM Reference Implementation} (\texttt{ddad2f1}): \texttt{github.com/USNavalResearchLab/norm}.
+  \item B. Lantz \emph{et al.}, \emph{Mininet}, ACM HotNets, 2010; repo: \texttt{github.com/henriquelaia/tp2-redes-norm}.
 \end{enumerate}\par}
 \end{minipage}
 \end{document}
