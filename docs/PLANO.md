@@ -23,10 +23,11 @@ A confirmar com o docente: o NORM tem de estar registado em nosso nome na aula p
   mecanismos já diz que o emissor reenvia originais quando a paridade não chega ou se perde um
   bloco inteiro (RFC 5740, §5.4.2). A legenda da Fig. 3 distingue a execução capturada (184 NACK
   com K = 0) da média de 5 repetições (187).
-- **Daniel:** por fazer a E4 (correr `mn-cc` e explicar o *flush* lento), a E5 (mensagens no
-  Wireshark) e, no póster, a Introdução, as Mensagens, a E4, as Conclusões e as Referências.
-- **Póster:** montado em `poster/latex/poster.tex`, numa página A0. Só as secções do Daniel têm
-  ainda caixas «Por fazer»; o prazo para as fechar é 13 dez à noite, para entregar a 14.
+- **Daniel:** feito a 13 dez. E4 com 3 repetições (`mn-cc`), figura da taxa de envio e explicação
+  do *flush* (20 `CMD(FLUSH)`, um por 2·GRTT); E5 (mensagens vistas no Wireshark em `mn-cc-2-r1` e
+  `mn-perdas-10-r1`); no póster, a Introdução, as Mensagens, a E4, as Conclusões e as Referências.
+- **Póster:** completo em `poster/latex/poster.tex`, numa página A0, sem caixas «Por fazer».
+  Falta só submeter a 14 dez e ensaiar a apresentação e a demonstração para dia 16.
 - **Máquinas:** corre em Macs com Apple Silicon. Em Windows com o núcleo 5.15 do WSL2 o cenário B
   não corre (falta `netem`).
 
@@ -57,8 +58,8 @@ métricas e a análise. Cada experiência responde a uma pergunta sobre um mecan
 | E1 | Fiabilidade por NACK | O ficheiro chega íntegro com perdas? Quanto custa em tempo e pacotes? | `campanha.sh mn-perdas` (e `perdas`) | feito com 5 repetições no Mininet e 3 no cenário A |
 | E2 | FEC (Reed-Solomon) | Enviar paridade à partida (`--auto`) reduz NACK e tempo? A que custo? | `campanha.sh mn-fec` | feito com 5 repetições |
 | E3 | Supressão de NACK | Os NACK crescem com o n.º de receptores? Efeito do `--backoff`? | `campanha.sh mn-supressao` e `mn-backoff` | feito com 5 repetições |
-| E4 | Controlo de congestionamento | A taxa adapta-se a um gargalo? | `campanha.sh mn-cc` | por fazer (Daniel) |
-| E5 | Mensagens | Identificar no Wireshark INFO, DATA, CMD(CC), CMD(FLUSH), NACK, ACK | captura `cap.pcap` aberta no Wireshark | por fazer (Daniel) |
+| E4 | Controlo de congestionamento | A taxa adapta-se a um gargalo? | `campanha.sh mn-cc` | feito com 3 repetições |
+| E5 | Mensagens | Identificar no Wireshark INFO, DATA, CMD(CC), CMD(FLUSH), NACK, ACK | captura `cap.pcap` aberta no Wireshark | feito (`mn-cc-2-r1` e `mn-perdas-10-r1`) |
 | E6 | Receptores heterogéneos | Um ramo mau atrasa os receptores do ramo bom? Quem envia os NACK? | `campanha.sh mn-perdas` e `mn-atraso` | feito com 5 repetições (`mn-atraso` com 10) |
 
 Extensão, se houver tempo: comparar com receptores silenciosos (`-silentReceiver`, só FEC, sem NACK).

@@ -1,3 +1,5 @@
+"""Fig. 4 do póster: taxa de envio com NORM-CC nos primeiros 30 s, a partir das capturas mn-cc.
+Correr na raiz do repositório (precisa do matplotlib; a imagem norm-lab tem-no)."""
 import struct, statistics
 import matplotlib.pyplot as plt
 
@@ -24,7 +26,7 @@ def ler_pcap_udp(caminho):
     dur_flush = pkts[-1][0] - dados[-1]
     return pkts, dur_dados, dur_flush
 
-plt.figure(figsize=(7.6, 2.75))
+plt.figure(figsize=(7.6, 2.6))
 series = [("0.5", "0,5 Mbit/s", "#6B6B6B", "--"),
           ("1",   "1 Mbit/s",   "#D9730D", "-."),
           ("2",   "2 Mbit/s",   "#2A6FB0", "-")]
@@ -48,15 +50,17 @@ for bw, label, cor, estilo in series:
         bits[int(t / dt)] += max(0, tam - 14) * 8  # IP + UDP + NORM
     ts = [(i + 0.5) * dt for i in range(bins)]
     mbps = [b / (dt * 1e6) for b in bits]
-    plt.plot(ts, mbps, label=label, color=cor, linestyle=estilo, linewidth=1.8)
+    plt.plot(ts, mbps, label=label, color=cor, linestyle=estilo, linewidth=2.2)
 
-plt.xlabel("Tempo (s)", fontsize=9.5)
-plt.ylabel("Taxa de envio (Mbit/s)", fontsize=9.5)
-plt.ylim(bottom=0)
+plt.xlabel("Tempo desde o início da captura (s)", fontsize=12)
+plt.ylabel("Taxa de envio (Mbit/s)", fontsize=12)
+plt.xlim(0, 30)
+plt.ylim(0, 2.6)
+plt.tick_params(labelsize=11)
+for lado in ("top", "right"):
+    plt.gca().spines[lado].set_visible(False)
 plt.grid(True, linestyle=":", alpha=0.55)
-plt.legend(frameon=False, fontsize=9, ncol=3, loc="upper right")
+plt.legend(frameon=False, fontsize=11.5, ncol=3, loc="upper right")
 plt.tight_layout()
 plt.savefig("resultados/poster/mn-cc.png", dpi=300)
 
-with open("/tmp/cc_tempos.txt", "w") as out:
-    out.write(f"{resumo['2'][0]:.1f}|{resumo['2'][1]:.1f}")

@@ -10,14 +10,14 @@ Grupo: Henrique Laia, Alexandre Santos, Daniel Basílio.
 ## Estado (13 dez 2026)
 
 O laboratório funciona e o póster A0 está montado em LaTeX em [`poster/latex/`](poster/latex/).
-As secções do Henrique e do Alexandre estão no `main`. Faltam as do Daniel, marcadas com caixas
-«Por fazer» em `poster/latex/poster.tex`; a entrega é a 14 dez.
+As secções dos três estão escritas e o póster cabe numa página A0, sem caixas «Por fazer».
+A entrega é a 14 dez e a apresentação a 16.
 
 | Quem | Feito | Por fazer |
 |---|---|---|
 | Henrique | Laboratório e scripts; E1 (5 repetições) e E6 (10 repetições) no Mininet; Metodologia, Limitações e grafismo do póster | — |
 | Alexandre | Campanhas E2 (`mn-fec`) e E3 (`mn-supressao`, `mn-backoff`) com 5 repetições; figuras da supressão; no póster, Arquitetura e mecanismos e resultados de E2 e de E3 | — |
-| Daniel | — | E4 (`mn-cc`) e E5 (mensagens no Wireshark); no póster: Introdução, Mensagens, E4, Conclusões e Referências |
+| Daniel | E4 (`mn-cc`, 3 repetições) e figura da taxa de envio (`scripts/grafico_cc_taxa.py`); E5 (mensagens no Wireshark); no póster: Introdução, Mensagens, E4, Conclusões e Referências | — |
 
 Detalhe e calendário em [`docs/PLANO.md`](docs/PLANO.md).
 
@@ -200,7 +200,11 @@ paridade substitui qualquer original). Com perdas independentes (cenário A) a p
 quase metade: com 10 % de perdas, 260 segmentos contra 526. Com perdas partilhadas (cenário B) os
 receptores perdem os mesmos pacotes e as duas estratégias custam o mesmo.
 
-**Controlo de congestionamento** — por fazer (E4, Daniel): `scripts/campanha.sh mn-cc`.
+**Controlo de congestionamento** (E4, `scripts/campanha.sh mn-cc`, 3 repetições) — com NORM-CC o
+emissor ajusta a taxa à largura de banda das ligações sem perdas: 0 NACK e 1,0× de tráfego, com o
+ficheiro de 1 MB entregue em 20,9 s (0,5 Mbit/s), 12,2 s (1 Mbit/s) e 8,35 s (2 Mbit/s). Depois dos
+dados, o emissor repete `CMD(FLUSH)` 20 vezes, uma por 2·GRTT (RFC 5740), antes de sair: 47,8 s a
+2 Mbit/s e 165 s a 0,5 Mbit/s. A figura faz-se com `scripts/grafico_cc_taxa.py`.
 
 ## Limitações conhecidas
 

@@ -124,20 +124,20 @@ segmento de paridade repara perdas \emph{diferentes} em recetores diferentes.
   \item No fim dos dados repete \texttt{CMD(FLUSH)} para revelar perdas na cauda.
 \end{enumerate}
 \sub{Mensagens}
-{\pequeno\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{0.92}
-\begin{tabular}{@{}p{35mm} p{22mm} p{\dimexpr\linewidth-69mm\relax}@{}}
+{\pequeno\renewcommand{\arraystretch}{0.95}
+\begin{tabular*}{\linewidth}{@{}l@{\hspace{7mm}}l@{\hspace{7mm}}l@{\extracolsep{\fill}}l@{}}
 \toprule
-\textbf{Mensagem} & \textbf{Origem} & \textbf{Finalidade}\\
+\textbf{Mensagem} & \textbf{Origem} & \textbf{Finalidade} &\\
 \midrule
-\texttt{INFO}       & Emissor & Metadados do objeto.\\
-\texttt{DATA}       & Emissor & Dados originais ou paridade.\\
-\texttt{CMD(FLUSH)} & Emissor & Fim de envio; força NACK.\\
-\texttt{CMD(CC)}    & Emissor & Sondagem GRTT/perdas (CC).\\
-\texttt{NACK}       & Recetor & Pedido seletivo de paridade.\\
-\texttt{ACK}        & Recetor & Resposta à sondagem CC.\\
+\texttt{INFO}       & Emissor & Metadados do objeto, antes dos dados. &\\
+\texttt{DATA}       & Emissor & Segmentos originais ou de paridade FEC. &\\
+\texttt{CMD(FLUSH)} & Emissor & Fim do envio; força os NACK em falta. &\\
+\texttt{CMD(CC)}    & Emissor & Sondagem de GRTT e perdas (NORM-CC). &\\
+\texttt{NACK}       & Recetor & Pedido seletivo de paridade, por bloco. &\\
+\texttt{ACK}        & Recetor & Resposta à sondagem do NORM-CC. &\\
 \bottomrule
-\end{tabular}\par}
-\vspace{1.5mm}{\legenda\color{cinza}Wireshark: \texttt{mn-cc-2-r1/cap.pcap} e \texttt{mn-perdas-10-r1/cap.pcap}.\par}
+\end{tabular*}\par}
+\vspace{2mm}{\legenda\color{cinza}Confirmadas no Wireshark nas capturas \texttt{mn-cc-2-r1} e \texttt{mn-perdas-10-r1}.\par}
 \end{minipage}%
 \hspace{\inter}%
 \begin{minipage}[t]{\trescol}
@@ -260,12 +260,12 @@ Tempo ramo mau (s)    & 9,5   & 9,8  & 10,2 & 11,1 & 14,6\\
 \end{minipage}\par}
 
 \sub{E4 — Controlo de congestionamento (Q4)}
-\figura[0.74\linewidth]{mn-cc.png}{Fig.~4. Taxa de envio sob NORM-CC (977 seg., 0\,\% perda, 3 rep.; 36/36 íntegras).}
+\figura[0.78\linewidth]{mn-cc.png}{Fig.~4. Taxa de envio com NORM-CC nos primeiros 30\,s (1\,MB = 977 segmentos, sem perdas; 3 repetições, 36/36 íntegras).}
 Com \textbf{NORM-CC}, o emissor ajusta o ritmo sem saturar filas (\destaque{0 NACK}, tráfego \destaque{1,0×}),
 concluindo nos recetores em \destaque{20,9\,s} (0,5\,Mbit/s), \destaque{12,2\,s} (1\,Mbit/s) e
 \destaque{8,35\,s} (2\,Mbit/s). \textbf{Porque demora o \emph{flush}?} Após os dados úteis (\destaque{8,30\,s} a 2\,Mbit/s),
-o emissor mantém sondagens \texttt{CMD(FLUSH)} durante \destaque{47,8\,s} (até \destaque{165\,s} a 0,5\,Mbit/s)
-espaçadas por múltiplos de $\mathrm{GRTT}$ ($K\cdot\mathrm{GRTT}$) antes de encerrar.
+o emissor repete \texttt{CMD(FLUSH)} 20 vezes, uma por $2\cdot\mathrm{GRTT}$ (RFC~5740), antes de encerrar: são
+\destaque{47,8\,s} com GRTT de 1,06\,s (até \destaque{165\,s} a 0,5\,Mbit/s).
 \end{minipage}
 
 % ================================================================== linha 3: conclusões, limitações, referências
@@ -292,14 +292,15 @@ espaçadas por múltiplos de $\mathrm{GRTT}$ ($K\cdot\mathrm{GRTT}$) antes de en
 \hspace{\inter}%
 \begin{minipage}[t]{\trescol}
 \seccao{7}{Referências}
-{\pequeno
-\begin{enumerate}[leftmargin=1.2em,itemsep=1mm,topsep=1mm]
+{\pequeno\RaggedRight
+\begin{enumerate}[label={\color{ubi}\textbf{\arabic*}},leftmargin=1.5em,labelsep=0.6em,itemsep=1mm,topsep=1mm]
   \item B. Adamson \emph{et al.}, \emph{NORM Transport Protocol}, IETF RFC~5740, 2009.
   \item B. Adamson \emph{et al.}, \emph{Multicast NACK Building Blocks}, RFC~5401, 2008.
   \item M. Watson \emph{et al.}, \emph{FEC Building Block}, RFC~5052, 2007; J.~Lacan \emph{et al.}, RFC~5510, 2009.
   \item J. Widmer, M. Handley, \emph{TFMCC}, IETF RFC~4654, 2006.
-  \item NRL, \emph{NORM Reference Implementation} (\texttt{ddad2f1}): \texttt{github.com/USNavalResearchLab/norm}.
-  \item B. Lantz \emph{et al.}, \emph{Mininet}, ACM HotNets, 2010; repo: \texttt{github.com/henriquelaia/tp2-redes-norm}.
+  \item NRL, \emph{NORM Reference Implementation} (\texttt{ddad2f1}), \texttt{github.com/USNavalResearchLab/norm}.
+  \item B. Lantz \emph{et al.}, \emph{Mininet}, ACM HotNets, 2010.
+  \item Repositório do trabalho: \texttt{github.com/henriquelaia/tp2-redes-norm}.
 \end{enumerate}\par}
 \end{minipage}
 \end{document}
