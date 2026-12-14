@@ -36,7 +36,7 @@ e cada experiência estuda um:
 
 ## 2. Os dois mecanismos, explicados
 
-### 2.1 FEC — Forward Error Corretion (Reed–Solomon, RFC 5510)
+### 2.1 FEC — Forward Error Correction (Reed–Solomon, RFC 5510)
 
 - O ficheiro (2 MB) é partido em **segmentos de 1024 bytes** (1954 segmentos) e os segmentos são
   agrupados em **blocos de k = 64** (31 blocos).
@@ -65,7 +65,7 @@ Quando um recetor deteta uma falta, **não envia o NACK logo**:
 1. Sorteia um tempo de espera aleatório entre 0 e **T_max = k × GRTT**.
    - **GRTT** = estimativa do tempo de ida e volta (RTT) do recetor mais lento do grupo; o emissor
      calcula-a e anuncia-a nos seus pacotes.
-   - **k** = *backoff fator*; por omissão k = 4. É o parâmetro `--backoff` dos nossos scripts.
+   - **k** = *backoff factor*; por omissão k = 4. É o parâmetro `--backoff` dos nossos scripts.
    - A distribuição é **exponencial** (não uniforme): faz com que, em média, um recetor dispare
      bem antes dos outros, mesmo com grupos muito grandes.
 2. O NACK é enviado em **multicast**, por isso **todos os outros recetores o ouvem**.
@@ -307,7 +307,7 @@ capturas, o modelo binomial e a interpretação.
 | Termo | Significado |
 |---|---|
 | NACK | *Negative ACK*: "falta-me isto" |
-| FEC | *Forward Error Corretion*: dados redundantes que permitem recuperar perdas sem reenviar |
+| FEC | *Forward Error Correction*: dados redundantes que permitem recuperar perdas sem reenviar |
 | Reed–Solomon | código FEC em que quaisquer k de n segmentos reconstroem o bloco |
 | Bloco / k | grupo de 64 segmentos de dados protegidos em conjunto |
 | a (`auto`) | segmentos de paridade enviados à partida por bloco |
