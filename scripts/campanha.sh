@@ -2,7 +2,7 @@
 # Corre uma série de experiências que varia UM parâmetro e gera os gráficos.
 #
 # Cenário principal (Mininet, topologia com ramo bom e ramo mau):
-#   scripts/campanha.sh mn-perdas | mn-fec | mn-supressao | mn-backoff | mn-atraso | mn-cc | mn-todas
+#   scripts/campanha.sh mn-perdas | mn-fec | mn-supressao | mn-backoff | mn-atraso | mn-cc | mn-ccfila | mn-todas
 # Cenário de controlo (rede única em Docker):
 #   scripts/campanha.sh perdas | fec | supressao | cc | todas
 #
@@ -45,6 +45,10 @@ mn_cc() {         # Controlo de congestionamento com ligações de largura de ba
   for l in 0.5 1 2; do M mn-cc-$l --perda-mau 0 --cc on --largura $l --tamanho 1000000; done
   G mn-cc largura "Largura de banda das ligações (Mbit/s)"
 }
+mn_ccfila() {     # NORM-CC com fila curta (50 pacotes): a fila enche, há perdas e a taxa tem de se ajustar
+  for l in 0.5 1 2; do M mn-ccfila-$l --perda-mau 0 --cc on --largura $l --fila 50; done
+  G mn-ccfila largura "Largura de banda das ligações (Mbit/s)"
+}
 
 # ---- Docker, rede única -----------------------------------------------------
 
@@ -66,8 +70,8 @@ cc() {         # Controlo de congestionamento: a taxa adapta-se ao gargalo?
 }
 
 case "${1:-}" in
-  mn-perdas|mn-fec|mn-supressao|mn-backoff|mn-atraso|mn-cc) "${1//-/_}";;
-  mn-todas) mn_perdas; mn_fec; mn_supressao; mn_backoff; mn_atraso; mn_cc;;
+  mn-perdas|mn-fec|mn-supressao|mn-backoff|mn-atraso|mn-cc|mn-ccfila) "${1//-/_}";;
+  mn-todas) mn_perdas; mn_fec; mn_supressao; mn_backoff; mn_atraso; mn_cc; mn_ccfila;;
   perdas|fec|supressao|cc) "$1";;
   todas) perdas; fec; supressao; cc;;
   *) sed -n '2,10p' "$0"; exit 1;;
