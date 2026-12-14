@@ -40,11 +40,8 @@ for ax, d, cor in ((eixos[0], com, COR), (eixos[1], sem, COR2)):
     ns = nacks(d)
     maus = [i + 1 for i, r in enumerate(par["ramos"].split(",")) if r == "mau"]
     ax.scatter([t for t, _ in ns], [rx for _, rx in ns], s=22, color=cor, zorder=3)
-    titulo = (f"k = {k:g}: {len(ns)} NACK" + (" — um por ciclo, os outros suprimidos" if k > 0
-              else " — todos os recetores pedem ao mesmo tempo"))
     titulo = ("Com supressão (k = 4)" if k > 0 else "Sem supressão (k = 0)")
     ax.set_title(titulo, fontsize=11, loc="left", color=TINTA, fontweight="bold")
-    # número grande no canto: é a mensagem principal do painel
     ax.text(1.0, 1.02, f"{len(ns)} NACK", transform=ax.transAxes, ha="right", va="bottom",
             fontsize=20, fontweight="bold", color=cor,
             bbox=dict(facecolor="white", edgecolor="none", pad=2))

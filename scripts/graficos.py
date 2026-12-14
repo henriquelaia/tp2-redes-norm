@@ -53,7 +53,6 @@ with open(f"/lab/{campanha}.csv", "w", newline="") as fh:
     w = csv.DictWriter(fh, fieldnames=list(linhas[0]))
     w.writeheader(); w.writerows(linhas)
 
-# Três medidas com escalas diferentes -> três painéis lado a lado, nunca dois eixos y.
 paineis = [("duracao_max_s", "Tempo até ao último recetor (s)"),
            ("sobrecarga", "Pacotes DATA enviados / mínimo necessário"),
            ("nacks_enviados_total", "NACK enviados (todos os recetores)")]
@@ -69,7 +68,6 @@ por_ramo = linhas[0]["duracao_bom_s"] is not None
 for ax, (k, titulo) in zip(eixos, paineis):
     topo_extra = 0
     if k == "duracao_max_s" and por_ramo:
-        # mesma medida para os dois ramos -> duas séries no mesmo eixo, com legenda
         titulo = "Tempo de entrega por ramo (s)" if CURTO else "Tempo até ao último recetor do ramo (s)"
         ax.plot(x, [l["duracao_bom_s"] for l in linhas], color=COR, linewidth=2, marker="o",
                 markersize=6, label="ramo bom")
