@@ -40,7 +40,7 @@ ax.plot(1.55, 3.25, marker="x", markersize=13, color=VERMELHO, mew=3, zorder=4)
 ax.text(1.2, y["Emissor"] + 0.2, "DATA seg. 5", ha="center", va="bottom", fontsize=9, color=TINTA)
 ax.text(1.72, 3.25, "perdido na ligação\npartilhada", ha="left", va="center", fontsize=8, color=VERMELHO)
 
-# 2. cada receptor detecta a falta e sorteia uma espera aleatória (exponencial, até k·GRTT)
+# 2. cada receptor sorteia uma espera até k·GRTT
 t_det = 3.0
 esperas = {"rx9": 1.6, "rx10": 3.9, "rx11": 5.4}
 fim_max = t_det + 6.0
@@ -63,7 +63,7 @@ ax.annotate("", xy=(fim_max, y["rx11"] - 0.22), xytext=(t_det, y["rx11"] - 0.22)
             arrowprops=dict(arrowstyle="<->", color=CINZA, lw=0.8))
 ax.text(fim_max, y["rx11"] - 0.33, "k·GRTT (k = 4 por omissão)", ha="right", va="top", fontsize=8, color=CINZA)
 
-# 3. rx9 acaba primeiro e envia o NACK em multicast: chega ao emissor e aos outros receptores
+# 3. NACK do rx9 em multicast
 t_nack = t_det + esperas["rx9"]
 seta(t_nack, y["rx9"], t_nack + 0.62, y["Emissor"], LARANJA, lw=2)
 seta(t_nack, y["rx9"], t_nack + 0.25, y["rx10"] + 0.15, LARANJA, lw=2)
@@ -71,7 +71,7 @@ seta(t_nack, y["rx9"], t_nack + 0.25, y["rx11"] + 0.15, LARANJA, lw=2)
 ax.text(t_nack - 0.1, y["rx9"] + 0.42, "NACK (multicast)", ha="right", va="center", fontsize=9,
         color=LARANJA, fontweight="bold")
 
-# 4. o emissor responde com UM segmento de paridade, que repara os três
+# 4. um segmento de paridade repara os três
 t_par = t_nack + 1.6
 for r in ("rx9", "rx10", "rx11"):
     seta(t_par, y["Emissor"], t_par + 0.7, y[r] + 0.15, VERDE, lw=1.8)
