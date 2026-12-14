@@ -45,14 +45,14 @@
 % E2: tempo de entrega e NACK em função da paridade proativa
 \newcommand{\figFec}{%
 \begin{tikzpicture}
-  \begin{axis}[grafico,name=a,width=150mm,height=60mm,xmin=-1,xmax=17,ymin=0,ymax=16,
+  \begin{axis}[grafico,name=a,width=150mm,height=52mm,xmin=-1,xmax=17,ymin=0,ymax=16,
       xtick={0,4,8,12,16},ytick={0,5,10,15},
       xlabel={Paridade proativa, $a$},title={Tempo de entrega (s)},
       legend pos=south west,legend columns=2]
     \serie{mau}{mn-fec}{t_mau}\addlegendentry{ramo mau}
     \serie{bom}{mn-fec}{t_bom}\addlegendentry{ramo bom}
   \end{axis}
-  \begin{axis}[grafico,at={(a.south east)},anchor=south west,xshift=38mm,width=150mm,height=60mm,
+  \begin{axis}[grafico,at={(a.south east)},anchor=south west,xshift=38mm,width=150mm,height=52mm,
       xmin=-1,xmax=17,ymin=0,ymax=10.5,xtick={0,4,8,12,16},ytick={0,5,10},
       xlabel={Paridade proativa, $a$},title={NACK por execução}]
     \serie{neutro}{mn-fec}{nack}
@@ -77,7 +77,7 @@
 % E4: taxa de envio do emissor com NORM-CC (registo do emissor, intervalos de 0,5 s), fila de 50 pacotes
 \newcommand{\figCC}{%
 \begin{tikzpicture}
-  \begin{axis}[grafico,width=350mm,height=64mm,xmin=0,xmax=42,ymin=0,ymax=3.2,
+  \begin{axis}[grafico,width=350mm,height=50mm,xmin=0,xmax=42,ymin=0,ymax=3.2,
       xtick={0,10,...,40},ytick={0,1,2,3},
       xlabel={Tempo desde o primeiro \texttt{DATA} (s)},title={Taxa de envio (Mbit/s)},
       legend style={at={(1,1.05)},anchor=north east},
