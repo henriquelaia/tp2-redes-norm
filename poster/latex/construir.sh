@@ -1,8 +1,12 @@
 #!/usr/bin/env bash
-# Gera poster/latex/poster.pdf: copia as figuras do póster e compila com o tectonic.
-#   (as figuras vêm de scripts/figuras_poster.sh, que precisa do Docker)
+# Gera poster/latex/poster.pdf (A2 vertical): extrai os dados das figuras de resultados/ e compila com o tectonic.
+#   As figuras são desenhadas pelo LaTeX (pgfplots, figuras.tex) a partir de dados/*.dat.
+#   poster.tex está desenhado à escala A0; a2.tex reduz o resultado para A2 (mesma proporção, metade).
 set -euo pipefail
 cd "$(dirname "$0")"
-cp ../../resultados/poster/*.png img/
-tectonic --keep-logs poster.tex
-echo "-> poster/latex/poster.pdf"
+python3 ../../scripts/dados_poster.py
+mkdir -p build
+tectonic --keep-logs --outdir build poster.tex
+tectonic --outdir build a2.tex
+cp build/a2.pdf poster.pdf
+echo "-> poster/latex/poster.pdf (A2)"

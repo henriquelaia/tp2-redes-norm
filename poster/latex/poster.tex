@@ -1,12 +1,14 @@
-% Póster A0 (841 x 1189 mm, vertical), como pede o regulamento dos pósteres da UBI.
-% A letra está dimensionada para se ler também impresso em A2 (metade): nada abaixo de 24 pt.
-% Compilar: poster/latex/construir.sh  (copia as figuras de resultados/poster/ e corre o tectonic)
+% Póster A2 vertical (420 x 594 mm). Este ficheiro está desenhado à escala A0 (841 x 1189 mm) e o
+% construir.sh reduz o PDF para metade (a2.tex): o texto corrido tem 40 pt aqui, 20 pt no papel;
+% legendas e eixos dos gráficos 15 pt no papel; só as referências ficam a 12,5 pt.
+% Compilar: poster/latex/construir.sh  (extrai os dados das figuras, compila e reduz para A2)
 \documentclass{article}
 \usepackage[paperwidth=841mm,paperheight=1189mm,margin=0mm]{geometry}
 \usepackage[portuguese]{babel}
 \usepackage{libertinus}
-\usepackage{graphicx,xcolor,tikz,array,booktabs,enumitem,ragged2e}
+\usepackage{graphicx,xcolor,tikz,pgfplots,array,booktabs,enumitem,ragged2e}
 \usetikzlibrary{positioning,arrows.meta,calc}
+\usepgfplotslibrary{groupplots}
 \graphicspath{{img/}}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
@@ -19,28 +21,22 @@
 \definecolor{linha}{HTML}{C9CED8}
 \color{tinta}
 
-% tamanhos (pt) pensados para o póster se ler também impresso em A2 (metade): 30 pt -> 15 pt
-\newcommand{\corpo}{\fontsize{30}{38}\selectfont}
-\newcommand{\pequeno}{\fontsize{26}{32.5}\selectfont}
-\newcommand{\legenda}{\fontsize{24}{30}\selectfont}
+% tamanhos (pt) à escala A0; no papel (A2) ficam a metade: 40 -> 20 pt
+\newcommand{\corpo}{\fontsize{40}{49}\selectfont}
+\newcommand{\pequeno}{\fontsize{34}{42}\selectfont}
+\newcommand{\legenda}{\fontsize{30}{37}\selectfont}
+\newcommand{\rodape}{\fontsize{25}{31}\selectfont}
 
 % título de secção: número e nome em versaletes, filete fino por baixo
 \newcommand{\seccao}[2]{%
-  \par\vspace{4mm}%
-  {\fontsize{44}{50}\selectfont\color{ubi}\textbf{#1}\enspace\textsc{#2}\par}%
-  \vspace{3mm}{\color{ubi}\rule{\linewidth}{1.8pt}}\par\vspace{4mm}}
-\newcommand{\sub}[1]{\par\vspace{4mm}{\fontsize{34}{40}\selectfont\color{ubi}\textbf{#1}\par}\vspace{2.5mm}}
-\newcommand{\figura}[3][\linewidth]{% largura, ficheiro, legenda
-  \par\vspace{3mm}\includegraphics[width=#1]{#2}\par\vspace{1mm}%
-  {\legenda\color{cinza}#3\par}\vspace{2mm}}
-\newcommand{\destaque}[1]{\textbf{\color{ubi}#1}}
-% resposta a uma pergunta: rótulo, número em grande e uma frase, numa caixa de fundo claro
-\newlength{\caixa}
-\newcommand{\resposta}[3]{{\setlength{\fboxsep}{6mm}\colorbox{ubi!7}{\begin{minipage}[t][62mm][t]{\dimexpr\caixa-12mm\relax}
-  {\pequeno\color{azul}\textbf{#1}\par}\vspace{1mm}
-  {\fontsize{72}{74}\selectfont\color{ubi}\textbf{#2}\par}\vspace{2.5mm}
-  {\pequeno\RaggedRight #3\par}
-\end{minipage}}}}
+  \par\vspace{3mm}%
+  {\fontsize{54}{60}\selectfont\color{ubi}\textbf{#1}\enspace\textsc{#2}\par}%
+  \vspace{2mm}{\color{ubi}\rule{\linewidth}{1.8pt}}\par\vspace{3mm}}
+\newcommand{\sub}[1]{\par\vspace{3mm}{\fontsize{44}{50}\selectfont\color{ubi}\textbf{#1}\par}\vspace{2.5mm}}
+\newcommand{\leg}[1]{{\legenda\color{cinza}#1\par}}
+\newcommand{\figura}[2]{% figura (pgfplots), legenda
+  \par\vspace{4mm}{\centering #1\par}\vspace{1mm}%
+  {\legenda\color{cinza}#2\par}\vspace{1mm}}
 % tipos de mensagem: azul = enviada pelo emissor, laranja = enviada pelos recetores
 \newcommand{\msgE}[1]{\textcolor{ubi}{\texttt{\textbf{#1}}}}
 \newcommand{\msgR}[1]{\textcolor{laranja}{\texttt{\textbf{#1}}}}
@@ -48,12 +44,17 @@
 \thickmuskip=3mu plus 1mu   % menos espaço à volta do «=» nas fórmulas em linha
 \setlist{leftmargin=1.1em,itemsep=3mm,topsep=2mm,parsep=0pt,label={\color{ubi}\textbullet}}
 
-\newlength{\margem}\setlength{\margem}{30mm}
-\newlength{\inter}\setlength{\inter}{24mm}
+\newlength{\margem}\setlength{\margem}{26mm}
+\newlength{\inter}\setlength{\inter}{20mm}
 \newlength{\trescol}\setlength{\trescol}{\dimexpr(841mm-2\margem-2\inter)/3\relax}
 \newlength{\duascol}\setlength{\duascol}{\dimexpr(841mm-2\margem-\inter)/2\relax}
+\newlength{\esq}\setlength{\esq}{300mm}
+\newlength{\dir}\setlength{\dir}{\dimexpr841mm-2\margem-\inter-\esq\relax}
 \newlength{\tudo}\setlength{\tudo}{\dimexpr841mm-2\margem\relax}
-\setlength{\caixa}{\dimexpr(\tudo-3\inter)/4\relax}
+
+% totais das evidências em resultados/ (scripts/dados_poster.py escreve-os)
+\input{dados/totais.tex}
+\input{figuras.tex}
 
 \begin{document}
 \corpo
@@ -78,218 +79,216 @@
     at ([xshift=28mm,yshift=-4mm]logo.east) {%
     {\fontsize{84}{92}\selectfont\textbf{NORM: multicast fiável por NACK}\par}
     \vspace{4mm}
-    {\fontsize{36}{45}\selectfont FEC, supressão de NACK e controlo de congestionamento\\
-     medidos na implementação de referência (RFC~5740)\par}
+    {\fontsize{36}{45}\selectfont \emph{NACK-Oriented Reliable Multicast} (RFC~5740): FEC, supressão de NACK e\\
+     controlo de congestionamento medidos na implementação de referência\par}
     \vspace{5mm}
-    {\fontsize{32}{38}\selectfont\textbf{Henrique Laia\quad·\quad Alexandre Santos\quad·\quad Daniel Basílio}\par}
+    {\fontsize{32}{38}\selectfont\textbf{Henrique Laia\qquad Alexandre Santos\qquad Daniel Basílio}\par}
     \vspace{3mm}
-    {\fontsize{26}{32}\selectfont Departamento de Informática, Universidade da Beira Interior\quad·\quad Trabalho Prático~2, dezembro de 2026\par}};
+    {\fontsize{28}{34}\selectfont Departamento de Informática, Universidade da Beira Interior. Trabalho Prático~2, dezembro de 2026\par}};
 \end{tikzpicture}
 \vspace*{97mm}
 
 \hspace*{\margem}%
-% ================================================================== linha 1: introdução | como funciona
-\begin{minipage}[t]{\trescol}
+% ================================================================== linha 1: introdução e metodologia | como funciona
+\begin{minipage}[t]{\esq}
 \seccao{1}{Introdução e objetivos}
-\textbf{O problema.} Em IP \emph{multicast} um emissor serve muitos recetores. Se cada um
-confirmar ou pedir retransmissões por si, o retorno cresce com o grupo: é a
-\textbf{implosão de \emph{feedback}}.
+\textbf{O problema.} Em IP \emph{multicast} um emissor serve muitos recetores. Se cada um confirmar
+o que recebe, o tráfego de retorno cresce com o grupo [1,\,2].
 
-\par\vspace{4mm}
-\textbf{A resposta do NORM (RFC~5740).} Só fala quem perde: \textbf{NACK seletivos},
-reparação com \textbf{FEC}, \textbf{supressão} dos pedidos repetidos e
-\textbf{controlo de congestionamento}.
+\par\vspace{3mm}
+\textbf{O NORM} (sobre UDP) faz o contrário: os recetores só falam quando perdem (NACK) e o emissor
+repara com códigos de correção de erros (FEC).
 
-\begin{itemize}[itemsep=1.5mm,topsep=4mm]
-  \item \textbf{Q1} O ficheiro chega íntegro? A que custo?
-  \item \textbf{Q2} Enviar paridade à partida compensa?
-  \item \textbf{Q3} Os NACK crescem com o grupo?
-  \item \textbf{Q4} A taxa adapta-se à ligação?
-\end{itemize}
+\par\vspace{3mm}
+\textbf{Objetivos.} Medir, na implementação de referência, a fiabilidade com perdas, a FEC proativa,
+a supressão de NACK e o controlo de congestionamento.
 
-\vspace{3mm}
-\seccao{3}{Metodologia}
+\seccao{2}{Metodologia}
 {\pequeno
-\begin{itemize}[itemsep=2mm,topsep=0mm]
-  \item Implementação de referência do NRL (\texttt{norm}, \texttt{ddad2f1}), \textbf{sem mudar o
-        protocolo}. Nosso: cenário, automação, métricas e análise.
-  \item Mininet em Docker (Fig.~2). Perda e atraso com \texttt{netem} na ligação s1–s3:
-        \textbf{as mesmas perdas} para todo o ramo mau.
-  \item Ficheiro de 2\,MB (1954 segmentos) a 2\,Mbit/s; FEC 64 + até 32; 5 execuções por ponto
-        (E6: 10; E4: 3).
-  \item \textbf{Medimos} a integridade (SHA-256), o tempo de entrega por ramo, os \texttt{DATA}
-        enviados ÷ mínimo e os NACK (\emph{trace} do \texttt{norm}).
+\begin{itemize}[itemsep=1.5mm,topsep=0mm]
+  \item \texttt{norm} do NRL [5], sem alterações; topologia, automação das \nexec\ execuções e
+        análise do grupo.
+  \item Mininet [6] em Docker (Fig.~2); perda e atraso com \texttt{netem}.
+  \item Ficheiro de 2\,MB a 2\,Mbit/s; blocos de 64 segmentos e até 32 de paridade; 5 execuções por
+        ponto (10 no atraso, 3 em 4.4).
+  \item Dos registos e de capturas: integridade (SHA-256), tempo de entrega, \texttt{DATA}
+        enviados e NACK.
 \end{itemize}\par}
 \end{minipage}%
 \hspace{\inter}%
-\begin{minipage}[t]{\dimexpr2\trescol+\inter\relax}
-\seccao{2}{Arquitetura, mecanismos e mensagens}
-O emissor parte o ficheiro em \textbf{blocos de 64 segmentos} e calcula até 32 de \textbf{paridade}
-(Reed–Solomon). \emph{Quaisquer} 64 reconstroem o bloco: um segmento de paridade repara perdas
-\emph{diferentes} em recetores diferentes.
+\begin{minipage}[t]{\dir}
+\seccao{3}{Mecanismos e mensagens}
+O emissor parte o ficheiro em blocos de 64 segmentos e calcula até 32 de paridade por bloco
+(Reed–Solomon [3]). Um bloco de $k$ segmentos reconstrói-se com quaisquer $k$: a mesma paridade
+repara perdas diferentes em cada recetor.
 
 \par\vspace{4mm}
-% ciclo de reparação: o tempo corre da esquerda para a direita, uma linha por nó (medidas em mm)
-\begin{tikzpicture}[x=1mm,y=1mm,font=\pequeno,
-    no/.style={draw=ubi,line width=1.6pt,fill=white,minimum width=64mm,minimum height=15mm,inner sep=0},
-    passo/.style={anchor=north,align=center,text width=104mm,inner sep=0},
-    num/.style={circle,fill=ubi,text=white,font=\pequeno\bfseries,inner sep=1.2mm},
-    dados/.style={azul,line width=2.6pt}, ponto/.style={circle,fill=#1,inner sep=1.6mm}]
-  % nós e linhas do tempo
-  \foreach \y/\n in {98/emissor,70/{rx1 (ramo bom)},42/{rx3 (ramo mau)},14/{rx4 (ramo mau)}} {
+% ciclo de reparação: o tempo corre da esquerda para a direita, uma linha por nó
+\begin{tikzpicture}[x=0.915mm,y=0.85mm,font=\pequeno,
+    no/.style={draw=ubi,line width=1.8pt,fill=white,minimum width=58mm,minimum height=16mm,inner sep=0},
+    passo/.style={anchor=north,align=center,text width=104mm,inner sep=0,font=\legenda},
+    dados/.style={azul,line width=3pt}, ponto/.style={circle,fill=#1,inner sep=1.9mm}]
+  \foreach \y/\n in {98/emissor,70/{rx1 (bom)},42/{rx3 (mau)},14/{rx4 (mau)}} {
     \node[no,anchor=west] at (0,\y) {\n};
-    \draw[linha,line width=1.6pt] (66,\y) -- (510,\y);
+    \draw[linha,line width=1.8pt] (70,\y) -- (510,\y);
   }
-  \draw[cinza,line width=1.4pt,-{Latex[length=5mm]}] (66,-2) -- (510,-2) node[pos=0.94,below=0.5mm,text=cinza,font=\legenda] {tempo};
+  \draw[cinza,line width=1.6pt,-{Latex[length=6mm]}] (70,-3) -- (510,-3) node[pos=0.94,below=0.5mm,text=cinza,font=\legenda] {tempo};
   % 1: o bloco sai; um segmento perde-se na ligação do ramo mau
-  \node[anchor=west,text=azul,font=\legenda] at (83,84) {\texttt{DATA}};
+  \node[anchor=west,text=azul,font=\legenda] at (84,84) {\texttt{DATA}};
   \draw[dados] (78,98) -- (93,14);   \foreach \p in {(83,70),(88,42),(93,14)} \node[ponto=azul] at \p {};
-  \draw[dados] (112,98) -- (119.5,56); \node[ponto=azul] at (117,70) {};
-  \draw[red!75!black,line width=3pt] (115.5,52) -- (123.5,60) (115.5,60) -- (123.5,52);
-  \node[anchor=west,text=red!75!black,font=\legenda] at (126,56) {perdido};
-  \draw[dados] (152,98) -- (167,14);  \foreach \p in {(157,70),(162,42),(167,14)} \node[ponto=azul] at \p {};
-  \node[anchor=west,text=azul,font=\legenda] at (158,84) {fim do bloco};
+  \draw[dados] (116,98) -- (123.5,56); \node[ponto=azul] at (121,70) {};
+  \draw[red!75!black,line width=3.4pt] (119,51.5) -- (128,60.5) (119,60.5) -- (128,51.5);
+  \node[anchor=west,text=red!75!black,font=\legenda] at (129,49) {perdido};
   % 2: cada recetor que perdeu espera um tempo sorteado
-  \fill[cinza!45] (162,38) rectangle (262,46);
-  \fill[cinza!45] (167,10) rectangle (294,18);
-  \draw[cinza,line width=1.4pt,dashed] (294,10) rectangle (345,18);
+  \fill[cinza!45] (170,37.5) rectangle (262,46.5);
+  \fill[cinza!45] (170,9.5) rectangle (294,18.5);
+  \draw[cinza,line width=1.6pt,dashed] (294,9.5) rectangle (345,18.5);
   % 3: o primeiro NACK vai para todos; o outro recetor ouve-o e desiste
-  \draw[laranja,line width=3pt,-{Latex[length=6mm]}] (262,42) -- (284,98);
-  \draw[laranja,line width=3pt,-{Latex[length=6mm]}] (262,42) -- (294,15);
-  \node[anchor=west,text=laranja,font=\pequeno\bfseries] at (276,66) {NACK};
-  \draw[red!75!black,line width=3pt] (290,9) -- (298,19) (290,19) -- (298,9);
-  \node[anchor=west,text=red!75!black,font=\legenda] at (349,14) {suprimido};
+  \draw[laranja,line width=3.4pt,-{Latex[length=7mm]}] (262,42) -- (284,98);
+  \draw[laranja,line width=3.4pt,-{Latex[length=7mm]}] (262,42) -- (294,15);
+  \node[anchor=west,text=laranja,font=\pequeno\bfseries] at (277,66) {NACK};
+  \draw[red!75!black,line width=3.4pt] (289.5,9) -- (298.5,19) (289.5,19) -- (298.5,9);
+  \node[anchor=west,text=red!75!black,font=\legenda] at (300,27) {suprimido};
   % 4: o emissor junta os pedidos e envia paridade, que serve os dois
-  \fill[ubi!12] (284,92) rectangle (408,104);
-  \node[font=\legenda,text=ubi] at (346,98) {junta os NACK: $(K+1)\cdot$GRTT};
-  \draw[green!45!black,line width=3pt] (408,98) -- (423,14);
+  \fill[ubi!12] (284,91) rectangle (408,105);
+  \node[font=\legenda,text=ubi] at (346,98) {junta: $(K+1)\cdot$GRTT};
+  \draw[green!45!black,line width=3.4pt] (408,98) -- (423,14);
   \foreach \p in {(413,70),(418,42),(423,14)} \node[ponto=green!45!black] at \p {};
-  \node[anchor=west,text=green!45!black,font=\pequeno\bfseries] at (420,84) {paridade};
-  \node[anchor=west,text=green!45!black,font=\legenda] at (428,42) {bloco completo};
-  \node[anchor=west,text=green!45!black,font=\legenda] at (433,14) {bloco completo};
+  \node[anchor=west,text=green!45!black,font=\pequeno\bfseries] at (421,84) {paridade};
+  \node[anchor=west,text=green!45!black,font=\legenda] at (430,28) {bloco completo};
   % o que acontece em cada passo
-  \node[passo] at (118,134) {\tikz[baseline=(n.base)]\node[num](n){1}; \textbf{Envia o bloco}\\um \texttt{DATA} perde-se};
-  \node[passo] at (226,134) {\tikz[baseline=(n.base)]\node[num](n){2}; \textbf{Espera aleatória}\\até $K\cdot$GRTT ($K=4$)};
-  \node[passo] at (336,134) {\tikz[baseline=(n.base)]\node[num](n){3}; \textbf{Um só NACK}\\quem o ouve cala-se};
-  \node[passo] at (452,134) {\tikz[baseline=(n.base)]\node[num](n){4}; \textbf{Paridade nova}\\repara os dois};
+  \node[passo] at (112,141) {\textbf{(1) Envio}\\um \texttt{DATA} perde-se};
+  \node[passo] at (224,141) {\textbf{(2) Espera aleatória}\\até $K\cdot$GRTT ($K=4$)};
+  \node[passo] at (338,141) {\textbf{(3) Um só NACK}\\os outros calam-se};
+  \node[passo] at (455,141) {\textbf{(4) Paridade}\\repara os dois};
 \end{tikzpicture}
-
 \par\vspace{2mm}
-{\legenda\color{cinza}Fig.~1. Um ciclo de reparação (esquema). O emissor só reenvia originais se a paridade não chegar
-ou faltar um bloco inteiro; no fim dos dados repete \texttt{CMD(FLUSH)} para revelar perdas na cauda.\par}
+\leg{Fig.~1. Ciclo de reparação (esquema, fora de escala). GRTT: maior tempo de ida e volta do grupo; $K$: fator
+de espera. Os originais só são reenviados se a paridade do bloco se esgotar [1, §5.4.2].}
 
 \par\vspace{5mm}
-\begin{minipage}[c]{258mm}\pequeno
-\textbf{\color{ubi}Mensagens} (\textcolor{ubi}{\textbf{emissor}}, \textcolor{laranja}{\textbf{recetor}})
+\begin{minipage}[c]{232mm}\pequeno
+\textbf{\color{ubi}Mensagens} do \textcolor{ubi}{\textbf{emissor}} e dos \textcolor{laranja}{\textbf{recetores}}
 \par\vspace{2mm}
-\begin{tabular}{@{}l@{\hspace{5mm}}l@{}}
-\msgE{INFO}       & metadados do objeto, antes dos dados\\
-\msgE{DATA}       & segmentos originais ou de paridade FEC\\
-\msgE{CMD(FLUSH)} & fim do envio; força os NACK em falta\\
-\msgE{CMD(CC)}    & sondagem de GRTT e perdas (NORM-CC)\\
-\msgR{NACK}       & pedido seletivo de paridade, por bloco\\
-\msgR{ACK}        & resposta à sondagem do NORM-CC\\
+\begin{tabular}{@{}l@{\hspace{4mm}}l@{}}
+\msgE{INFO}       & nome do ficheiro\\
+\msgE{DATA}       & originais ou paridade\\
+\msgE{CMD(FLUSH)} & fim dos dados\\
+\msgE{CMD(CC)}    & sondagem do GRTT, taxa\\
+\msgR{NACK}       & pedido de paridade\\
+\msgR{ACK}        & resposta ao \texttt{CMD(CC)}\\
 \end{tabular}
-\par\vspace{2mm}{\legenda\color{cinza}Vistas no Wireshark em \texttt{mn-cc-2-r1} e \texttt{mn-perdas-10-r1}.\par}
 \end{minipage}\hfill
-\begin{minipage}[c]{236mm}
-\begin{tikzpicture}[x=10.4mm,y=7.6mm,
-    no/.style={draw=ubi,line width=1.6pt,fill=white,minimum width=32mm,minimum height=13mm,font=\pequeno},
-    sw/.style={draw=ubi,line width=1.6pt,fill=ubi!8,circle,minimum size=15mm,inner sep=0,font=\pequeno}]
+\begin{minipage}[c]{226mm}
+\begin{tikzpicture}[x=9.2mm,y=6.6mm,
+    no/.style={draw=ubi,line width=1.8pt,fill=white,minimum width=36mm,minimum height=15mm,font=\pequeno},
+    sw/.style={draw=ubi,line width=1.8pt,fill=ubi!8,circle,minimum size=17mm,inner sep=0,font=\pequeno}]
   \node[no] (tx) at (0,0) {emissor};
   \node[sw] (s1) at (6.2,0) {s1};
   \node[sw] (s2) at (12.6,3.4) {s2};
   \node[sw] (s3) at (12.6,-3.4) {s3};
   \node[no] (r1) at (19.2,5.0) {rx1};  \node[no] (r2) at (19.2,1.8) {rx2};
   \node[no] (r3) at (19.2,-1.8) {rx3}; \node[no] (r4) at (19.2,-5.0) {rx4};
-  \draw[line width=1.6pt] (tx)--(s1) (s2)--(r1) (s2)--(r2) (s3)--(r3) (s3)--(r4);
-  \draw[line width=3pt,azul] (s1)--(s2) node[midway,above left=0mm,font=\pequeno,align=right] {\textbf{ramo bom}\\5\,ms, 0\,\%};
-  \draw[line width=3pt,laranja] (s1)--(s3) node[midway,below left=0mm,font=\pequeno,align=right] {\textbf{ramo mau}\\50\,ms, $p$\,\%};
+  \draw[line width=1.8pt] (tx)--(s1) (s2)--(r1) (s2)--(r2) (s3)--(r3) (s3)--(r4);
+  \draw[line width=3.4pt,azul] (s1)--(s2) node[midway,above left=0mm,font=\legenda,align=right] {\textbf{ramo bom}\\5\,ms, 0\,\%};
+  \draw[line width=3.4pt,laranja] (s1)--(s3) node[midway,below left=0mm,font=\legenda,align=right] {\textbf{ramo mau}\\50\,ms, $p$\,\%};
 \end{tikzpicture}
-\par\vspace{1mm}{\legenda\color{cinza}Fig.~2. Cenário no Mininet (na E3, até 8 recetores por ramo).\par}
+\par\vspace{1mm}\leg{Fig.~2. Topologia (s: comutadores; $p$: perda).}
 \end{minipage}
 \end{minipage}
 
-% ================================================================== linha 3: resultados, duas colunas
+% ================================================================== resultados, duas colunas
 \vspace{3mm}
 \hspace*{\margem}\begin{minipage}{\tudo}\seccao{4}{Resultados e discussão}\end{minipage}
 \vspace{-5mm}
 
 \hspace*{\margem}%
 \begin{minipage}[t]{\duascol}
-\sub{E1 — Fiabilidade e custo com perdas (Q1)}
-\destaque{120 de 120} receções íntegras, até 30\,\% de perdas. O custo cresce com a perda
-(\destaque{1,47×} de pacotes com 30\,\%) e o ramo sem perdas só atrasa 2,2\,s.
-\figura{e1-perdas.png}{Fig.~3. Perda só no ramo mau; média de 5 execuções, barra = mínimo–máximo.}
+\sub{4.1\enspace Perdas e atraso no ramo mau}
+Até 30\,\% de perdas as 120 receções chegaram íntegras; a 30\,\% o emissor enviou
+1,47 vezes o ficheiro (mínimo: 1,43). Com 200\,ms de atraso o GRTT duplica e o ramo mau demora mais 6\,s.
+\figura{\figPerdas}{Fig.~3. Ramo mau: (a) perda; (b) atraso, com 10\,\% de perda. Barra: mínimo e máximo.}
 
-\sub{E6 — Recetores com atrasos diferentes}
-\begin{minipage}[c]{0.49\linewidth}
-\includegraphics[width=\linewidth]{e6-atraso.png}
+\sub{4.2\enspace Supressão de NACK}
+No ramo mau todos perdem os mesmos pacotes. Com espera aleatória ($K=4$) o primeiro NACK suprime
+os outros: com 1 a 8 recetores há 5,8 a 7,4 NACK por execução. Sem espera ($K=0$) pedem todos.
+\figura{\figCaptura}{Fig.~4. Cada ponto é um NACK na captura (8 recetores, 5\,\% de perdas); na vertical, o recetor.}
+\vspace{1mm}
+\begin{minipage}[c]{0.50\linewidth}\pequeno\centering
+\begin{tabular}{@{}cccc@{}}
+\toprule
+$K$ & enviados & suprimidos & tempo (s)\\
+\midrule
+0 & 187,2 & 0    & 9,5\\
+1 & 14,4  & 88,4 & 9,8\\
+2 & 10,2  & 69,8 & 10,2\\
+4 & 6,4   & 43,2 & 11,1\\
+8 & 4,4   & 30,8 & 14,6\\
+\bottomrule
+\end{tabular}
 \end{minipage}\hfill
-\begin{minipage}[c]{0.48\linewidth}\RaggedRight
-Até 100\,ms o tempo quase não muda: o GRTT anunciado (0,2\,s) já é maior do que o RTT. Com 200\,ms
-sobe para 0,42\,s e o ramo mau fica \destaque{6\,s mais lento}. O ramo bom não sofre.
-\par\vspace{2mm}{\legenda\color{cinza}Fig.~4. 10\,\% de perda no ramo mau; 10 execuções.\par}
+\begin{minipage}[c]{0.46\linewidth}\RaggedRight
+\leg{Tabela~1. NACK e tempo de entrega no ramo mau por fator de espera $K$ (8 recetores, 5
+execuções). Com $K=4$, o valor recomendado, há 97\,\% menos NACK do que sem espera e a entrega
+demora mais 1,6\,s.}
 \end{minipage}
-
-\sub{E2 — FEC: paridade proativa (Q2)}
-Com \texttt{auto}\,$=a$ o emissor envia $a$ segmentos de paridade por bloco antes de qualquer NACK.
-Com \destaque{$a=12$} o ramo mau passa de 13,4 para \destaque{9,9\,s} ($-26$\,\%) por 7\,\% mais
-tráfego; com $a=16$ a paridade a mais atrasa o ramo bom.
-\figura{e2-fec.png}{Fig.~5. 10\,\% de perda no ramo mau; média de 5 execuções, barra = mínimo–máximo.}
 \end{minipage}%
 \hspace{\inter}%
 \begin{minipage}[t]{\duascol}
-\sub{E3 — Supressão de NACK (Q3)}
-Os recetores do ramo mau perdem os mesmos pacotes. Com a espera aleatória só um pede: de 1 a 8
-recetores, os NACK enviados ficam entre \destaque{5,8 e 7,4}. Sem ela pedem todos.
-\figura{e3-captura.png}{Fig.~6. NACK capturados com \texttt{tcpdump}: 8 recetores, 5\,\% de perdas, uma execução (média de 5: 6,4 e 187).}
-\begin{minipage}[c]{0.49\linewidth}
-\includegraphics[width=\linewidth]{e3-backoff.png}
-\end{minipage}\hfill
-\begin{minipage}[c]{0.48\linewidth}\RaggedRight
-\destaque{97\,\% menos NACK} com $K=4$ (187 $\to$ 6,4). Mais espera suprime mais, mas atrasa
-a reparação: é um compromisso.
-\par\vspace{2mm}{\legenda\color{cinza}Fig.~7. Fator de espera $K$; 8 recetores, 5 execuções.\par}
+\sub{4.3\enspace FEC: paridade proativa}
+Com $a=12$ segmentos de paridade por bloco enviados à partida, o ramo mau passa de 13,4 para
+9,9\,s e os NACK de 7,6 para 1,0, com 7\,\% mais tráfego. O ramo bom atrasa 0,9\,s.
+\figura{\figFec}{Fig.~5. Paridade proativa $a$, com 10\,\% de perda. Média de 5 execuções.}
+
+\sub{4.4\enspace Controlo de congestionamento}
+Em \emph{slow start} o emissor envia ao dobro do débito que os recetores medem; depois da primeira
+perda segue a equação do TCP [1,\,4]. Com filas de 50 pacotes perde, recua e ocupa 94–98\,\% da
+ligação. Com a fila por omissão (1000 pacotes) nunca perde e fica ao dobro.
+\figura{\figCC}{Fig.~6. Taxa de envio com NORM-CC e filas de 50 pacotes (registo do emissor).}
 \end{minipage}
 
-\sub{E4 — Controlo de congestionamento (Q4)}
-\figura{mn-cc.png}{Fig.~8. Taxa de envio com NORM-CC nos primeiros 30\,s (1\,MB, sem perdas; 3 execuções).}
-A taxa segue a largura de banda da ligação sem perdas (\destaque{0 NACK}): 1\,MB chega em 20,9, 12,2 e
-\destaque{8,35\,s}. No fim, o emissor repete \texttt{CMD(FLUSH)} 20 vezes, uma por $2\cdot$GRTT
-(RFC~5740): mais \destaque{47,8\,s} até sair (165\,s a 0,5\,Mbit/s).
-\end{minipage}
-
-% ================================================================== linha 4: conclusões em números
+% ================================================================== conclusões
+\vspace{6mm}
 \hspace*{\margem}\begin{minipage}{\tudo}\seccao{5}{Conclusões}\end{minipage}
 \vspace{-1mm}
 
 \hspace*{\margem}%
-\resposta{Q1 · Fiabilidade}{120/120}{íntegras até 30\,\% de perdas; custa até 1,47× de tráfego.}%
-\hspace{\inter}%
-\resposta{Q2 · FEC proativa}{−26\,\%}{de tempo no ramo mau com $a=12$; em excesso atrasa o ramo bom.}%
-\hspace{\inter}%
-\resposta{Q3 · Supressão}{−97\,\%}{de NACK com a espera aleatória: 187 $\to$ 6,4 com 8 recetores.}%
-\hspace{\inter}%
-\resposta{Q4 · Congestionamento}{0 NACK}{com NORM-CC, mas o \emph{flush} final prolonga a sessão.}
-
-% ================================================================== rodapé: limitações e referências
-\vspace{6mm}
-\hspace*{\margem}%
-\begin{minipage}[t]{\trescol}\legenda\RaggedRight
-{\color{ubi}\textbf{\textsc{Limitações}}}\par\vspace{1.5mm}
-Multicast inundado na camada 2, sem routers nem IGMP/PIM. Perdas aleatórias, sem rajadas; até
-16 recetores; um emissor. Os tempos absolutos dependem da máquina (tudo num portátil).
+\begin{minipage}[t]{\duascol}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=1.2em,itemsep=2.5mm,topsep=0mm]
+  \item \textbf{Fiabilidade.} \nrec\ receções em \nexec\ execuções, todas íntegras e reparadas
+        só com paridade, perto do custo mínimo.
+  \item \textbf{FEC proativa.} Com 10\,\% de perdas, 12 segmentos de paridade à partida tiram
+        26\,\% ao ramo mau, mas atrasam o bom.
+\end{enumerate}
 \end{minipage}%
 \hspace{\inter}%
-\begin{minipage}[t]{\dimexpr2\trescol+\inter\relax}\legenda\RaggedRight
+\begin{minipage}[t]{\duascol}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=1.2em,itemsep=2.5mm,topsep=0mm,start=3]
+  \item \textbf{Supressão.} Com perdas comuns os NACK não crescem com o grupo; $K$ troca NACK
+        por tempo de entrega.
+  \item \textbf{Congestionamento.} Sem perdas o NORM-CC fica ao dobro do débito medido; com
+        filas curtas ocupa a ligação.
+\end{enumerate}
+\end{minipage}
+
+% ================================================================== rodapé: limitações e referências
+\vspace{13mm}
+\hspace*{\margem}%
+\begin{minipage}[t]{\trescol}\rodape\RaggedRight
+{\color{ubi}\textbf{\textsc{Limitações}}}\par\vspace{1.5mm}
+\emph{Multicast} na camada 2, sem \emph{routers}. Perdas independentes, sem rajadas. Em 4.2 os
+recetores perdem os mesmos pacotes (caso mais favorável); $K=0$ e 1 só para comparação (a RFC exige
+$K>1$). Em 4.4 o gargalo é a ligação do emissor, sem tráfego concorrente.
+\end{minipage}%
+\hspace{\inter}%
+\begin{minipage}[t]{\dimexpr2\trescol+\inter\relax}\rodape\RaggedRight
 {\color{ubi}\textbf{\textsc{Referências}}}\par\vspace{1.5mm}
-\textbf{[1]}~B.~Adamson \emph{et al.}, \emph{NORM Transport Protocol}, RFC~5740, 2009.\enspace
+\textbf{[1]}~B.~Adamson \emph{et al.}, \emph{NACK-Oriented Reliable Multicast (NORM) Transport Protocol}, RFC~5740, 2009.\enspace
 \textbf{[2]}~B.~Adamson \emph{et al.}, \emph{Multicast NACK Building Blocks}, RFC~5401, 2008.\enspace
-\textbf{[3]}~M.~Watson \emph{et al.}, \emph{FEC Building Block}, RFC~5052, 2007; J.~Lacan \emph{et al.}, RFC~5510, 2009.\enspace
-\textbf{[4]}~J.~Widmer, M.~Handley, \emph{TFMCC}, RFC~4654, 2006.\enspace
-\textbf{[5]}~NRL, \emph{NORM Reference Implementation} (\texttt{ddad2f1}), \texttt{github.com/USNavalResearchLab/norm}.\enspace
-\textbf{[6]}~B.~Lantz \emph{et al.}, \emph{Mininet}, ACM HotNets, 2010.\enspace
-\textbf{[7]}~Repositório do trabalho: \texttt{github.com/henriquelaia/tp2-redes-norm}.
+\textbf{[3]}~J.~Lacan \emph{et al.}, \emph{Reed-Solomon FEC Schemes}, RFC~5510, 2009.\enspace
+\textbf{[4]}~J.~Widmer, M.~Handley, \emph{TCP-Friendly Multicast Congestion Control}, RFC~4654, 2006.\enspace
+\textbf{[5]}~NRL, \emph{NORM}, \texttt{github.com/USNavalResearchLaboratory/norm}.\enspace
+\textbf{[6]}~B.~Lantz \emph{et al.}, \emph{A Network in a Laptop}, ACM HotNets, 2010.\enspace
+\textbf{[7]}~Código e evidências: \texttt{github.com/henriquelaia/tp2-redes-norm}.
 \end{minipage}
 \end{document}

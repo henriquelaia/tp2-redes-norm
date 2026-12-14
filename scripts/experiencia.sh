@@ -29,6 +29,7 @@ exit 1; }
 
 [ $# -ge 1 ] || uso
 NOME=$1; shift
+[[ $NOME =~ ^[A-Za-z0-9._-]+$ ]] || uso
 N=3 TAM=2000000 TAXA=2000000 PERDA=0 PCOMUM=0 ATRASO=0 LARGURA="" CC=off
 BLOCO=64 PARIDADE=32 AUTO=0 BACKOFF=4 EXTRA=""
 while [ $# -gt 0 ]; do

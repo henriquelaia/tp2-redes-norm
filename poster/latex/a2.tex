@@ -1,0 +1,8 @@
+% Reduz o póster (desenhado à escala A0 em poster.tex) para A2, 420 x 594 mm: mesma proporção, metade do tamanho.
+\documentclass{article}
+\usepackage[paperwidth=420mm,paperheight=594mm,margin=0mm]{geometry}
+\usepackage{graphicx}
+\pagestyle{empty}\parindent=0pt
+\begin{document}
+\includegraphics[width=420mm,height=594mm]{build/poster.pdf}
+\end{document}
