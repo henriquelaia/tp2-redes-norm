@@ -1,5 +1,8 @@
 # TP2 de Redes — NORM (NACK-Oriented Reliable Multicast)
 
+Unidade curricular: Arquiteturas Avançadas de Redes, Mestrado em Engenharia Informática (ramo de Virtualização e
+Cibersegurança), Universidade da Beira Interior. Docente: Prof. Bruno M. C. Silva.
+
 Investigação e demonstração experimental do protocolo **NORM** (RFC 5740).
 Grupo: Henrique Laia, Alexandre Santos, Daniel Basílio.
 
