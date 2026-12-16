@@ -1,0 +1,302 @@
+% English version of poster.tex. A2 portrait poster drawn at A0 scale; a2-en.tex scales it down to A2.
+% Build: tectonic --outdir build poster-en.tex && tectonic --outdir build a2-en.tex
+\documentclass{article}
+\usepackage[paperwidth=841mm,paperheight=1189mm,margin=0mm]{geometry}
+\usepackage[english]{babel}
+\usepackage{libertinus}
+\usepackage{graphicx,xcolor,tikz,pgfplots,array,booktabs,enumitem,ragged2e}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\usepgfplotslibrary{groupplots}
+\graphicspath{{img/}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\definecolor{ubi}{HTML}{00246B}     % azul do logótipo da UBI
+\definecolor{tinta}{HTML}{222222}
+\definecolor{azul}{HTML}{2A6FB0}    % as mesmas cores das figuras
+\definecolor{laranja}{HTML}{D9730D}
+\definecolor{cinza}{HTML}{6B6B6B}
+\definecolor{linha}{HTML}{C9CED8}
+\color{tinta}
+
+% tamanhos (pt) à escala A0; no papel (A2) ficam a metade: 40 -> 20 pt
+\newcommand{\corpo}{\fontsize{40}{49}\selectfont}
+\newcommand{\pequeno}{\fontsize{34}{42}\selectfont}
+\newcommand{\legenda}{\fontsize{30}{37}\selectfont}
+\newcommand{\rodape}{\fontsize{25}{31}\selectfont}
+
+% título de secção: número e nome em versaletes, filete fino por baixo
+\newcommand{\seccao}[2]{%
+  \par\vspace{3mm}%
+  {\fontsize{54}{60}\selectfont\color{ubi}\textbf{#1}\enspace\textsc{#2}\par}%
+  \vspace{2mm}{\color{ubi}\rule{\linewidth}{1.8pt}}\par\vspace{3mm}}
+\newcommand{\sub}[1]{\par\vspace{3mm}{\fontsize{44}{50}\selectfont\color{ubi}\textbf{#1}\par}\vspace{2.5mm}}
+\newcommand{\leg}[1]{{\legenda\color{cinza}#1\par}}
+\newcommand{\figura}[2]{% figura (pgfplots), legenda
+  \par\vspace{4mm}{\centering #1\par}\vspace{1mm}%
+  {\legenda\color{cinza}#2\par}\vspace{1mm}}
+% tipos de mensagem: azul = enviada pelo emissor, laranja = enviada pelos recetores
+\newcommand{\msgE}[1]{\textcolor{ubi}{\texttt{\textbf{#1}}}}
+\newcommand{\msgR}[1]{\textcolor{laranja}{\texttt{\textbf{#1}}}}
+
+\thickmuskip=3mu plus 1mu   % menos espaço à volta do «=» nas fórmulas em linha
+\setlist{leftmargin=1.1em,itemsep=3mm,topsep=2mm,parsep=0pt,label={\color{ubi}\textbullet}}
+
+\newlength{\margem}\setlength{\margem}{26mm}
+\newlength{\inter}\setlength{\inter}{20mm}
+\newlength{\trescol}\setlength{\trescol}{\dimexpr(841mm-2\margem-2\inter)/3\relax}
+\newlength{\duascol}\setlength{\duascol}{\dimexpr(841mm-2\margem-\inter)/2\relax}
+\newlength{\esq}\setlength{\esq}{300mm}
+\newlength{\dir}\setlength{\dir}{\dimexpr841mm-2\margem-\inter-\esq\relax}
+\newlength{\tudo}\setlength{\tudo}{\dimexpr841mm-2\margem\relax}
+
+% totais das evidências em resultados/ (scripts/dados_poster.py escreve-os)
+\input{dados/totais.tex}
+\input{figuras-en.tex}
+
+\begin{document}
+\corpo
+% ------------------------------------------------------------------ cabeçalho
+\noindent\begin{tikzpicture}[remember picture,overlay]
+  % faixa azul de 106 mm, com um filete mais claro por baixo
+  \fill[ubi] (current page.north west) rectangle ([yshift=-106mm]current page.north east);
+  \fill[azul] ([yshift=-106mm]current page.north west) rectangle ([yshift=-109mm]current page.north east);
+  % logótipo e texto centrados na vertical da faixa
+  \node[anchor=west,inner sep=0] (logo) at ([xshift=\margem,yshift=-53mm]current page.north west)
+    {\includegraphics[height=54mm]{logo-ubi-branco.pdf}};
+  \draw[white,opacity=.55,line width=1.4pt]
+    ([xshift=4mm,yshift=-16mm]logo.east |- current page.north) -- ([xshift=4mm,yshift=-90mm]logo.east |- current page.north);
+  % marca do Departamento de Informática: assinatura oficial da Faculdade de Engenharia
+  % (manual de identidade da UBI) com o nome do departamento por baixo, como no site do DI
+  \node[anchor=east,inner sep=0,text=white] at ([xshift=-\margem,yshift=-53mm]current page.north east)
+    {\begin{minipage}{74mm}
+       \includegraphics[height=50mm]{fe-ubi-branco.pdf}\par\vspace{4mm}
+       {\leftskip=3mm\fontsize{21.5}{24}\selectfont\textbf{Department of\\Computer Science}\par}
+     \end{minipage}};
+  \node[anchor=west,inner sep=0,text width=\dimexpr 841mm-\margem-40mm-\margem-171mm\relax,align=left,text=white]
+    at ([xshift=28mm,yshift=-4mm]logo.east) {%
+    {\fontsize{76}{92}\selectfont\textbf{NORM: NACK-based reliable multicast}\par}
+    \vspace{4mm}
+    {\fontsize{36}{45}\selectfont \emph{NACK-Oriented Reliable Multicast} (RFC~5740): FEC, NACK suppression and\\
+     congestion control measured in the reference implementation\par}
+    \vspace{5mm}
+    {\fontsize{32}{38}\selectfont\textbf{Henrique Laia\qquad Alexandre Santos\qquad Daniel Basílio}\qquad Lecturer: Prof.~Bruno M.~C.~Silva\par}
+    \vspace{3mm}
+    {\fontsize{28}{34}\selectfont Advanced Network Architectures, MSc in Computer Science and Engineering (Virtualization and Cybersecurity), December 2026\par}};
+\end{tikzpicture}
+\vspace*{97mm}
+
+\hspace*{\margem}%
+% ================================================================== linha 1: introdução e metodologia | como funciona
+\begin{minipage}[t]{\esq}
+\seccao{1}{Introduction and goals}
+\textbf{The problem.} In IP multicast, one sender serves many receivers. If each one acknowledges
+what it receives, feedback grows with group size [1,\,2].
+
+\par\vspace{3mm}
+\textbf{NORM} (over UDP) does the opposite: receivers only speak up when they miss data (NACKs), and the
+sender repairs losses with forward error correction (FEC). It is used on wireless and satellite links [1].
+
+\par\vspace{3mm}
+\textbf{Goals.} To measure reliability under loss, proactive FEC, NACK suppression and
+congestion control in the reference implementation.
+
+\seccao{2}{Methodology}
+{\pequeno
+\begin{itemize}[itemsep=1.5mm,topsep=0mm]
+  \item NRL's \texttt{norm} [5], unmodified; the topology, automation of the \nexec\ runs and
+        analysis are our own.
+  \item Mininet [6] in Docker (Fig.~2); loss and delay with \texttt{netem}.
+  \item 2\,MB file at 2\,Mbit/s; 64-segment blocks with up to 32 parity segments; 5 runs per
+        point (10 for delay, 3 in 4.4).
+  \item From logs and captures: integrity (SHA-256), delivery time, \texttt{DATA}
+        packets sent and NACKs.
+\end{itemize}\par}
+\end{minipage}%
+\hspace{\inter}%
+\begin{minipage}[t]{\dir}
+\seccao{3}{Mechanisms and messages}
+The sender splits the file into blocks of 64 segments and computes up to 32 parity segments per block
+(Reed–Solomon [3]). A block of $k$ segments can be rebuilt from any $k$ received: the same parity
+repairs different losses at each receiver.
+
+\par\vspace{4mm}
+% ciclo de reparação: o tempo corre da esquerda para a direita, uma linha por nó
+\begin{tikzpicture}[x=0.915mm,y=0.85mm,font=\pequeno,
+    no/.style={draw=ubi,line width=1.8pt,fill=white,minimum width=58mm,minimum height=16mm,inner sep=0},
+    passo/.style={anchor=north,align=center,text width=104mm,inner sep=0,font=\legenda},
+    dados/.style={azul,line width=3pt}, ponto/.style={circle,fill=#1,inner sep=1.9mm}]
+  \foreach \y/\n in {98/sender,70/{rx1 (good)},42/{rx3 (bad)},14/{rx4 (bad)}} {
+    \node[no,anchor=west] at (0,\y) {\n};
+    \draw[linha,line width=1.8pt] (70,\y) -- (510,\y);
+  }
+  \draw[cinza,line width=1.6pt,-{Latex[length=6mm]}] (70,-3) -- (510,-3) node[pos=0.94,below=0.5mm,text=cinza,font=\legenda] {time};
+  % 1: o bloco sai; um segmento perde-se na ligação do ramo mau
+  \node[anchor=west,text=azul,font=\legenda] at (84,84) {\texttt{DATA}};
+  \draw[dados] (78,98) -- (93,14);   \foreach \p in {(83,70),(88,42),(93,14)} \node[ponto=azul] at \p {};
+  \draw[dados] (116,98) -- (123.5,56); \node[ponto=azul] at (121,70) {};
+  \draw[red!75!black,line width=3.4pt] (119,51.5) -- (128,60.5) (119,60.5) -- (128,51.5);
+  \node[anchor=west,text=red!75!black,font=\legenda] at (129,49) {lost};
+  % 2: cada recetor que perdeu espera um tempo sorteado
+  \fill[cinza!45] (170,37.5) rectangle (262,46.5);
+  \fill[cinza!45] (170,9.5) rectangle (294,18.5);
+  \draw[cinza,line width=1.6pt,dashed] (294,9.5) rectangle (345,18.5);
+  % 3: o primeiro NACK vai para todos; o outro recetor ouve-o e desiste
+  \draw[laranja,line width=3.4pt,-{Latex[length=7mm]}] (262,42) -- (284,98);
+  \draw[laranja,line width=3.4pt,-{Latex[length=7mm]}] (262,42) -- (294,15);
+  \node[anchor=west,text=laranja,font=\pequeno\bfseries] at (277,66) {NACK};
+  \draw[red!75!black,line width=3.4pt] (289.5,9) -- (298.5,19) (289.5,19) -- (298.5,9);
+  \node[anchor=west,text=red!75!black,font=\legenda] at (300,27) {suppressed};
+  % 4: o emissor junta os pedidos e envia paridade, que serve os dois
+  \fill[ubi!12] (284,91) rectangle (408,105);
+  \node[font=\legenda,text=ubi] at (346,98) {aggregate: $(K+1)\cdot$GRTT};
+  \draw[green!45!black,line width=3.4pt] (408,98) -- (423,14);
+  \foreach \p in {(413,70),(418,42),(423,14)} \node[ponto=green!45!black] at \p {};
+  \node[anchor=west,text=green!45!black,font=\pequeno\bfseries] at (421,84) {parity};
+  \node[anchor=west,text=green!45!black,font=\legenda] at (430,28) {block complete};
+  % o que acontece em cada passo
+  \node[passo] at (112,141) {\textbf{(1) Send}\\a \texttt{DATA} packet is lost};
+  \node[passo] at (224,141) {\textbf{(2) Random backoff}\\up to $K\cdot$GRTT ($K=4$)};
+  \node[passo] at (338,141) {\textbf{(3) A single NACK}\\the others stay silent};
+  \node[passo] at (455,141) {\textbf{(4) Parity}\\repairs both};
+\end{tikzpicture}
+\par\vspace{2mm}
+\leg{Fig.~1. Repair cycle (schematic, not to scale). GRTT: group round-trip time (the largest in the group); $K$: backoff
+factor. Source segments are resent only once the block's parity is exhausted [1, §5.4.2].}
+
+\par\vspace{5mm}
+\begin{minipage}[c]{232mm}\pequeno
+\textbf{\color{ubi}Messages} from the \textcolor{ubi}{\textbf{sender}} and the \textcolor{laranja}{\textbf{receivers}}
+\par\vspace{2mm}
+\begin{tabular}{@{}l@{\hspace{4mm}}l@{}}
+\msgE{INFO}       & file name\\
+\msgE{DATA}       & source or parity segment\\
+\msgE{CMD(FLUSH)} & end of data\\
+\msgE{CMD(CC)}    & GRTT probe and rate\\
+\msgR{NACK}       & repair request\\
+\msgR{ACK}        & reply to \texttt{CMD(CC)}\\
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[c]{226mm}
+\begin{tikzpicture}[x=9.2mm,y=6.6mm,
+    no/.style={draw=ubi,line width=1.8pt,fill=white,minimum width=36mm,minimum height=15mm,font=\pequeno},
+    sw/.style={draw=ubi,line width=1.8pt,fill=ubi!8,circle,minimum size=17mm,inner sep=0,font=\pequeno}]
+  \node[no] (tx) at (0,0) {sender};
+  \node[sw] (s1) at (6.2,0) {s1};
+  \node[sw] (s2) at (12.6,3.4) {s2};
+  \node[sw] (s3) at (12.6,-3.4) {s3};
+  \node[no] (r1) at (19.2,5.0) {rx1};  \node[no] (r2) at (19.2,1.8) {rx2};
+  \node[no] (r3) at (19.2,-1.8) {rx3}; \node[no] (r4) at (19.2,-5.0) {rx4};
+  \draw[line width=1.8pt] (tx)--(s1) (s2)--(r1) (s2)--(r2) (s3)--(r3) (s3)--(r4);
+  \draw[line width=3.4pt,azul] (s1)--(s2) node[midway,above left=0mm,font=\legenda,align=right] {\textbf{good branch}\\5\,ms, 0\%};
+  \draw[line width=3.4pt,laranja] (s1)--(s3) node[midway,below left=0mm,font=\legenda,align=right] {\textbf{bad branch}\\50\,ms, $p$\%};
+\end{tikzpicture}
+\par\vspace{1mm}\leg{Fig.~2. Topology (s: switches; $p$: loss rate).}
+\end{minipage}
+\end{minipage}
+
+% ================================================================== resultados, duas colunas
+\vspace{3mm}
+\hspace*{\margem}\begin{minipage}{\tudo}\seccao{4}{Results and discussion}\end{minipage}
+\vspace{-5mm}
+
+\hspace*{\margem}%
+\begin{minipage}[t]{\duascol}
+\sub{4.1\enspace Loss and delay on the bad branch}
+Up to 30\% loss, all 120 deliveries were intact; at 30\% the sender transmitted
+1.47 times the file (minimum: 1.43). With 200\,ms of delay, the GRTT doubles and the bad branch takes 6\,s longer.
+\figura{\figPerdas}{Fig.~3. Bad branch: (a) loss; (b) delay, with 10\% loss. Error bars: minimum to maximum.}
+
+\sub{4.2\enspace NACK suppression}
+On the bad branch all receivers lose the same packets. With random backoff \mbox{($K=4$)} the first NACK
+suppresses the rest: 5.8 to 7.4 NACKs per run with 1 to 8 receivers. With no backoff \mbox{($K=0$)}, they all do.
+\figura{\figCaptura}{Fig.~4. Each dot is a NACK in the capture (8 receivers, 5\% loss); $y$-axis: receiver.}
+\vspace{1mm}
+\begin{minipage}[c]{0.50\linewidth}\pequeno\centering
+\begin{tabular}{@{}cccc@{}}
+\toprule
+$K$ & sent & suppressed & time (s)\\
+\midrule
+0 & 187.2 & 0    & 9.5\\
+1 & 14.4  & 88.4 & 9.8\\
+2 & 10.2  & 69.8 & 10.2\\
+4 & 6.4   & 43.2 & 11.1\\
+8 & 4.4   & 30.8 & 14.6\\
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.46\linewidth}\RaggedRight
+\leg{Table~1. NACKs and delivery time on the bad branch by backoff factor $K$ (8 receivers, 5
+runs). With $K=4$, the recommended value, there are 97\% fewer NACKs than without backoff and delivery
+takes 1.6\,s longer.}
+\end{minipage}
+\end{minipage}%
+\hspace{\inter}%
+\begin{minipage}[t]{\duascol}
+\sub{4.3\enspace FEC: proactive parity}
+With $a=12$ proactive parity segments per block, the bad branch drops from 13.4 to
+9.9\,s and NACKs from 7.6 to 1.0, at the cost of 7\% more traffic. The good branch is 0.9\,s slower.
+\figura{\figFec}{Fig.~5. Proactive parity $a$, with 10\% loss. Mean of 5 runs.}
+
+\sub{4.4\enspace Congestion control}
+In slow start, the sender sends at twice the rate receivers measure; after the first
+loss, it follows the TCP equation [1,\,4]. With 50-packet queues, it backs off and uses \mbox{94–98\%} of the
+link; with the default 1000-packet queue, it never loses and stays at twice the rate.
+\figura{\figCC}{Fig.~6. Sending rate with NORM-CC and 50-packet queues (sender log).}
+\vspace{3mm}
+{\legenda\ttfamily\centering
+\begin{tabular}{@{}rrl@{\hspace{7mm}}l@{}}
+\toprule
+219 & 1.0138\,s & 10.0.0.1 $\rightarrow$ 224.1.2.3 & NORM DATA\\
+\textcolor{laranja}{\textbf{220}} & \textcolor{laranja}{\textbf{1.0161\,s}} & \textcolor{laranja}{\textbf{10.0.0.5 $\rightarrow$ 224.1.2.3}} & \textcolor{laranja}{\textbf{NORM NACK}}\\
+221 & 1.0179\,s & 10.0.0.1 $\rightarrow$ 224.1.2.3 & NORM DATA\\
+\bottomrule
+\end{tabular}\par}
+\vspace{1mm}\leg{Fig.~7. Capture (4.1, 10\% loss): the first NACK, sent by rx4 to the group.}
+\end{minipage}
+
+% ================================================================== conclusões
+\vspace{2mm}
+\hspace*{\margem}\begin{minipage}{\tudo}\seccao{5}{Conclusions}\end{minipage}
+\vspace{-1mm}
+
+\hspace*{\margem}%
+\begin{minipage}[t]{\duascol}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=1.2em,itemsep=2.5mm,topsep=0mm]
+  \item \textbf{Reliability.} \nrec\ deliveries in \nexec\ runs, all intact and repaired
+        with parity alone, close to the minimum cost.
+  \item \textbf{Proactive FEC.} With 10\% loss, 12 proactive parity segments cut the bad
+        branch's delivery time by 26\% but slow the good one.
+\end{enumerate}
+\end{minipage}%
+\hspace{\inter}%
+\begin{minipage}[t]{\duascol}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=1.2em,itemsep=2.5mm,topsep=0mm,start=3]
+  \item \textbf{Suppression.} With shared losses, NACKs do not grow with group size; $K$ trades NACKs
+        for delivery time.
+  \item \textbf{Congestion control.} With no loss, NORM-CC stays at twice the measured throughput; with
+        short queues it fills the link.
+\end{enumerate}
+\end{minipage}
+
+% ================================================================== rodapé: limitações e referências
+\vspace{7mm}
+\hspace*{\margem}%
+\begin{minipage}[t]{\trescol}\rodape\RaggedRight
+{\color{ubi}\textbf{\textsc{Limitations}}}\par\vspace{1.5mm}
+Layer-2 multicast, no routers. Independent losses, no bursts. In 4.2 the
+receivers lose the same packets (the most favorable case); $K=0$ and 1 for comparison only (the RFC requires
+$K>1$). In 4.4 the bottleneck is the sender's link, with no competing traffic.
+\end{minipage}%
+\hspace{\inter}%
+\begin{minipage}[t]{\dimexpr2\trescol+\inter\relax}\rodape\RaggedRight
+{\color{ubi}\textbf{\textsc{References}}}\par\vspace{1.5mm}
+\textbf{[1]}~B.~Adamson \emph{et al.}, \emph{NACK-Oriented Reliable Multicast (NORM) Transport Protocol}, RFC~5740, 2009.\enspace
+\textbf{[2]}~B.~Adamson \emph{et al.}, \emph{Multicast Negative-Acknowledgment (NACK) Building Blocks}, RFC~5401, 2008.\enspace
+\textbf{[3]}~J.~Lacan \emph{et al.}, \emph{Reed-Solomon Forward Error Correction (FEC) Schemes}, RFC~5510, 2009.\enspace
+\textbf{[4]}~J.~Widmer, M.~Handley, \emph{TCP-Friendly Multicast Congestion Control (TFMCC): Protocol Specification}, RFC~4654, 2006.\enspace
+\textbf{[5]}~Naval Research Laboratory, \emph{NORM} (reference implementation), \texttt{github.com/USNavalResearchLaboratory/norm}.\enspace
+\textbf{[6]}~B.~Lantz \emph{et al.}, \emph{A Network in a Laptop: Rapid Prototyping for Software-Defined Networks}, ACM HotNets, 2010.\enspace
+\textbf{[7]}~Code and evidence: \texttt{github.com/henriquelaia/tp2-redes-norm}.
+\end{minipage}
+\end{document}

@@ -14,6 +14,8 @@ Grupo: Henrique Laia, Alexandre Santos, Daniel Basílio.
 
 Entrega: o póster é [`poster/latex/poster.pdf`](poster/latex/poster.pdf) (A2 vertical,
 420 × 594 mm); os materiais, as instruções e as evidências são este repositório.
+Versão em inglês: [`poster/latex/poster-en.pdf`](poster/latex/poster-en.pdf) (fonte em `poster-en.tex`
+e `figuras-en.tex`; compila-se com `tectonic --outdir build poster-en.tex && tectonic --outdir build a2-en.tex`).
 
 | Quem | Experiências e partes do póster |
 |---|---|
